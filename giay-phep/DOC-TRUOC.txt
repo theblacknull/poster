@@ -1,0 +1,11 @@
+MPCraft is a modified version of PhotoCraft (https://github.com/storytold/photocraft), MIT OR Apache-2.0.
+It is not made, endorsed or supported by the ArtCraft Team.
+This software is based in part on the work of the Independent JPEG Group.
+
+Unmodified components under the Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/); their source code:
+  buildid 1.1.0     https://crates.io/crates/buildid/1.1.0
+  colored 2.2.0     https://crates.io/crates/colored/2.2.0
+  colored 3.1.1     https://crates.io/crates/colored/3.1.1
+  option-ext 0.2.0  https://crates.io/crates/option-ext/0.2.0
+
+vcruntime140.dll and vcruntime140_1.dll: Microsoft Visual C++ Runtime, (c) Microsoft Corporation.
