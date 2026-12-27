@@ -4111,6 +4111,442 @@
 "h": 541
 },
 {
+"ten": "Ảnh thật cổng Bộ Quốc phòng",
+"nhan": [
+"ảnh thật",
+"người thật",
+"trụ sở",
+"Bộ Quốc phòng",
+"kiến trúc"
+],
+"mo_ta": "Cổng và toà nhà, không có người",
+"tep": "anh-that-cong-bo-quoc-phong.jpg",
+"w": 1280,
+"h": 960
+},
+{
+"ten": "Ảnh thật sĩ quan Lục quân phát biểu tại hội nghị",
+"nhan": [
+"ảnh thật",
+"người thật",
+"hội nghị",
+"họp",
+"phát biểu",
+"sĩ quan",
+"Lục quân",
+"đối ngoại"
+],
+"mo_ta": "Sĩ quan quân phục xanh cầm micro, phía sau là hàng cờ",
+"tep": "anh-that-si-quan-luc-quan-phat-bieu-tai-hoi-nghi.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật đại biểu chụp chung tại hội nghị",
+"nhan": [
+"ảnh thật",
+"người thật",
+"hội nghị",
+"họp",
+"đại biểu",
+"đối ngoại"
+],
+"mo_ta": "Hàng đại biểu quân phục và âu phục trước hàng cờ",
+"tep": "anh-that-dai-bieu-chup-chung-tai-hoi-nghi.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật bộ đội điều khiển thiết bị bay trên cánh đồng",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Lục quân",
+"huấn luyện",
+"cứu nạn",
+"máy bay không người lái",
+"dã chiến"
+],
+"mo_ta": "Chiến sĩ rằn ri đứng trên đường làng giữa đồng lúa, trời rộng, nhiều chỗ trống để đặt chữ",
+"tep": "anh-that-bo-doi-dieu-khien-thiet-bi-bay-tren-canh-dong.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật nhóm bộ đội huấn luyện ngoài trời",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Lục quân",
+"huấn luyện",
+"cứu nạn",
+"đối ngoại",
+"dã chiến"
+],
+"mo_ta": "Nhóm bộ đội mũ cứng, rằn ri, có quân nhân nước ngoài đứng cùng",
+"tep": "anh-that-nhom-bo-doi-huan-luyen-ngoai-troi.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật bộ đội diễn tập ứng phó thiên tai",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Lục quân",
+"cứu nạn",
+"thiên tai",
+"diễn tập",
+"dã chiến"
+],
+"mo_ta": "Bộ đội rằn ri đội mũ cứng ngồi bên người áo xanh",
+"tep": "anh-that-bo-doi-dien-tap-ung-pho-thien-tai.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật lực lượng đặc nhiệm",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đặc nhiệm",
+"Đặc công",
+"chống khủng bố",
+"chân dung",
+"dã chiến"
+],
+"mo_ta": "Cận cảnh hai quân nhân mũ chống đạn, kính, phù hiệu cờ trên tay áo. Hợp làm ảnh chính",
+"tep": "anh-that-luc-luong-dac-nhiem.jpg",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Ảnh thật tiêu binh đi tuần ở Lăng Bác",
+"nhan": [
+"ảnh thật",
+"người thật",
+"tiêu binh",
+"Lăng Bác",
+"danh dự",
+"lễ phục"
+],
+"mo_ta": "Hai chiến sĩ lễ phục trắng, vành mũ đỏ, đi giữa hàng cây",
+"tep": "anh-that-tieu-binh-di-tuan-o-lang-bac.jpg",
+"w": 935,
+"h": 1400
+},
+{
+"ten": "Ảnh thật bộ đội diễn tập cứu sập",
+"nhan": [
+"ảnh thật",
+"người thật",
+"cứu nạn",
+"thiên tai",
+"diễn tập",
+"đối ngoại"
+],
+"mo_ta": "Nhóm người trên đống đổ nát, có quân nhân nước ngoài",
+"tep": "anh-that-bo-doi-dien-tap-cuu-sap.jpg",
+"w": 1280,
+"h": 720
+},
+{
+"ten": "Ảnh thật bộ đội trong lớp huấn luyện quân y",
+"nhan": [
+"ảnh thật",
+"người thật",
+"quân y",
+"huấn luyện",
+"lớp học",
+"dã chiến"
+],
+"mo_ta": "Khổ đứng, hàng bộ đội rằn ri trong hội trường",
+"tep": "anh-that-bo-doi-trong-lop-huan-luyen-quan-y.jpg",
+"w": 933,
+"h": 1400
+},
+{
+"ten": "Ảnh thật bộ đội trong hội trường",
+"nhan": [
+"ảnh thật",
+"người thật",
+"hội trường",
+"họp",
+"lớp học",
+"sinh hoạt",
+"quân y",
+"hội nghị"
+],
+"mo_ta": "Bộ đội rằn ri ngồi sau dãy bàn phủ khăn xanh",
+"tep": "anh-that-bo-doi-trong-hoi-truong.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật chân dung chiến sĩ đội mũ cứng",
+"nhan": [
+"ảnh thật",
+"người thật",
+"chân dung",
+"chiến sĩ",
+"Lục quân",
+"mũ cứng",
+"thanh niên",
+"tuyển quân",
+"nhập ngũ"
+],
+"mo_ta": "Cận cảnh chiến sĩ trẻ nhìn sang phải, mũ cứng có quân hiệu, ve áo đỏ. Hợp làm ảnh chính",
+"tep": "anh-that-chan-dung-chien-si-doi-mu-cung.jpg",
+"w": 1050,
+"h": 1400
+},
+{
+"ten": "Ảnh thật đội danh dự Lục quân bồng súng",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"tiêu binh",
+"Lục quân",
+"lễ phục",
+"duyệt binh",
+"22/12",
+"đại lễ"
+],
+"mo_ta": "Hàng chiến sĩ lễ phục, mũ vành đỏ, găng trắng, nhịp lặp rất mạnh. Hợp làm ảnh chính",
+"tep": "anh-that-doi-danh-du-luc-quan-bong-sung.jpg",
+"w": 960,
+"h": 739
+},
+{
+"ten": "Ảnh thật lễ gắn biển công trình",
+"nhan": [
+"ảnh thật",
+"người thật",
+"lễ",
+"khánh thành",
+"gắn biển",
+"sĩ quan",
+"đối ngoại"
+],
+"mo_ta": "Sĩ quan và khách đứng hai bên tấm biển có hoa đỏ",
+"tep": "anh-that-le-gan-bien-cong-trinh.jpg",
+"w": 1280,
+"h": 852
+},
+{
+"ten": "Ảnh thật đại biểu dự lễ",
+"nhan": [
+"ảnh thật",
+"người thật",
+"lễ",
+"đại biểu",
+"họp",
+"hội nghị"
+],
+"mo_ta": "Hàng ghế đại biểu, bàn phủ khăn đỏ",
+"tep": "anh-that-dai-bieu-du-le.jpg",
+"w": 1280,
+"h": 852
+},
+{
+"ten": "Ảnh thật lễ cắt băng trên sân khấu",
+"nhan": [
+"ảnh thật",
+"người thật",
+"lễ",
+"cắt băng",
+"khánh thành",
+"sân khấu",
+"phông"
+],
+"mo_ta": "Sân khấu có phông chữ lớn và hàng đại biểu cắt băng. Xem được cách bày phông buổi lễ",
+"tep": "anh-that-le-cat-bang-tren-san-khau.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật đội danh dự các quân chủng",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"tiêu binh",
+"đối ngoại",
+"thảm đỏ",
+"Hải quân",
+"Không quân"
+],
+"mo_ta": "Hàng tiêu binh dài bên thảm đỏ, có khách nước ngoài đi duyệt",
+"tep": "anh-that-doi-danh-du-cac-quan-chung.jpg",
+"w": 1280,
+"h": 777
+},
+{
+"ten": "Ảnh thật duyệt đội danh dự trên thảm đỏ",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"tiêu binh",
+"đối ngoại",
+"thảm đỏ",
+"lễ đón"
+],
+"mo_ta": "Tiêu binh lễ phục xanh và trắng, có khách nước ngoài",
+"tep": "anh-that-duyet-doi-danh-du-tren-tham-do.jpg",
+"w": 1280,
+"h": 996
+},
+{
+"ten": "Ảnh thật quang cảnh lễ đón nhìn từ sau",
+"nhan": [
+"ảnh thật",
+"người thật",
+"lễ đón",
+"đội danh dự",
+"thảm đỏ",
+"cột cờ"
+],
+"mo_ta": "Toàn cảnh sân lễ, thảm đỏ, bục danh dự",
+"tep": "anh-that-quang-canh-le-don-nhin-tu-sau.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật đội danh dự ba quân chủng với quân kỳ",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"tiêu binh",
+"quân kỳ",
+"cờ",
+"ba quân chủng",
+"Lục quân",
+"Hải quân",
+"Phòng không - Không quân",
+"22/12",
+"đại lễ"
+],
+"mo_ta": "Chiến sĩ rước quân kỳ đỏ đi trước hàng quân xanh lá, trắng, xanh lam, nền cây. Hợp làm ảnh chính",
+"tep": "anh-that-doi-danh-du-ba-quan-chung-voi-quan-ky.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật hàng tiêu binh trên thảm đỏ",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"tiêu binh",
+"đối ngoại",
+"thảm đỏ"
+],
+"mo_ta": "Hàng tiêu binh kéo dài theo phối cảnh, có khách nước ngoài",
+"tep": "anh-that-hang-tieu-binh-tren-tham-do.jpg",
+"w": 1280,
+"h": 850
+},
+{
+"ten": "Ảnh thật đội danh dự lễ phục trắng, cận cảnh",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"tiêu binh",
+"Hải quân",
+"lễ phục",
+"dây chiến thắng",
+"lễ phục trắng",
+"22/12",
+"đại lễ"
+],
+"mo_ta": "Cận cảnh chiến sĩ lễ phục trắng, vành mũ đỏ, dây chiến thắng vàng, bồng súng. Rất nét, hợp làm ảnh chính",
+"tep": "anh-that-doi-danh-du-le-phuc-trang-can-canh.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật khối danh dự Không quân đi đều",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"Phòng không - Không quân",
+"diễu binh",
+"lễ phục"
+],
+"mo_ta": "Khối tiêu binh lễ phục xanh nhìn từ trên cao",
+"tep": "anh-that-khoi-danh-du-khong-quan-di-deu.jpg",
+"w": 1280,
+"h": 594
+},
+{
+"ten": "Ảnh thật khối danh dự Hải quân đi đều",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"Hải quân",
+"diễu binh",
+"lễ phục trắng"
+],
+"mo_ta": "Khối tiêu binh lễ phục trắng nhìn từ trên cao",
+"tep": "anh-that-khoi-danh-du-hai-quan-di-deu.jpg",
+"w": 1280,
+"h": 489
+},
+{
+"ten": "Ảnh thật đội danh dự trước Phủ Chủ tịch",
+"nhan": [
+"ảnh thật",
+"người thật",
+"đội danh dự",
+"tiêu binh",
+"Phủ Chủ tịch",
+"Hà Nội",
+"đại lễ"
+],
+"mo_ta": "Toàn cảnh toà nhà vàng, hàng quân phía trước",
+"tep": "anh-that-doi-danh-du-truoc-phu-chu-tich.jpg",
+"w": 1280,
+"h": 853
+},
+{
+"ten": "Ảnh thật phướn tuyên truyền ngày Thương binh Liệt sĩ 27/7",
+"nhan": [
+"ảnh thật",
+"người thật",
+"27/7",
+"thương binh liệt sĩ",
+"phướn",
+"tri ân",
+"treo phố"
+],
+"mo_ta": "Phướn dọc nền đỏ chữ vàng treo trên phố",
+"tep": "anh-that-phuon-tuyen-truyen-ngay-thuong-binh-liet-si-27-7.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Ảnh thật thuỷ thủ Hải quân vẫy tay trên xuồng",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Hải quân",
+"thuỷ thủ",
+"biển đảo",
+"tàu",
+"xuồng"
+],
+"mo_ta": "Bốn người mặc áo phao trên xuồng, biển phía sau",
+"tep": "anh-that-thuy-thu-hai-quan-vay-tay-tren-xuong.jpg",
+"w": 1280,
+"h": 852
+},
+{
 "ten": "Quân phục Lục quân",
 "nhan": [
 "quân phục",
