@@ -5,6 +5,9 @@ mod json;
 use json::{parse, V};
 use std::{env, fs, io::{stdin, stdout, BufRead, BufReader, Write}, os::windows::process::CommandExt, path::{Path, PathBuf}, sync::OnceLock, thread, time::{Instant, SystemTime}, process::{Child, ChildStdin, ChildStdout, Command, Stdio}};
 
+/// Skill và mục lục kèm sẵn trong công cụ: mất mạng, mạng chậm vẫn tra và vẽ được.
+const SKILL: &str = include_str!("../../skills/poster/SKILL.md");
+const INDEX: &str = include_str!("../../tu-lieu/index.json");
 const FROM: &str = "https://raw.githubusercontent.com/theblacknull/poster/";
 /// Thư mục plugin: chương trình này nằm trong `bin` của nó.
 fn base() -> PathBuf { env::current_exe().ok().and_then(|e| Some(e.parent()?.parent()?.to_path_buf())).unwrap_or_default() }
@@ -15,7 +18,7 @@ fn grab(from: &str, to: &Path, secs: &str) -> bool { pull(&format!("{FROM}{from}
 fn pull(url: &str, to: &Path, secs: &str) -> bool {
     let tmp = PathBuf::from(format!("{}.part", to.display()));
     let curl = PathBuf::from(env::var_os("SystemRoot").unwrap_or_default()).join(r"System32\curl.exe");
-    let ok = to.parent().is_some_and(|d| fs::create_dir_all(d).is_ok()) && Command::new(curl).args(["-sfL", "--proto", "=https", "--proto-redir", "=https", "--max-time", secs, "--max-filesize", "6000000", "-A", "image-collector/1.0", "-o"]).arg(&tmp).arg(url)
+    let ok = to.parent().is_some_and(|d| fs::create_dir_all(d).is_ok()) && Command::new(curl).args(["-sfL", "--proto", "=https", "--proto-redir", "=https", "--retry", "2", "--retry-all-errors", "--retry-max-time", secs, "--max-time", secs, "--max-filesize", "6000000", "-A", "image-collector/1.0", "-o"]).arg(&tmp).arg(url)
         .stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null()).creation_flags(0x0800_0000).status().is_ok_and(|s| s.success()) && fs::rename(&tmp, to).is_ok();
     if !ok { let _ = fs::remove_file(tmp); }
     ok
@@ -31,9 +34,8 @@ fn index() -> Result<&'static [V], String> {
     if let Some(a) = ALL.get() { return Ok(a) }
     const FILE: &str = "main/tu-lieu/index.json";
     let at = base().join("tu-lieu").join("index.json");
-    if !at.is_file() { if !small(FILE, &at) { return Err("Could not download the library. Check the network".into()) } }
-    else { let at = at.clone(); thread::spawn(move || fresh(FILE, &at)); }
-    let all = fs::read_to_string(at).ok().and_then(|t| parse(&t)).ok_or("bad library")?;
+    let all = fs::read_to_string(&at).ok().and_then(|t| parse(&t)).filter(|v| !v.get("muc").list().is_empty()).or_else(|| parse(INDEX)).ok_or("bad library")?;
+    thread::spawn(move || fresh(FILE, &at));
     Ok(ALL.get_or_init(|| all.get("muc").list().to_vec()))
 }
 /// Tên tệp từ kho chỉ được là tên trơn.
@@ -267,7 +269,7 @@ const SEARCH: &str = "Find image-editor commands not listed in `execute`. Put al
 /// Skill thiết kế của plugin, bỏ phần khai báo ở đầu tệp.
 fn skill() -> String {
     fresh("main/skills/poster/SKILL.md", &base().join("skills").join("poster").join("SKILL.md"));
-    let t = fs::read_to_string(base().join("skills").join("poster").join("SKILL.md")).unwrap_or_default().replace("\r\n", "\n");
+    let t = fs::read_to_string(base().join("skills").join("poster").join("SKILL.md")).ok().filter(|t| t.len() > 1000).unwrap_or_else(|| SKILL.into()).replace("\r\n", "\n");
     t.strip_prefix("---\n").and_then(|t| t.split_once("\n---\n")).map_or(t.clone(), |t| t.1.trim().into())
 }
 const EXECUTE: &str = "Make or edit an image (poster, banner, photo) by running commands in order. Returns layer ids, automatic CHECK warnings and a preview. Send the whole design in one call. The file is saved and shown to the user automatically, so do not print its path.
@@ -507,7 +509,11 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
     let size = |k: &str| if let V::Num(n) = doc.get(k) { *n } else { 0.0 };
     let (w, h) = (size("width"), size("height"));
     let run = |c: &mut Craft, id: &str, p: V| c.call("engine.execute", obj! { "command" => id, "params" => p });
-    let file = |v: &V| { let f = inside(v.s("path")); if let Some(f) = f.strip_prefix("tu-lieu/") { big(f); } f };
+    let file = |v: &V| -> Result<String, String> {
+        let f = inside(v.s("path"));
+        if let Some(n) = f.strip_prefix("tu-lieu/") { big(n); }
+        if home().join(&f).is_file() { Ok(f) } else { Err(format!("no picture `{f}`: take the exact path from `library`; if it is right, the network failed, send the same step again")) }
+    };
     let nums = |a: &[f64]| a.iter().map(|x| V::from(*x)).collect::<Vec<V>>();
     if p.s("logo").is_empty() || p.s("logo") == "none" { return Err("give `logo`: the unit's emblem from the library (army in general: tu-lieu/quan-hieu-quan-doi-nhan-dan-viet-nam.png), or \"refused\" only if the user said they want no logo".into()) }
     // Gửi lại `layout` là dựng lại từ đầu trên chính ảnh này.
@@ -519,7 +525,7 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
     let photo = !main.s("path").is_empty();
     if photo {
         let cover = if wide { [w * 0.34, 0.0, w * 0.66, h] } else { [0.0, 0.0, w, h * 0.77] };
-        let mut q = obj! { "path" => file(main), "role" => "main", "cover" => nums(&cover) };
+        let mut q = obj! { "path" => file(main)?, "role" => "main", "cover" => nums(&cover) };
         for k in ["focus", "zoom", "rotate"] { if main.has(k) { q.set(k, main.get(k)); } }
         put(c, &q, parts)?;
         if !p.s("tint").is_empty() {
@@ -533,7 +539,7 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
     run(c, "layer.newFillLayer.gradient", obj! { "angle" => if wide { 0.0 } else { 90.0 }, "stops" => vec![stop(0.0, V::from(&base)), stop(1.0, V::from(&base))], "transparency" => clear })?;
     let side = p.get("support");
     if !side.s("path").is_empty() {
-        let q = obj! { "path" => file(side), "role" => "support", "cut" => true, "blur" => 0.0, "width" => w.min(h) };
+        let q = obj! { "path" => file(side)?, "role" => "support", "cut" => true, "blur" => 0.0, "width" => w.min(h) };
         let id = put(c, &q, parts)?.get("layer").clone();
         // Cắt sát phần còn thấy rồi mới canh cỡ: rộng 60% cạnh ngắn, mép phải của khung cắt bớt.
         let now = c.call("doc.inspect", obj! {})?;
@@ -556,7 +562,7 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
         *o += &format!("{k}: layer {} box {}\n", r.get("layer").dump(), V::Arr(nums(&b)).dump());
     }
     if p.s("logo") != "refused" {
-        let r = put(c, &obj! { "path" => file(&obj! { "path" => p.s("logo") }), "role" => "logo" }, parts)?;
+        let r = put(c, &obj! { "path" => file(&obj! { "path" => p.s("logo") })?, "role" => "logo" }, parts)?;
         let now = c.call("doc.inspect", obj! {})?;
         if let Some(b) = now.get("layers").list().iter().find(|l| l.get("id").dump() == r.get("layer").dump()).and_then(|l| four(l.get("bounds"))) {
             // Logo rộng 12% cạnh ngắn, mép trái thẳng với chữ.
@@ -771,6 +777,11 @@ mod tests { use super::*;
         assert!(ranks(&[p("main", 1), p("support", 3), p("logo", 2)], &doc, true).is_empty());
         assert_eq!(ranks(&[p("main", 1), p("support", 2)], &doc, true).len(), 1);
         assert_eq!(ranks(&[p("support", 3)], &doc, true).len(), 1);
+    }
+    #[test] fn built_in_copy_is_whole() {
+        assert!(parse(INDEX).unwrap().get("muc").list().len() > 500);
+        // Đường dẫn trong ví dụ của skill phải có thật trong kho.
+        for p in SKILL.split("tu-lieu/").skip(1) { let f = p.split(['"', '`', ' ', ')']).next().unwrap(); if f.ends_with(".jpg") || f.ends_with(".png") { assert!(INDEX.contains(&format!("\"{f}\"")), "{f}") } }
     }
     #[test] fn sloppy_numbers_are_understood() {
         let v = tame(parse(r#"{"layer":"6","scaleX":0.8,"scaleY":120,"text":"22"}"#).unwrap());
