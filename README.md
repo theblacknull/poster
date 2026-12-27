@@ -11,7 +11,7 @@ Plugin làm poster cho Galoa. Bật Poster trong Cài đặt của Galoa là plu
 
 ## Cách plugin làm việc với người dùng
 
-Hiểu ý → tìm trong kho → không có thì bày mẫu phổ biến → chưa thích thì tải mẫu mới theo ý → vẽ → người dùng bấm vào ảnh để sửa. Poster không in dòng nguồn ảnh; nguồn ảnh tải về nằm ở `Ảnh\Galoa\tai-ve\NGUON.txt`.
+Hỏi 6 câu (sự kiện, đơn vị, mẫu, hình chính, chữ, nơi dùng; bỏ trống thì tự chọn) → chốt chính và phụ → tìm hình trong kho → vẽ → soi lỗi → giao. Lệnh `layout` tự lo thứ bậc: hình chính to và nét, hình phụ nhỏ và mờ, logo gọn ở góc. Kho không có mẫu thì bày mẫu phổ biến, chưa thích thì tải mẫu mới. Poster không in dòng nguồn ảnh; nguồn ảnh tải về nằm ở `Ảnh\Galoa\tai-ve\NGUON.txt`.
 
 Ứng dụng khác dùng được qua MCP: giải nén `photocraft-cli.exe.gz` thành `bin/photocraft-cli.exe` rồi chạy `bin/poster.exe`.
 
