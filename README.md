@@ -3,7 +3,7 @@
 Plugin làm poster cho Galoa. Bật Poster trong Cài đặt của Galoa là plugin tự tải về, không phải cài gì thêm.
 
 - `skills/poster/SKILL.md`: skill thiết kế (bố cục, màu, chữ, cách soát lỗi). AI đọc trước khi vẽ.
-- `bin/poster.exe`: công cụ của plugin, một máy chủ MCP: `skill`, `library` (tìm trong kho), `download` (tìm và tải mẫu mới từ Wikimedia Commons), `search`, `execute` (tạo và sửa ảnh). Mã nguồn ở `cong-cu/`, Rust, không dùng thư viện ngoài.
+- `bin/poster.exe`: công cụ của plugin, một máy chủ MCP: `skill`, `library` (tìm trong kho), `download` (tìm và tải mẫu mới từ Wikimedia Commons), `split` (tách một ảnh có sẵn thành nền, chi tiết và chữ sửa được rồi ghép lại), `search`, `execute` (tạo và sửa ảnh), `finish` (máy đo rồi mắt nhìn trước khi giao, đạt thì cất vào kho trên máy), `keep` (lưu một ảnh làm mẫu). Mã nguồn ở `cong-cu/`, Rust, không dùng thư viện ngoài.
 - `bin/photocraft-cli.exe.gz`: chương trình xử lý ảnh chạy ngầm, Windows 64 bit. Giải nén ra khoảng 123 MB.
 - `bin/vcruntime140.dll`: thư viện chạy của Microsoft mà chương trình trên cần.
 - `tu-lieu/`: kho ảnh có nhãn để AI tra khi vẽ về Quân đội: cầu vai từng cấp, phù hiệu, cờ, hoạ tiết rằn ri, ảnh người thật, tranh cổ động mẫu, ngày kỷ niệm, phông hội nghị. Có thêm Công an, Dân quân tự vệ, Đoàn thanh niên. Ảnh báo chí chỉ ghi mô tả và bài gốc, không chứa tệp. `index.json` là nhãn, `NGUON.md` ghi tác giả và giấy phép từng ảnh. Công cụ `library` tìm theo nhãn.

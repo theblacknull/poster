@@ -1,7 +1,9 @@
 //! Công cụ của plugin Poster, chạy như một máy chủ MCP: `skill` đọc skill thiết kế, `library` tìm trong kho theo nhãn, `download` tìm mẫu mới trên mạng và tải về,
 //! `search` tìm lệnh, `execute` chạy một loạt lệnh PhotoCraft. Giữ một phiên `photocraft-cli serve` tới khi bên gọi tắt.
 //! PhotoCraft chỉ đọc và ghi được trong thư mục `Ảnh\Galoa`. Không dùng thư viện ngoài.
+mod chot;
 mod json;
+mod split;
 use json::{parse, V};
 use std::{env, fs, io::{stdin, stdout, BufRead, BufReader, Write}, os::windows::process::CommandExt, path::{Path, PathBuf}, sync::OnceLock, thread, time::{Instant, SystemTime}, process::{Child, ChildStdin, ChildStdout, Command, Stdio}};
 
@@ -44,6 +46,7 @@ fn plain(f: &str) -> bool { !f.is_empty() && f.chars().all(|c| c.is_ascii_alphan
 fn big(f: &str) -> bool { let to = home().join("tu-lieu").join(f); plain(f) && (to.is_file() || small(&format!("main/tu-lieu/anh/{f}"), &to)) }
 /// Ảnh nhỏ để AI xem. Ảnh chỉ có trên máy (kho mạng không chứa) nằm trong `tu-lieu\nho`.
 fn thumb(f: &str) -> Option<String> {
+    if f.starts_with("kho-mau/") { return chot::small_of(f) }
     if !plain(f) { return None }
     let j = f.replace(".png", ".jpg");
     let (mine, kept) = (home().join("tu-lieu").join("nho").join(&j), base().join("tu-lieu").join("nho").join(&j));
@@ -51,10 +54,32 @@ fn thumb(f: &str) -> Option<String> {
     fs::read(at).ok().map(|b| b64(&b))
 }
 /// Tra kho, mỗi thứ cách nhau bằng `;`. Trả về ít nhất có thể: hai mục đầu có mô tả, còn lại chỉ tên tệp; chỉ kèm vài ảnh nhỏ, ảnh lớn đợi tới lúc `place`.
+/// Ảnh Galoa đã làm ra (có tệp lớp .pcraft), mới nhất trước.
+fn made() -> Vec<String> {
+    let mut l: Vec<(SystemTime, String)> = fs::read_dir(home()).into_iter().flatten().flatten().filter_map(|e| {
+        let n = e.file_name().to_string_lossy().into_owned();
+        (n.ends_with(".pcraft") && n != "mau-tham-khao.pcraft").then(|| (e.metadata().and_then(|m| m.modified()).unwrap_or(SystemTime::UNIX_EPOCH), n))
+    }).collect();
+    l.sort_by(|a, b| b.0.cmp(&a.0));
+    l.into_iter().take(20).map(|x| x.1).collect()
+}
+/// Của riêng người dùng: kho mẫu trên máy và các ảnh đã làm.
+fn yours(q: &str, show: bool) -> Result<(String, Vec<String>), String> {
+    let (lib, made) = (chot::own(), made());
+    if lib.is_empty() && made.is_empty() { return Err("The user has no picture of their own yet: finished posters and pictures they ask to keep go there".into()) }
+    let hit: Vec<&V> = pick(&lib, q, false).into_iter().filter(|e| covers(e, q)).collect();
+    let hit = if hit.is_empty() { lib.iter().collect() } else { hit };
+    let mut o = if hit.is_empty() { "The library on this computer holds no sample yet.\n".into() } else if show { gallery(&hit, "These are the user's OWN samples, on this computer.\n")? }
+        else { hit.iter().take(12).map(|e| format!("- {} [{}]\n", e.s("ten"), e.s("o"))).collect::<String>() };
+    if !made.is_empty() { o += &format!("Pictures already made here, newest first. To change one: `execute` with \"open\" and that name, never `split`, and the step `words` for wording: {}\n", made.join(", ")) }
+    Ok((o, vec![]))
+}
 fn library(q: &str, show: bool) -> Result<(String, Vec<String>), String> {
     let all = index()?;
+    let own_lib = chot::own();
     if show {
-        let hit: Vec<&V> = pick(all, q, false).into_iter().filter(|e| covers(e, q)).collect();
+        // Kho trên máy trước, kho chung sau.
+        let hit: Vec<&V> = pick(&own_lib, q, false).into_iter().chain(pick(all, q, false)).filter(|e| covers(e, q)).collect();
         if !hit.is_empty() { if let Ok(s) = gallery(&hit, "") { return Ok((s, vec![])) } }
         // Mẫu phổ biến chỉ bày một lần: bày lại sẽ đè lên mẫu vừa tải theo ý người dùng.
         static ONCE: OnceLock<()> = OnceLock::new();
@@ -67,32 +92,41 @@ fn library(q: &str, show: bool) -> Result<(String, Vec<String>), String> {
     if let Some(f) = own.iter().find(|f| f.eq_ignore_ascii_case(q.trim())) {
         let mut c = Craft::start()?;
         c.call("doc.open", obj! { "path" => f })?;
-        let (d, b) = (c.call("doc.inspect", obj! {})?, c.call("doc.render", obj! { "maxSide" => 560 })?.s("base64").to_string());
+        let (d, b) = (c.call("doc.inspect", obj! {})?, c.call("doc.render", obj! { "maxSide" => 1100 })?.s("base64").to_string());
         return Ok((format!("{f} {}x{}. Use it with `place` {{path:\"{f}\"}}", d.get("width").dump(), d.get("height").dump()), vec![b]))
     }
     let parts: Vec<&str> = q.split([';', '\n']).map(str::trim).filter(|p| !p.is_empty()).take(8).collect();
     let (mut o, mut want) = (String::new(), vec![]);
     for p in &parts {
-        let hit = pick(all, p, true);
+        let near: Vec<&V> = pick(&own_lib, p, true).into_iter().filter(|e| covers(e, p)).take(2).collect();
+        let mine = near.len();
+        let hit: Vec<&V> = near.into_iter().chain(pick(all, p, true)).collect();
         if parts.len() > 1 { o += &format!("# {p}\n") }
         if hit.is_empty() { o += "nothing\n"; continue }
-        for (i, e) in hit.iter().take(2).enumerate() {
+        for (i, e) in hit.iter().take(mine + 2).enumerate() {
             let (f, m) = (e.s("tep"), e.s("mo_ta"));
             let cut = [". Chỉ xem để", ". Ảnh báo chí"].iter().filter_map(|x| m.find(x)).min();
             o += &format!("- {}: {}", e.s("ten"), &m[..cut.unwrap_or(m.len())]);
-            if plain(f) {
+            if e.has("o") {
+                o += &format!(" [{} {}x{}] from the user's own library", e.s("o"), e.get("w").dump(), e.get("h").dump());
+                if want.len() < 4 { want.push((e.s("o"), e.s("ten"))) }
+            } else if plain(f) {
                 o += &format!(" [tu-lieu/{f} {}x{}]{}", e.get("w").dump(), e.get("h").dump(), if cut.is_some() { " look only, never place" } else { "" });
                 if want.len() < 4 && (i == 0 || parts.len() == 1) { want.push((f, e.s("ten"))) }
             }
             o.push('\n');
         }
-        let more: Vec<&str> = hit.iter().skip(2).take(4).map(|e| if e.s("tep").is_empty() { e.s("ten") } else { e.s("tep") }).collect();
+        let more: Vec<&str> = hit.iter().skip(mine + 2).take(4).map(|e| if e.s("tep").is_empty() { e.s("ten") } else { e.s("tep") }).collect();
         if !more.is_empty() { o += &format!("also: {}\n", more.join(", ")) }
     }
     let none = !parts.is_empty() && o.lines().all(|l| l == "nothing" || l.starts_with('#'));
     // Ảnh thật dán được luôn kể ra, để AI không lấy phù hiệu hay hình vẽ làm hình chính.
     for (tag, say) in [("ảnh chính", "Real photos ready to be the MAIN picture (take the one that fits the unit)"), ("ảnh phụ", "Ready as SUPPORT")] {
-        let l: Vec<String> = all.iter().filter(|e| e.get("nhan").list().iter().any(|t| t.str() == tag)).map(|e| format!("- tu-lieu/{}: {}", e.s("tep"), clip(e.s("mo_ta"), 110))).collect();
+        // Hợp với câu hỏi thì đứng trước; chỉ kể năm ảnh cho gọn.
+        let near: Vec<*const V> = parts.iter().flat_map(|p| pick(all, p, false)).map(|e| e as *const V).collect();
+        let mut l: Vec<&V> = all.iter().filter(|e| e.get("nhan").list().iter().any(|t| t.str() == tag)).collect();
+        l.sort_by_key(|e| near.iter().position(|n| std::ptr::eq(*n, *e)).unwrap_or(99));
+        let l: Vec<String> = l.into_iter().take(5).map(|e| format!("- tu-lieu/{}: {}", e.s("tep"), clip(e.s("mo_ta"), 110))).collect();
         if !l.is_empty() { o += &format!("{say}:\n{}\n", l.join("\n")) }
     }
     if !own.is_empty() { o += &format!("Pictures the user has in the folder, ready for `place` (query one name to see it): {}\n", own.join(", ")) }
@@ -274,8 +308,11 @@ fn skill() -> String {
 }
 const EXECUTE: &str = "Make or edit an image (poster, banner, photo) by running commands in order. Returns layer ids, automatic CHECK warnings and a preview. Send the whole design in one call. The file is saved and shown to the user automatically, so do not print its path.
 Start with `new` or `open`, else it continues the current image. Each step is {\"command\":\"text\",\"params\":{...}}; `command` must be a name below or from `search`. \"$3\" inside params is the layer made by the 3rd step of this call. px from the top left; boxes are [x,y,width,height]. New layers go on top.
-layout {main:{path,focus:[0..1,0..1] the subject's centre in the photo,zoom:1..2.5,rotate},support:{path,flip}?,logo:path,headline:\"2 lines\",sub,tint:\"#hex\"? (grey sky or dull photo only),color:\"#hex\"? dark colour behind the words, default from the photo} builds a finished, correctly ranked poster in ONE step. ALWAYS start a new poster with it alone; then change single layers only if the preview needs it. Without main it is a words-only poster. To change the photo, colour or layout later, send `layout` again with all its params; never move or scale its layers by hand.
+Start every new design with ONE of these two, alone; each builds a finished, correctly ranked design. To change it later send the same command again with all its params; never move its layers by hand.
+layout {main:{path,focus:[0..1,0..1] the subject's centre,zoom:1..2.5,rotate},support:{path,flip}?,logo:path,headline:\"2 lines\",sub,tint:\"#hex\"? (grey sky or dull photo),color:\"#hex\"? dark colour behind the words} poster with one large photo. Without main: words only.
+stage {title:\"Cuộc thi\",headline:\"2-3 lines\",place:\"Hà Nội, ngày ...\",logos:[{path,name}],emblems:true?,main:path?} wide backdrop (new 2000x1333) for contests, conferences, ceremonies: red silk, sun rays, logos, real soldiers.  emblems = Party emblem and star, only for state or army events. Leave main out for the standard photo.
 text {text,box,color,font=Segoe UI,weight=700,align=center|left|right} scales the text to fill the box, never overflowing. ALWAYS use it for text. \\n makes lines. With \"layer\" it replaces that text layer.
+words {from:\"7/5/2027\",to:\"7/5/2028\"} changes wording in place, in every text layer holding `from`; colour, font, place stay. ALWAYS use it to change what a finished image says; to \"\" removes the words.
 icon {emoji,box} draws any emoji as a big, detailed 3D illustration fitted in the box. Only for cheerful subjects without photos; never for the army, ceremonies or people.
 layer.newFillLayer.gradient {from,to,angle=90,style:linear|radial}, or a fade that lets the photo show: {angle:90,stops:[[0,\"#0a2c57\"],[1,\"#0a2c57\"]],transparency:[[0,100],[0.2,100],[0.62,0],[1,0]]} (0 = bottom, 100 = opaque)
 shape.create {kind:rect|roundedRect|ellipse|triangle|polygon|star|line|path,rect:[x,y,w,h],radii,sides,starRatio,from:[x,y],to:[x,y],weight,fill:\"#hex\"|{gradient:{stops:[[0,\"#hex\"],[1,\"#hex\"]],angle}}|null,stroke:{width,color},path:{subpaths:[{closed,knots:[[x,y]|{anchor,in,out}]}]}}
@@ -285,8 +322,7 @@ type.setStyle {layer,color:\"#hex\"} recolours text; shape.edit {layer,fill:\"#h
 edit.transform {layer,scaleX,scaleY,rotate,dx,dy} (% deg px); layer.moveTo {layer,target,position:above|below}; layer.delete {layer}
 place {path,role,width:px,center:[x,y],cut:true?,flip:true?,rotate:deg?,blur:px?} adds a photo from the folder (paths from `library` or `download`). ALWAYS give role: main = the one subject, large, sharpened for you; support = small, blurred for you; background = covers the canvas, blurred; logo = small, sharp. cut removes a plain background. Never blur the main picture; if it FAILED, fix the path, never swap the photo for a drawing; image.imageSize {width,height}; image.crop {x,y,width,height}; image.autoTone {}; layer.removeBackground {}; image.adjustments.brightnessContrast {brightness,contrast}
 Fonts safe for Vietnamese: Segoe UI (weight 900 for headlines), Bahnschrift, Inter, Palatino Linotype (elegant), Arial, Times New Roman. No others.
-Before a new design call `skill` once and follow it.
-To recolour or change something, resend only the affected steps with the same text and box. If CHECK reports a problem or the preview looks bad, you must send one more `execute` that fixes only those layers.";
+To recolour or change something, resend only the affected steps with the same text and box. CHECK lines must be fixed. An image is finished only when `finish` answers DONE.";
 
 /// Chỉ cho lệnh dựng và sửa ảnh; lệnh đụng tới tệp, cài đặt hay tải về thì không.
 fn allowed(id: &str) -> bool {
@@ -316,6 +352,18 @@ impl Craft {
         let _ = fs::remove_file(p);
         bmp(&b).ok_or("bad picture".into())
     }
+    /// Độ trong suốt từng điểm của ảnh đang mở.
+    fn alpha(&mut self) -> Result<Vec<u8>, String> {
+        let n = format!("~$galoa-{}.bmp", self.child.id());
+        self.call("doc.save", obj! { "path" => n.clone() })?;
+        let b = fs::read(home().join(&n)).map_err(|e| e.to_string())?;
+        let _ = fs::remove_file(home().join(n));
+        let p = bmp(&b).ok_or("bad picture")?;
+        if b[28] != 32 { return Err("no transparency".into()) }
+        let (at, w, h) = (u32::from_le_bytes(b[10..14].try_into().unwrap()) as usize, p.w as usize, p.h as usize);
+        let up = i32::from_le_bytes(b[22..26].try_into().unwrap()) > 0;
+        Ok((0..h).flat_map(|y| { let r = at + w * 4 * if up { h - 1 - y } else { y }; (0..w).map(move |x| r + x * 4 + 3) }).map(|i| b[i]).collect())
+    }
     fn call(&mut self, method: &str, params: V) -> Result<V, String> {
         self.n += 1;
         writeln!(self.stdin, "{}", obj! { "id" => self.n, "method" => method, "params" => params }.dump()).and_then(|_| self.stdin.flush()).map_err(|e| e.to_string())?;
@@ -326,11 +374,32 @@ impl Craft {
     }
 }
 #[derive(Default)]
-struct Tools { craft: Option<Craft>, list: Vec<(String, String, String)>, name: String, items: Vec<Item>, read: bool, saved: Option<Instant>, stamp: Option<SystemTime> }
+struct Tools { craft: Option<Craft>, list: Vec<(String, String, String)>, name: String, items: Vec<Item>, read: bool, saved: Option<Instant>, stamp: Option<SystemTime> , live: bool, split: bool, brief: V, faults: Vec<String>, round: u8, shown: bool }
 /// Chữ và hình đã đặt, để tự soát chồng chéo và màu chìm. `r` là trái, trên, phải, dưới; `ink` là màu chữ, None là hình.
 struct Item { layer: i64, what: String, r: [f64; 4], ink: Option<u32> }
 impl Tools {
     fn craft(&mut self) -> Result<&mut Craft, String> { if self.craft.is_none() { self.craft = Some(Craft::start()?) } Ok(self.craft.as_mut().unwrap()) }
+    /// Mở lại ảnh đang làm khi bộ vẽ đã nghỉ, hoặc khi người dùng vừa sửa ở bảng ảnh.
+    fn wake(&mut self) -> Result<(), String> {
+        let edited = self.stamp.is_some() && stamp(&self.name).is_some_and(|t| Some(t) != self.stamp);
+        if self.live && !edited { return Ok(()) }
+        let p = format!("{}.pcraft", self.name);
+        self.craft()?.open(&p)?;
+        (self.live, self.stamp) = (true, stamp(&self.name));
+        Ok(())
+    }
+    fn after_split(&mut self, name: String, a: &V) {
+        let said: Vec<&str> = a.get("texts").list().iter().map(|t| t.s("text")).collect();
+        (self.stamp, self.saved) = (stamp(&name), Some(Instant::now()));
+        // Làm lại cùng một mẫu là vòng sửa kế tiếp, mẫu khác thì đếm lại từ đầu.
+        if self.brief.s("sample") != a.s("path") { self.round = 0 }
+        (self.name, self.live, self.split, self.shown) = (name, false, true, true);
+        self.items.clear();
+        self.faults.clear();
+        self.brief = obj! { "event" => clip(&said.join(" "), 90), "words" => said.join("; "), "sample" => a.s("path") };
+    }
+    /// Rảnh thì tắt bộ vẽ cho nhẹ máy; ảnh đã lưu, cần thì `wake` mở lại.
+    fn rest(&mut self) { self.craft = None; self.live = false; }
     fn search(&mut self, q: &[V]) -> Result<String, String> {
         if self.list.is_empty() { self.list = self.craft()?.call("engine.commands", obj! {})?.list().iter().filter(|c| allowed(c.s("id"))).map(|c| (c.s("id").into(), c.s("label").into(), c.s("params").into())).collect() }
         let mut o = String::new();
@@ -351,20 +420,24 @@ impl Tools {
             c.call("doc.new", a.get("new").clone())?;
             self.items.clear();
             self.name = free(&home(), &slug(a.s("name")));
+            (self.live, self.split, self.brief, self.round, self.stamp) = (true, false, a.get("brief").clone(), 0, None);
         } else if a.has("open") && slug(Path::new(a.s("open")).file_stem().unwrap_or_default().to_string_lossy().as_ref()) != self.name {
             // Bản còn đủ lớp thì mở bản đó.
             let p = Path::new(a.s("open")).file_name().unwrap_or_default().to_string_lossy().into_owned();
             let own = format!("{}.pcraft", tidy(&p));
             let p = if home().join(&own).is_file() { own } else { p };
             self.craft()?.open(&p)?;
+            (self.live, self.split, self.brief, self.round, self.stamp, self.saved) = (true, true, V::Null, 0, None, None);
             if self.name != Path::new(&p).file_stem().unwrap_or_default().to_string_lossy() { self.items.clear() }
             self.name = free(&home(), &slug(Path::new(&p).file_stem().unwrap_or_default().to_string_lossy().as_ref()));
         }
         if self.name.is_empty() { return Err("No image yet: give `new` {width,height} or `open`".into()) }
         // Người dùng vừa sửa ở bảng ảnh thì nạp bản đó rồi mới làm tiếp.
-        if !a.has("new") && self.stamp.is_some() && self.stamp != stamp(&self.name) { let p = format!("{}.pcraft", self.name); self.craft()?.open(&p)?; }
+        if !a.has("new") { self.wake()? }
         // Sửa ngay sau khi vẽ thì ghi tiếp vào tệp đó; để lâu mới sửa thì thành bản mới, giữ bản cũ.
-        if !a.has("new") && self.saved.is_some_and(|t| t.elapsed().as_secs() > 90) { self.name = free(&home(), self.name.trim_end_matches(|c: char| c.is_ascii_digit()).trim_end_matches('-')) }
+        if !a.has("new") && self.saved.is_some_and(|t| t.elapsed().as_secs() > 90) { self.name = free(&home(), stem(&self.name)) }
+        // Mở ảnh cũ mà đặt tên mới thì bản cũ giữ nguyên.
+        if a.has("open") && !a.s("name").is_empty() && slug(a.s("name")) != self.name { self.name = free(&home(), &slug(a.s("name"))) }
         // Vừa mở ảnh có sẵn: kể các lớp để biết đường mà sửa; chỉ mở thôi thì chưa ghi gì.
         let known = if a.has("open") { list(self.craft()?.call("doc.inspect", obj! {})?.get("layers").list()) } else { String::new() };
         if !known.is_empty() && a.get("steps").list().is_empty() { let see = self.craft()?.call("doc.render", obj! { "maxSide" => 720 })?.s("base64").to_string(); return Ok((format!("Opened. {known}Now send the steps without `open`."), see)) }
@@ -373,7 +446,7 @@ impl Tools {
         let (mut made, mut o, mut parts) = (vec![], known, vec![]);
         for (i, s) in a.get("steps").list().iter().enumerate() {
             let (id, p) = (s.s("command"), tame(refs(s.get("params"), &made)));
-            let r = if id == "layout" { layout(c, &p, &mut items, &mut parts, &mut o) } else if matches!(id, "text" | "icon") { fit(c, id == "icon", &p, &mut items) } else if id == "place" { let mut p = p; let f = inside(p.s("path")); if let Some(f) = f.strip_prefix("tu-lieu/") { big(f); } p.set("path", f); put(c, &p, &mut parts) } else if !allowed(id) { Err("command not allowed".into()) } else { c.call("engine.execute", obj! { "command" => id, "params" => if p == V::Null { obj! {} } else { p } }) };
+            let r = if id == "layout" { layout(c, &p, &mut items, &mut parts, &mut o) } else if id == "stage" { stage(c, &p, &mut items, &mut parts) } else if id == "words" { words_to(c, &p) } else if matches!(id, "text" | "icon") { fit(c, id == "icon", &p, &mut items) } else if id == "place" { let mut p = p; let f = inside(p.s("path")); if let Some(f) = f.strip_prefix("tu-lieu/") { big(f); } p.set("path", f); put(c, &p, &mut parts) } else if !allowed(id) { Err("command not allowed".into()) } else { c.call("engine.execute", obj! { "command" => id, "params" => if p == V::Null { obj! {} } else { p } }) };
             match r {
                 Ok(r) => {
                     made.push(r.get("layer").clone());
@@ -388,15 +461,39 @@ impl Tools {
         for x in ["png", "pcraft"] { c.call("doc.save", obj! { "path" => format!("{name}.{x}") })?; }
         let see = c.call("doc.render", obj! { "maxSide" => 720 })?.s("base64").to_string();
         let doc = c.call("doc.inspect", obj! {})?;
+        let c2 = doc.clone();
         let mut bad = ranks(&parts, &doc, a.has("new"));
         bad.extend(check(doc, &mut items, &c.picture()?));
         self.items = items;
-        (self.saved, self.stamp) = (Some(Instant::now()), stamp(&name));
-        let done = bad.is_empty() && !o.contains(" FAILED: ") && a.get("steps").list().iter().any(|s| s.s("command") == "layout");
+        (self.saved, self.stamp, self.shown) = (Some(Instant::now()), stamp(&name), false);
+        // Chỉ giữ lỗi về vai chính, phụ và lệnh hỏng; lỗi bố cục được đo lại lúc chốt.
+        self.faults = o.lines().filter(|l| l.contains(" FAILED: ")).map(|l| clip(l, 160)).chain(ranks(&parts, &c2, a.has("new"))).collect();
+        let done = bad.is_empty() && self.faults.is_empty();
         for b in bad { o += &format!("CHECK: {b}\n") }
-        if done { o += "FINISHED: no faults. Do not change anything; tell the user it is done, in one sentence.\n" }
+        let see = if done { self.shown = true; o += &chot::ask(&self.brief.s("words").replace(';', " |")); self.craft()?.call("doc.render", obj! { "maxSide" => 1100 })?.s("base64").to_string() } else { see };
+        if !done { o += "Fix these in one `execute`.\n" }
         Ok((format!("{SAVED}{}\n{o}", home().join(format!("{name}.png")).display()), see))
     }
+}
+/// Bỏ số thứ tự bản ở cuối tên (`-2`), nhưng ngày tháng trong tên thì giữ.
+fn stem(n: &str) -> &str {
+    match n.rsplit_once('-') { Some((b, k)) if k.len() < 3 && k.parse::<u32>().is_ok_and(|k| k > 1) && home().join(format!("{b}.png")).is_file() => b, _ => n }
+}
+fn run(c: &mut Craft, id: &str, p: V) -> Result<V, String> { c.call("engine.execute", obj! { "command" => id, "params" => p }) }
+/// Đổi câu chữ ngay trong lớp cũ: màu, phông, cỡ, chỗ đứng giữ nguyên.
+fn words_to(c: &mut Craft, p: &V) -> Result<V, String> {
+    let (from, to) = (p.s("from").trim(), p.s("to").trim());
+    if from.is_empty() { return Err("`words` needs from and to".into()) }
+    let doc = c.call("doc.inspect", obj! {})?;
+    let l: Vec<(V, String)> = doc.get("layers").list().iter().filter(|l| l.s("kind") == "Type").map(|l| (l.get("id").clone(), l.at("text.text").str().to_string())).collect();
+    let (mut last, mut n) = (V::Null, 0);
+    for (id, t) in &l {
+        let new = if t.contains(from) { t.replace(from, to) } else if t.replace('\n', " ") == from { to.to_string() } else { continue };
+        if new.trim().is_empty() { run(c, "layer.delete", obj! { "layer" => id.clone() })?; } else { run(c, "type.edit", obj! { "layer" => id.clone(), "text" => new })?; }
+        (last, n) = (id.clone(), n + 1);
+    }
+    if n == 0 { return Err(format!("no text layer holds \"{from}\". The words are: {}", l.iter().map(|x| x.1.replace('\n', " ")).collect::<Vec<_>>().join(" | "))) }
+    Ok(obj! { "layer" => last })
 }
 /// Các lớp của ảnh, trên cùng trước.
 fn list(l: &[V]) -> String {
@@ -414,18 +511,20 @@ fn fit(c: &mut Craft, icon: bool, p: &V, items: &mut Vec<Item>) -> Result<V, Str
     let font = if icon { "Segoe UI Emoji" } else if ["Bahnschrift", "Inter", "Palatino Linotype", "Arial", "Times New Roman"].contains(&p.s("font")) { p.s("font") } else { "Segoe UI" };
     let ink = if p.s("color").is_empty() { "#111111" } else { p.s("color") };
     let align = if matches!(p.s("align"), "left" | "right") { p.s("align") } else { "center" };
-    let put = |c: &mut Craft, x: f64, y: f64, size: f64| {
+    let put = |c: &mut Craft, x: f64, y: f64, size: f64, wide: f64| {
         let mut o = obj! { "text" => t, "x" => x, "y" => y, "size" => size, "font" => font, "color" => ink, "align" => align };
-        if !icon { o.set("weight", if let V::Num(n) = p.get("weight") { *n } else { 700.0 }); }
+        if !icon { o.set("weight", if let V::Num(n) = p.get("weight") { *n } else { 700.0 }); if p.b("italic") { o.set("italic", V::Bool(true)); } if p.b("thick") { o.set("fauxBold", true); } if wide != 1.0 { o.set("horizontalScale", wide * 100.0); } }
         c.call("engine.execute", obj! { "command" => "type.create", "params" => o })
     };
-    let first = put(c, 0.0, 0.0, 100.0)?;
+    let first = put(c, 0.0, 0.0, 100.0, 1.0)?;
     let m = four(first.get("boundsLTRB")).ok_or("could not measure the text")?;
     let k = (b[2] / (m[2] - m[0]).max(1.0)).min(b[3] / (m[3] - m[1]).max(1.0)).min(12.9);
+    // `stretch`: cao vừa ô rồi bóp hay giãn bề ngang cho bằng ô, để chữ thay vào đúng chỗ chữ cũ.
+    let (k, wide) = if p.b("stretch") { let k = (b[3] / (m[3] - m[1]).max(1.0)).min(12.9); (k, (b[2] / ((m[2] - m[0]) * k).max(1.0)).clamp(0.45, 1.7)) } else { (k, 1.0) };
     c.call("engine.execute", obj! { "command" => "layer.delete", "params" => obj! { "layer" => first.get("layer") } })?;
-    let (w, h) = ((m[2] - m[0]) * k, (m[3] - m[1]) * k);
+    let (w, h) = ((m[2] - m[0]) * k * wide, (m[3] - m[1]) * k);
     let left = b[0] + match align { "left" => 0.0, "right" => b[2] - w, _ => (b[2] - w) / 2.0 };
-    let r = put(c, left - m[0] * k, b[1] + (b[3] - h) / 2.0 - m[1] * k, 100.0 * k)?;
+    let r = put(c, left - m[0] * k * wide, b[1] + (b[3] - h) / 2.0 - m[1] * k, 100.0 * k, wide)?;
     let at = four(r.get("boundsLTRB")).unwrap_or_default();
     // Bỏ lớp được thay: lớp ghi rõ trong `layer`, hoặc chính chữ, hình đó đang nằm ở cùng chỗ.
     let (what, id) = (clip(&t.replace('\n', " "), 24), if let V::Num(n) = p.get("layer") { *n as i64 } else { -1 });
@@ -508,7 +607,6 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
     let doc = c.call("doc.inspect", obj! {})?;
     let size = |k: &str| if let V::Num(n) = doc.get(k) { *n } else { 0.0 };
     let (w, h) = (size("width"), size("height"));
-    let run = |c: &mut Craft, id: &str, p: V| c.call("engine.execute", obj! { "command" => id, "params" => p });
     let file = |v: &V| -> Result<String, String> {
         let f = inside(v.s("path"));
         if let Some(n) = f.strip_prefix("tu-lieu/") { big(n); }
@@ -572,6 +670,53 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
     }
     Ok(obj! {})
 }
+/// Dựng phông sân khấu khổ ngang: nền tia nắng và lụa đỏ, hàng logo, tên chương trình, nội dung, nơi và ngày, ảnh thật ở dưới.
+fn stage(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, i64, f64)>) -> Result<V, String> {
+    const MAIN: &str = "tu-lieu/anh-that-doi-danh-du-ba-quan-chung-voi-quan-ky.jpg";
+    let doc = c.call("doc.inspect", obj! {})?;
+    let size = |k: &str| if let V::Num(n) = doc.get(k) { *n } else { 0.0 };
+    let (w, h) = (size("width"), size("height"));
+    if w < h * 1.3 { return Err("stage is a wide backdrop: use new {width:2000,height:1333}, or `layout` for a tall poster".into()) }
+    if p.s("title").is_empty() || p.s("headline").is_empty() { return Err("give `title` (short, like Cuộc thi, Hội nghị) and `headline`".into()) }
+    let get = |f: &str| -> Result<String, String> { let f = inside(f); if let Some(n) = f.strip_prefix("tu-lieu/") { big(n); } if home().join(&f).is_file() { Ok(f) } else { Err(format!("no picture `{f}`: take the exact path from `library`; if it is right, the network failed, send the same step again")) } };
+    let main = if p.s("main").is_empty() { MAIN } else { p.s("main") };
+    // Tách nền chỉ sạch với ảnh đã thử; ảnh khác dễ mất áo, chỉ còn mặt.
+    if main.starts_with("tu-lieu/") && !index()?.iter().any(|e| main.ends_with(e.s("tep")) && !e.s("tep").is_empty() && e.get("nhan").list().iter().any(|t| t.str() == "tách nền được")) { return Err(format!("`{main}` cannot be cut out cleanly. Leave `main` out to use {MAIN}, or pick one labelled \"tách nền được\"")) }
+    // Lấy đủ hình trước rồi mới xoá, vẽ.
+    let (back, silk, main) = (get("tu-lieu/phong-nen-lua-do-tia-nang.jpg")?, get("tu-lieu/phong-lua-do-vat-day.png")?, get(main)?);
+    let mut logos = vec![];
+    for l in p.get("logos").list().iter().take(3) { let f = get(l.s("path"))?; logos.push((f, l.s("name"))) }
+    // Đặt ảnh cho vừa đúng ô [trái, trên, rộng, cao]; `fill` thì kéo cho đầy ô (chỉ dùng cho nền, lụa).
+    let lay = |c: &mut Craft, f: &str, b: [f64; 4], fill: bool| -> Result<V, String> {
+        let r = c.call("doc.place", obj! { "path" => f, "center" => vec![V::from(b[0] + b[2] / 2.0), V::from(b[1] + b[3] / 2.0)], "scale" => 100.0 })?;
+        let m = four(r.get("boundsLTRB")).ok_or("could not measure the picture")?;
+        let (x, y) = (b[2] / (m[2] - m[0]).max(1.0) * 100.0, b[3] / (m[3] - m[1]).max(1.0) * 100.0);
+        run(c, "edit.transform", obj! { "layer" => r.get("layer").clone(), "scaleX" => if fill { x } else { x.min(y) }, "scaleY" => if fill { y } else { x.min(y) } })?;
+        Ok(r.get("layer").clone())
+    };
+    for l in doc.get("layers").list().iter().filter(|l| l.s("name") != "Background") { let _ = run(c, "layer.delete", obj! { "layer" => l.get("id").clone() }); }
+    items.clear();
+    lay(c, &back, [0.0, 0.0, w, h], true)?;
+    if p.b("emblems") {
+        lay(c, &get("tu-lieu/bua-liem-vang.png")?, [w * 0.022, h * 0.035, h * 0.12, h * 0.12], false)?;
+        run(c, "shape.create", obj! { "kind" => "star", "rect" => vec![V::from(w * 0.978 - h * 0.12), V::from(h * 0.035), V::from(h * 0.12), V::from(h * 0.114)], "sides" => 5, "starRatio" => 0.382, "fill" => "#ffde00" })?;
+    }
+    put(c, &obj! { "path" => main, "role" => "main", "cut" => true, "width" => w * 0.88, "center" => vec![V::from(w * 0.85), V::from(h * 0.632)] }, parts)?;
+    lay(c, &silk, [0.0, h - w * 0.1533, w, w * 0.1533], true)?;
+    let n = logos.len() as f64;
+    for (i, (f, name)) in logos.iter().enumerate() {
+        let x = w * (0.5 + (i as f64 - (n - 1.0) / 2.0) * 0.2);
+        lay(c, f, [x - h * 0.09, h * 0.03, h * 0.18, h * 0.13], false)?;
+        if !name.is_empty() { fit(c, false, &obj! { "text" => *name, "box" => vec![V::from(x - w * 0.09), V::from(h * 0.172), V::from(w * 0.18), V::from(h * 0.026)], "color" => "#7a0a10", "weight" => 800 }, items)?; }
+    }
+    for (k, b, ink, line, font) in [("title", [0.27, 0.225, 0.46, 0.13], "#c40d16", 0.0055, "Palatino Linotype"), ("headline", [0.15, 0.385, 0.66, 0.155], "#1b2c86", 0.004, "Bahnschrift"), ("place", [0.06, 0.635, 0.3, 0.036], "#1b2c86", 0.0025, "Segoe UI")] {
+        if p.s(k).trim().is_empty() { continue }
+        let r = fit(c, false, &obj! { "text" => p.s(k), "box" => vec![V::from(b[0] * w), V::from(b[1] * h), V::from(b[2] * w), V::from(b[3] * h)], "color" => ink, "weight" => if k == "place" { 700.0 } else { 900.0 }, "font" => font, "italic" => V::Bool(k != "headline") }, items)?;
+        run(c, "layer.layerStyle.stroke", obj! { "layer" => r.get("layer").clone(), "size" => (h * line).round(), "color" => "#ffffff", "position" => "outside" })?;
+        if k == "title" { run(c, "layer.layerStyle.dropShadow", obj! { "layer" => r.get("layer").clone(), "color" => "#5a0a10", "opacity" => 55.0, "distance" => (h * 0.008).round(), "size" => (h * 0.008).round(), "angle" => 120.0 })?; }
+    }
+    Ok(obj! {})
+}
 /// Thứ bậc giữa các hình: phải có đúng một hình chính, hình phụ phải nhỏ hơn hẳn, ảnh chính không bị phóng tới vỡ.
 fn ranks(parts: &[(String, i64, f64)], doc: &V, new: bool) -> Vec<String> {
     let mut o = vec![];
@@ -622,6 +767,9 @@ fn check(doc: V, items: &mut Vec<Item>, pic: &Pic) -> Vec<String> {
     let mut v: Vec<(f64, f64)> = items.iter().map(|i| (i.r[1], i.r[3])).collect();
     v.sort_by(|a, b| a.0.total_cmp(&b.0));
     let mut end = 0.0f64;
+    // Khối chữ nằm giữa trang, trên dưới thoáng gần bằng nhau là cố ý.
+    let (up, down) = (v.first().map_or(0.0, |x| x.0), fh - v.iter().map(|x| x.1).fold(0.0, f64::max));
+    if up.max(down) < up.min(down) * 1.6 { end = up; for x in &mut v { if x.1 >= fh - down - 1.0 { x.1 = fh } } }
     for (a, b) in v.into_iter().chain([(fh, fh)]) { if a - end > fh * 0.17 && !items.is_empty() && flat(pic, end, a) { o.push(format!("empty band from y={end:.0} to y={a:.0}")) } end = end.max(b) }
     o
 }
@@ -711,12 +859,18 @@ fn main() {
     let size = obj! { "type" => "object", "description" => "{width,height,background:\"#hex\"}. Poster 1080x1350 unless asked otherwise" };
     let tools = vec![
         obj! { "name" => "skill", "description" => "The design guide (layouts, palettes, type, checks). Read it first for ANY poster request and follow it, including the question form it tells you to send BEFORE drawing.", "inputSchema" => any() },
-        obj! { "name" => "library", "description" => LIBRARY, "inputSchema" => obj! { "type" => "object", "properties" => obj! { "query" => obj! { "type" => "string", "description" => "Vietnamese labels, e.g. \"cầu vai đại úy hải quân; cờ hải quân; ngày 22/12\"" }, "show" => obj! { "type" => "boolean", "description" => "true when the user asks to see or what samples there are (có mẫu nào...): puts up to 6 numbered samples in the panel beside the chat" } }, "required" => vec![V::from("query")] } },
+        obj! { "name" => "library", "description" => LIBRARY, "inputSchema" => obj! { "type" => "object", "properties" => obj! { "query" => obj! { "type" => "string", "description" => "Vietnamese labels, e.g. \"cầu vai đại úy hải quân; cờ hải quân; ngày 22/12\"" }, "mine" => obj! { "type" => "boolean", "description" => "true when the user means pictures on their own computer: samples they kept, posters made before (có gì trong máy, mẫu của tôi, sửa poster hôm trước)" }, "show" => obj! { "type" => "boolean", "description" => "true when the user asks to see or what samples there are (có mẫu nào...): puts up to 6 numbered samples in the panel beside the chat" } }, "required" => vec![V::from("query")] } },
         obj! { "name" => "download", "description" => DOWNLOAD, "inputSchema" => obj! { "type" => "object", "properties" => obj! { "query" => obj! { "type" => "string", "description" => "2-4 plain English words, e.g. \"peach blossom branch\", \"vintage tea poster\"" }, "page" => obj! { "type" => "integer", "description" => "2, 3... for more of the same" } }, "required" => vec![V::from("query")] } },
+        obj! { "name" => "split", "description" => "Take a flat picture (a sample poster the user gave) apart into background, details and live text, then put it back together with every piece editable. ALWAYS use it to remake, follow or reword a sample poster. First call: path only; it returns the picture with numbered frames. Second call: texts and details.", "inputSchema" => obj! { "type" => "object", "properties" => obj! { "path" => kind("string"), "name" => obj! { "type" => "string", "description" => "short file name for the result" }, "texts" => obj! { "type" => "array", "items" => any() }, "details" => obj! { "type" => "array", "items" => any() } }, "required" => vec![V::from("path")] } },
+        obj! { "name" => "finish", "description" => chot::FINISH, "inputSchema" => obj! { "type" => "object", "properties" => obj! { "look" => obj! { "type" => "object", "description" => "{read, first, faults}, only on the second call" } } } },
+        obj! { "name" => "keep", "description" => chot::KEEP, "inputSchema" => obj! { "type" => "object", "properties" => obj! { "path" => kind("string"), "name" => obj! { "type" => "string", "description" => "short Vietnamese title" }, "labels" => obj! { "type" => "array", "items" => kind("string") }, "note" => kind("string") }, "required" => vec![V::from("path"), V::from("name")] } },
         obj! { "name" => "search", "description" => SEARCH, "inputSchema" => obj! { "type" => "object", "properties" => obj! { "queries" => obj! { "type" => "array", "items" => kind("string"), "description" => "English keywords, e.g. [\"motion blur\",\"bevel\"]" } }, "required" => vec![V::from("queries")] } },
-        obj! { "name" => "execute", "description" => EXECUTE, "inputSchema" => obj! { "type" => "object", "properties" => obj! { "new" => size, "open" => obj! { "type" => "string", "description" => "file name of an earlier image" }, "name" => obj! { "type" => "string", "description" => "short file name for a new image" }, "brief" => obj! { "type" => "object", "description" => "required with `new`: {event, unit, main: the ONE thing seen first, support: what stays small and soft, words, sample}" }, "steps" => obj! { "type" => "array", "items" => step } }, "required" => vec![V::from("steps")] } },
+        obj! { "name" => "execute", "description" => EXECUTE, "inputSchema" => obj! { "type" => "object", "properties" => obj! { "new" => size, "open" => obj! { "type" => "string", "description" => "file name of an earlier image" }, "name" => obj! { "type" => "string", "description" => "short file name for a new image; with `open`: saves a new copy, the old one stays" }, "brief" => obj! { "type" => "object", "description" => "required with `new`: {event, unit, main: the ONE thing seen first, support: what stays small and soft, words, sample}" }, "steps" => obj! { "type" => "array", "items" => step } }, "required" => vec![V::from("steps")] } },
     ];
-    for l in stdin().lock().lines().map_while(Result::ok) {
+    let (tx, rx) = std::sync::mpsc::channel();
+    thread::spawn(move || for l in stdin().lock().lines().map_while(Result::ok) { if tx.send(l).is_err() { return } });
+    loop {
+        let l = match rx.recv_timeout(std::time::Duration::from_secs(40)) { Ok(l) => l, Err(std::sync::mpsc::RecvTimeoutError::Timeout) => { t.rest(); continue } Err(_) => return };
         let Some(q) = parse(&l) else { continue };
         if !q.has("id") { continue }
         let r = match q.s("method") {
@@ -726,8 +880,11 @@ fn main() {
                 let a = q.at("params.arguments");
                 let r = match q.at("params.name").str() {
                     "skill" => { t.read = true; Ok((skill(), vec![])) }
-                    "library" => library(a.s("query"), a.b("show")).map(|(s, l)| (s, l.into_iter().map(|b| { let k = if b.starts_with("iVBOR") { "image/png" } else { "image/jpeg" }; (b, k) }).collect())),
+                    "library" => (if a.b("mine") || chot::all_mine(a.s("query")) { yours(a.s("query"), a.b("show")) } else { library(a.s("query"), a.b("show")) }).map(|(s, l)| (s, l.into_iter().map(|b| { let k = if b.starts_with("iVBOR") { "image/png" } else { "image/jpeg" }; (b, k) }).collect())),
                     "download" => fetch_new(a.s("query"), a.i("page").max(1)).map(|s| (s, vec![])),
+                    "split" => split::split(a).map(|(s, b, name)| { if !name.is_empty() { t.after_split(name, a) } (s, b.into_iter().map(|b| (b, "image/png")).collect()) }),
+                    "finish" => t.finish(a).map(|(s, l)| (s, l.into_iter().map(|b| (b, "image/png")).collect())),
+                    "keep" => chot::keep(a).map(|s| (s, vec![])),
                     "search" => t.search(a.get("queries").list()).map(|s| (s, vec![])),
                     _ => t.execute(a).map(|(s, b)| (s, vec![(b, "image/png")])),
                 };
