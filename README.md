@@ -1,6 +1,6 @@
 # Poster
 
-Plugin làm poster cho Galoa. Galoa tự tải về ở lần chat đầu tiên, không phải cài gì thêm. Bật tắt trong Cài đặt của Galoa.
+Plugin làm poster cho Galoa. Bật "Làm ảnh" trong Cài đặt của Galoa là plugin tự tải về, không phải cài gì thêm.
 
 - `skills/poster/SKILL.md`: skill thiết kế (bố cục, màu, chữ, cách soát lỗi). AI đọc trước khi vẽ.
 - `bin/photocraft-cli.exe.gz`: chương trình xử lý ảnh chạy ngầm, Windows 64 bit. Giải nén ra khoảng 123 MB.
