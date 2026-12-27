@@ -69,7 +69,7 @@ fn yours(q: &str, show: bool) -> Result<(String, Vec<String>), String> {
     if lib.is_empty() && made.is_empty() { return Err("The user has no picture of their own yet: finished posters and pictures they ask to keep go there".into()) }
     let hit: Vec<&V> = pick(&lib, q, false).into_iter().filter(|e| covers(e, q)).collect();
     let hit = if hit.is_empty() { lib.iter().collect() } else { hit };
-    let mut o = if hit.is_empty() { "The library on this computer holds no sample yet.\n".into() } else if show { gallery(&hit, "These are the user's OWN samples, on this computer.\n")? }
+    let mut o = if hit.is_empty() { "The library on this computer holds no sample yet.\n".into() } else if show { gallery(&hit, "These are the user's OWN samples, on this computer.\n", false)?.0 }
         else { hit.iter().take(12).map(|e| format!("- {} [{}]\n", e.s("ten"), e.s("o"))).collect::<String>() };
     if !made.is_empty() { o += &format!("Pictures already made here, newest first. To change one: `execute` with \"open\" and that name, never `split`, and the step `words` for wording: {}\n", made.join(", ")) }
     Ok((o, vec![]))
@@ -80,12 +80,12 @@ fn library(q: &str, show: bool) -> Result<(String, Vec<String>), String> {
     if show {
         // Kho trên máy trước, kho chung sau.
         let hit: Vec<&V> = pick(&own_lib, q, false).into_iter().chain(pick(all, q, false)).filter(|e| covers(e, q)).collect();
-        if !hit.is_empty() { if let Ok(s) = gallery(&hit, "") { return Ok((s, vec![])) } }
+        if !hit.is_empty() { if let Ok(r) = gallery(&hit, "", false) { return Ok(r) } }
         // Mẫu phổ biến chỉ bày một lần: bày lại sẽ đè lên mẫu vừa tải theo ý người dùng.
         static ONCE: OnceLock<()> = OnceLock::new();
         if ONCE.set(()).is_err() { return Err("The library has no sample for that, and the popular ones were already shown. Use `download` with the user's idea".into()) }
         let known: Vec<&V> = all.iter().filter(|e| e.get("nhan").list().iter().any(|t| t.str() == "phổ biến")).collect();
-        return gallery(&known, "The library has no sample for that. These are its popular ones: say so honestly in one sentence, then ALWAYS end with this question: pick a number, or shall I look for other samples on the web?\n").map(|s| (s, vec![]))
+        return gallery(&known, "The library has no sample for that. These are its popular ones: say so honestly in one sentence, then ALWAYS end with this question: pick a number, or shall I look for other samples on the web?\n", false);
     }
     // Ảnh người dùng để trong thư mục: hỏi đúng tên thì cho xem.
     let own = mine();
@@ -172,21 +172,45 @@ fn found(v: &V, tag: &str) -> Vec<V> {
     l.truncate(6);
     l
 }
+/// Mẫu từ Openverse, nơi gom ảnh mở của nhiều trang; dùng khi Wikimedia bận.
+fn found_too(v: &V, tag: &str) -> Vec<V> {
+    v.get("results").list().iter().filter_map(|p| {
+        let (url, kind) = (p.s("url"), p.s("license"));
+        let ext = url.rsplit('.').next().map(str::to_lowercase).filter(|e| ["jpg", "jpeg", "png"].contains(&&**e))?;
+        let free = match kind { "cc0" => "CC0".to_string(), "pdm" => "Public domain".into(), "by" | "by-sa" => format!("CC {} {}", kind.to_uppercase(), p.s("license_version")), _ => return None };
+        if !url.starts_with("https://") || p.i("width") < 500 || p.i("height") < 1 || p.b("mature") { return None }
+        Some(obj! { "ten" => clip(p.s("title").trim_start_matches("File:").trim_end_matches(".jpg"), 34), "o" => format!("tai-ve/{tag}-{}.{ext}", clip(p.s("id"), 8).trim_end_matches('…')), "url" => url, "w" => p.get("width"), "h" => p.get("height"), "mo_ta" => format!("{free}, by {}", clip(p.s("creator"), 50)), "nguon" => p.s("foreign_landing_url") })
+    }).collect()
+}
+/// Bỏ tư liệu của quân đội Sài Gòn cũ: không bao giờ hợp với poster của người dùng.
+fn ours(e: &V) -> bool { let t = e.s("ten").to_lowercase(); !["south viet", "arvn", "saigon army", "army of the republic of viet"].iter().any(|k| t.contains(k)) }
+/// Câu tìm rộng dần: đủ chữ, rồi bỏ các chữ chỉ tả kiểu tệp.
+fn wider(q: &str) -> Vec<String> {
+    const EXTRA: [&str; 14] = ["flat", "artwork", "art", "design", "complete", "full", "file", "image", "digital", "print", "graphic", "high", "quality", "template"];
+    let w: Vec<&str> = q.split_whitespace().collect();
+    let core: Vec<&str> = w.iter().copied().filter(|x| !EXTRA.contains(&&*x.to_lowercase())).collect();
+    let mut o = vec![w.join(" ")];
+    if !core.is_empty() && core.len() < w.len() { o.push(core.join(" ")) }
+    if core.len() > 3 { o.push([core[0], core[core.len() - 2], core[core.len() - 1]].join(" ")) }
+    o
+}
+fn escape(q: &str) -> String { q.bytes().map(|b| if b.is_ascii_alphanumeric() { (b as char).to_string() } else { format!("%{b:02X}") }).collect() }
 /// Tìm mẫu mới theo ý người dùng, tải về `Pictures\Galoa\tai-ve` rồi bày ra bảng ảnh.
-fn fetch_new(q: &str, page: i64) -> Result<String, String> {
+fn fetch_new(q: &str, page: i64) -> Result<(String, Vec<String>), String> {
     if q.trim().is_empty() { return Err("query is empty".into()) }
-    let enc: String = format!("{} filetype:bitmap", q.trim()).bytes().map(|b| if b.is_ascii_alphanumeric() { (b as char).to_string() } else { format!("%{b:02X}") }).collect();
-    let url = format!("https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsroffset={}&gsrsearch={enc}&prop=imageinfo&iiprop=url%7Csize%7Cmime%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist&iiurlwidth=1280", (page - 1).clamp(0, 9) * 20);
+    let tag = fold(&slug(q)).chars().filter(|c| c.is_ascii_alphanumeric() || *c == '-').take(24).collect::<String>();
     let to = env::temp_dir().join(format!("galoa-tim-{}.json", std::process::id()));
-    let mut got = None;
-    // Kho hay báo bận: thử lại, cách nhau vài giây.
-    for i in 0..3 {
-        if i > 0 { thread::sleep(std::time::Duration::from_secs([0, 3, 7][i])) }
-        let v = if pull(&url, &to, "15") { fs::read_to_string(&to).ok().and_then(|t| parse(&t)) } else { None };
-        if let Some(v) = v.filter(|v| !v.has("error")) { got = Some(v); break }
-    }
-    let _ = fs::remove_file(&to);
-    let l = found(&got.ok_or("The picture site is busy or the network is down. Tell the user, and try again later")?, &fold(&slug(q)).chars().filter(|c| c.is_ascii_alphanumeric() || *c == '-').take(24).collect::<String>());
+    let ask = |url: &str| { let v = if pull(url, &to, "10") { fs::read_to_string(&to).ok().and_then(|t| parse(&t)) } else { None }; let _ = fs::remove_file(&to); v.filter(|v| !v.has("error")) };
+    let mut up = false;
+    let mut l = vec![];
+    if let Some(v) = ask(&format!("https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsroffset={}&gsrsearch={}&prop=imageinfo&iiprop=url%7Csize%7Cmime%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist&iiurlwidth=1280", (page - 1).clamp(0, 9) * 20, escape(&format!("{} filetype:bitmap", q.trim())))) { up = true; l = found(&v, &tag); l.retain(ours) }
+    // Wikimedia bận hoặc không có thì sang Openverse, tìm rộng dần.
+    if l.is_empty() { for (i, w) in wider(q).iter().enumerate() {
+        if i > 0 { thread::sleep(std::time::Duration::from_secs(1)) }
+        if let Some(v) = ask(&format!("https://api.openverse.org/v1/images/?q={}&license=cc0,pdm,by,by-sa&page_size=20&mature=false&page={}", escape(w), page.clamp(1, 10))) { up = true; l = found_too(&v, &tag); l.retain(ours); l.truncate(6) }
+        if !l.is_empty() { break }
+    } }
+    if !up { return Err("Both picture sites are busy or the network is down. Tell the user so, and offer the samples in the library meanwhile (`library` show=true)".into()) }
     if l.is_empty() { return Err("Nothing usable. Try 2-3 plain English words, or another idea".into()) }
     // Mỗi lần ba ảnh, để không dồn dập vào kho.
     let mut ok = vec![];
@@ -197,7 +221,7 @@ fn fetch_new(q: &str, page: i64) -> Result<String, String> {
     let mut all = fs::read_to_string(&note).unwrap_or_default();
     for e in &l { if !all.contains(e.s("o")) { all += &format!("{} | {} | {}\r\n", e.s("o"), e.s("mo_ta"), e.s("nguon")) } }
     let _ = fs::write(note, all);
-    gallery(&l, "New samples found on the web and saved. They may be placed; prefer CC0 or Public domain ones. For Vietnamese army, police or militia posters: many results show FOREIGN soldiers or the old southern army; read the name and look at the uniform, and never use such a photo. Never print credits on the image: sources are kept in tai-ve/NGUON.txt; if a placed photo is not CC0 or Public domain, tell the user its author and licence in one short phrase. Not what the user wants: ask one short question about what to change, then `download` again with other words or the next page.\n")
+    gallery(&l, "New samples found on the web and saved. They may be placed; prefer CC0 or Public domain ones. For Vietnamese army, police or militia posters: many results show FOREIGN soldiers or the old southern army; read the name and look at the uniform, and never use such a photo. Never print credits on the image: sources are kept in tai-ve/NGUON.txt; if a placed photo is not CC0 or Public domain, tell the user its author and licence in one short phrase. Not what the user wants: ask one short question about what to change, then `download` again with other words or the next page.\nLOOK at the sheet before answering. If the user wants whole flat posters, only count pictures where the poster fills the frame; a photo of a poster on a wall, in a street or in a frame does not count: say plainly which numbers fit, and if none does, show the poster samples of the library (`library` show=true).\n", true)
 }
 /// Ngắt dòng ở chỗ trống, mỗi dòng khoảng `n` chữ cái; dòng ngắn thì thêm khoảng trắng cứng để các chú thích cùng cỡ chữ.
 fn lines(s: &str, n: usize) -> String {
@@ -212,7 +236,7 @@ fn lines(s: &str, n: usize) -> String {
     o.join("\n")
 }
 /// Bày tối đa 6 mẫu có đánh số lên một tấm để người dùng xem ở bảng ảnh. Luôn ghi đè một tệp nên không để lại rác.
-fn gallery(hit: &[&V], lead: &str) -> Result<String, String> {
+fn gallery(hit: &[&V], lead: &str, see: bool) -> Result<(String, Vec<String>), String> {
     const NAME: &str = "mau-tham-khao";
     let num = |v: &V| if let V::Num(n) = v { *n as f64 } else { 0.0 };
     let able: Vec<&V> = hit.iter().copied().filter(|e| (e.has("o") || plain(e.s("tep"))) && num(e.get("w")) > 0.0 && num(e.get("h")) > 0.0).take(6).collect();
@@ -221,7 +245,7 @@ fn gallery(hit: &[&V], lead: &str) -> Result<String, String> {
     let path = |e: &V| if e.has("o") { e.s("o").to_string() } else { format!("tu-lieu/{}", e.s("tep")) };
     let mut o = String::new();
     for e in hit.iter().filter(|e| e.s("tep").is_empty() && !e.has("o")) { o += &format!("Note, no picture - {}: {}\n", e.s("ten"), e.s("mo_ta")) }
-    if got.is_empty() { return if o.is_empty() { Err("Nothing matches. Try other Vietnamese words".into()) } else { Ok(o) } }
+    if got.is_empty() { return if o.is_empty() { Err("Nothing matches. Try other Vietnamese words".into()) } else { Ok((o, vec![])) } }
     let (cols, rows) = (got.len().min(3), got.len().div_ceil(3));
     // Phiên riêng để không đụng ảnh đang làm dở.
     let (mut c, mut items) = (Craft::start()?, vec![]);
@@ -234,7 +258,10 @@ fn gallery(hit: &[&V], lead: &str) -> Result<String, String> {
         o += &format!("{}. {}: {} [file: {}]\n", i + 1, e.s("ten"), e.s("mo_ta"), path(e));
     }
     for x in ["png", "pcraft"] { c.call("doc.save", obj! { "path" => format!("{NAME}.{x}") })?; }
-    Ok(format!("{SAVED}{}\nThe user now sees these numbered samples beside the chat. Answer with a short numbered list of their names and offer to make one in that style.\n{lead}{o}", home().join(format!("{NAME}.png")).display()))
+    // Tấm mẫu dạng JPG nhỏ cho AI nhìn.
+    let mut pic = vec![];
+    if see { let n = format!("~$galoa-xem-{}.jpg", std::process::id()); if c.call("doc.save", obj! { "path" => n.as_str() }).is_ok() { if let Ok(b) = fs::read(home().join(&n)) { pic.push(b64(&b)) } } let _ = fs::remove_file(home().join(n)); }
+    Ok((format!("{SAVED}{}\nThe user now sees these numbered samples beside the chat. Answer with a short numbered list of their names and offer to make one in that style.\n{lead}{o}", home().join(format!("{NAME}.png")).display()), pic))
 }
 /// Chữ thường, bỏ dấu câu, tách từ.
 fn words(s: &str) -> Vec<String> { s.to_lowercase().split(|c: char| !c.is_alphanumeric() && c != '/').filter(|w| !w.is_empty()).map(String::from).collect() }
@@ -881,7 +908,7 @@ fn main() {
                 let r = match q.at("params.name").str() {
                     "skill" => { t.read = true; Ok((skill(), vec![])) }
                     "library" => (if a.b("mine") || chot::all_mine(a.s("query")) { yours(a.s("query"), a.b("show")) } else { library(a.s("query"), a.b("show")) }).map(|(s, l)| (s, l.into_iter().map(|b| { let k = if b.starts_with("iVBOR") { "image/png" } else { "image/jpeg" }; (b, k) }).collect())),
-                    "download" => fetch_new(a.s("query"), a.i("page").max(1)).map(|s| (s, vec![])),
+                    "download" => fetch_new(a.s("query"), a.i("page").max(1)).map(|(s, l)| (s, l.into_iter().map(|b| (b, "image/jpeg")).collect())),
                     "split" => split::split(a).map(|(s, b, name)| { if !name.is_empty() { t.after_split(name, a) } (s, b.into_iter().map(|b| (b, "image/png")).collect()) }),
                     "finish" => t.finish(a).map(|(s, l)| (s, l.into_iter().map(|b| (b, "image/png")).collect())),
                     "keep" => chot::keep(a).map(|s| (s, vec![])),
@@ -918,6 +945,16 @@ mod tests { use super::*;
         assert_eq!(pick(all.list(), "có mẫu cờ nào", true)[0].s("ten"), "Cờ Hải quân");
         assert_eq!(fold("đặc công thuỷ"), "dac cong thuy");
     }
+    #[test] fn other_source() {
+        let v = parse(r#"{"results":[{"id":"debc2dab-dfa6","title":"File:Poster A.jpg","url":"https://x/a.jpg","license":"by","license_version":"2.0","creator":"An","width":900,"height":600},{"id":"1","title":"B","url":"https://x/b.jpg","license":"by-nd","width":900,"height":600},{"id":"2","title":"C","url":"https://x/c.svg","license":"cc0","width":900,"height":600}]}"#).unwrap();
+        let l = found_too(&v, "tra");
+        assert_eq!(l.iter().map(|e| (e.s("o"), e.s("ten"), e.s("mo_ta"))).collect::<Vec<_>>(), [("tai-ve/tra-debc2dab.jpg", "Poster A", "CC BY 2.0, by An")]);
+        assert_eq!(wider("Vietnamese propaganda poster flat artwork"), ["Vietnamese propaganda poster flat artwork", "Vietnamese propaganda poster"]);
+        assert!(!ours(&obj! { "ten" => "1972 - South Vietnamese poster" }) && ours(&obj! { "ten" => "Saigon Propaganda Posters" }));
+        assert_eq!(wider("tea poster"), ["tea poster"]);
+    }
+    /// Tìm thật trên mạng: `cargo test finds_online -- --ignored --nocapture`.
+    #[test] #[ignore] fn finds_online() { let r = fetch_new("Vietnamese propaganda poster flat artwork", 1).unwrap(); println!("{}\n{:?}", r.0, r.1.iter().map(|b| b.len()).collect::<Vec<_>>()) }
     #[test] fn new_samples() {
         let v = parse(r#"{"query":{"pages":{"9":{"pageid":9,"index":2,"title":"File:B.jpg","imageinfo":[{"width":900,"mime":"image/jpeg","thumburl":"https://x/b","thumbwidth":900,"thumbheight":600,"extmetadata":{"LicenseShortName":{"value":"CC BY-SA 4.0"},"Artist":{"value":"<a href=\"x\">An  B</a>"}}}]},"5":{"pageid":5,"index":1,"title":"File:A_1.png","imageinfo":[{"width":900,"mime":"image/png","thumburl":"https://x/a","extmetadata":{"LicenseShortName":{"value":"CC0"}}}]},"7":{"pageid":7,"index":3,"title":"File:C.jpg","imageinfo":[{"width":900,"mime":"image/jpeg","thumburl":"https://x/c","extmetadata":{"LicenseShortName":{"value":"Fair use"}}}]}}}}"#).unwrap();
         let l = found(&v, "tra");
