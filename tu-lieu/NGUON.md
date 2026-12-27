@@ -488,4 +488,4 @@
 - Ảnh thật nữ Dân quân các dân tộc: https://vtv.vn/cac-nu-chien-si-xinh-dep-ban-linh-tai-buoi-tong-hop-luyen-dieu-binh-2-9-100250717175800251.htm
 - Ảnh thật nữ du kích miền Nam: https://vtv.vn/cac-nu-chien-si-xinh-dep-ban-linh-tai-buoi-tong-hop-luyen-dieu-binh-2-9-100250717175800251.htm
 - Ảnh thật tiêm kích Su-30MK2 đang bay: https://commons.wikimedia.org/wiki/File:VPAF_Su-30MK2.jpg (Cougr, CC BY-SA 4.0, đã cắt)
-- Ảnh thật cành hoa đào trên trời xanh: https://commons.wikimedia.org/wiki/File:Prunus_persica_Bl%C3%BCten_20220327_02.jpg (Uoaei1, CC BY-SA 4.0, đã thu nhỏ)
+- Ảnh thật cành hoa đào trên trời xanh: https://commons.wikimedia.org/wiki/File:Prunus_persica_Bl%C3%BCten_20220327_02.jpg (Uoaei1, CC BY-SA 4.0, đã thu nhỏ) (đã lật ngang)

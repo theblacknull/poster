@@ -272,7 +272,7 @@ fn skill() -> String {
 }
 const EXECUTE: &str = "Make or edit an image (poster, banner, photo) by running commands in order. Returns layer ids, automatic CHECK warnings and a preview. Send the whole design in one call. The file is saved and shown to the user automatically, so do not print its path.
 Start with `new` or `open`, else it continues the current image. Each step is {\"command\":\"text\",\"params\":{...}}; `command` must be a name below or from `search`. \"$3\" inside params is the layer made by the 3rd step of this call. px from the top left; boxes are [x,y,width,height]. New layers go on top.
-layout {main:{path,focus:[0..1,0..1] the subject's centre in the photo,zoom:1..2.5,rotate},support:{path,flip}?,logo:path or \"none\",headline:\"2 lines\",sub,tint:\"#hex\"? (grey sky or dull photo only),color:\"#hex\"? dark colour behind the words, default from the photo} builds a finished, correctly ranked poster in ONE step. ALWAYS start a new poster with it alone; then change single layers only if the preview needs it. Without main it is a words-only poster. To change the photo, colour or layout later, send `layout` again with all its params; never move or scale its layers by hand.
+layout {main:{path,focus:[0..1,0..1] the subject's centre in the photo,zoom:1..2.5,rotate},support:{path,flip}?,logo:path,headline:\"2 lines\",sub,tint:\"#hex\"? (grey sky or dull photo only),color:\"#hex\"? dark colour behind the words, default from the photo} builds a finished, correctly ranked poster in ONE step. ALWAYS start a new poster with it alone; then change single layers only if the preview needs it. Without main it is a words-only poster. To change the photo, colour or layout later, send `layout` again with all its params; never move or scale its layers by hand.
 text {text,box,color,font=Segoe UI,weight=700,align=center|left|right} scales the text to fill the box, never overflowing. ALWAYS use it for text. \\n makes lines. With \"layer\" it replaces that text layer.
 icon {emoji,box} draws any emoji as a big, detailed 3D illustration fitted in the box. Only for cheerful subjects without photos; never for the army, ceremonies or people.
 layer.newFillLayer.gradient {from,to,angle=90,style:linear|radial}, or a fade that lets the photo show: {angle:90,stops:[[0,\"#0a2c57\"],[1,\"#0a2c57\"]],transparency:[[0,100],[0.2,100],[0.62,0],[1,0]]} (0 = bottom, 100 = opaque)
@@ -509,7 +509,7 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
     let run = |c: &mut Craft, id: &str, p: V| c.call("engine.execute", obj! { "command" => id, "params" => p });
     let file = |v: &V| { let f = inside(v.s("path")); if let Some(f) = f.strip_prefix("tu-lieu/") { big(f); } f };
     let nums = |a: &[f64]| a.iter().map(|x| V::from(*x)).collect::<Vec<V>>();
-    if p.s("logo").is_empty() { return Err("give `logo`: the unit's emblem from the library (army in general: tu-lieu/quan-hieu-quan-doi-nhan-dan-viet-nam.png), or \"none\" when the client has no logo".into()) }
+    if p.s("logo").is_empty() || p.s("logo") == "none" { return Err("give `logo`: the unit's emblem from the library (army in general: tu-lieu/quan-hieu-quan-doi-nhan-dan-viet-nam.png), or \"refused\" only if the user said they want no logo".into()) }
     // Gửi lại `layout` là dựng lại từ đầu trên chính ảnh này.
     let old: Vec<V> = doc.get("layers").list().iter().filter(|l| l.s("name") != "Background").map(|l| l.get("id").clone()).collect();
     for id in old { let _ = run(c, "layer.delete", obj! { "layer" => id }); }
@@ -533,15 +533,15 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
     run(c, "layer.newFillLayer.gradient", obj! { "angle" => if wide { 0.0 } else { 90.0 }, "stops" => vec![stop(0.0, V::from(&base)), stop(1.0, V::from(&base))], "transparency" => clear })?;
     let side = p.get("support");
     if !side.s("path").is_empty() {
-        let mut q = obj! { "path" => file(side), "role" => "support", "cut" => true, "blur" => 0.0, "width" => w.min(h) };
-        if side.b("flip") { q.set("flip", V::Bool(true)); }
+        let q = obj! { "path" => file(side), "role" => "support", "cut" => true, "blur" => 0.0, "width" => w.min(h) };
         let id = put(c, &q, parts)?.get("layer").clone();
         // Cắt sát phần còn thấy rồi mới canh cỡ: rộng 60% cạnh ngắn, mép phải của khung cắt bớt.
         let now = c.call("doc.inspect", obj! {})?;
         let b = now.get("layers").list().iter().find(|l| l.get("id").dump() == id.dump()).and_then(|l| four(l.get("bounds"))).ok_or("support picture is empty")?;
-        let k = (short * 0.8 / b[2].max(1.0)).min(h * 0.32 / b[3].max(1.0));
+        let k = (short * 0.7 / b[2].max(1.0)).min(h * 0.28 / b[3].max(1.0));
+        let flip = side.b("flip");
         let to = [w - b[2] * k / 2.0 + short * 0.1, if wide { h - b[3] * k * 0.42 } else { h * 0.735 - b[3] * k / 2.0 }];
-        run(c, "edit.transform", obj! { "layer" => id.clone(), "scaleX" => k * 100.0, "scaleY" => k * 100.0, "dx" => to[0] - b[0] - b[2] / 2.0, "dy" => to[1] - b[1] - b[3] / 2.0 })?;
+        run(c, "edit.transform", obj! { "layer" => id.clone(), "scaleX" => if flip { -k } else { k } * 100.0, "scaleY" => k * 100.0, "dx" => to[0] - b[0] - b[2] / 2.0, "dy" => to[1] - b[1] - b[3] / 2.0 })?;
         run(c, "filter.blur.gaussianBlur", obj! { "layer" => id, "radius" => short * 0.0055 })?;
     }
     let (head, sub) = if wide { ([m, h * 0.34, w * 0.38, h * 0.3], [m, h * 0.7, w * 0.36, h * 0.042]) } else if photo { ([m, h * 0.755, w * 0.8, h * 0.15], [m, h * 0.925, w - m * 2.0, h * 0.031]) } else { ([m, h * 0.36, w - m * 2.0, h * 0.34], [m, h * 0.76, w - m * 2.0, h * 0.032]) };
@@ -555,7 +555,7 @@ fn layout(c: &mut Craft, p: &V, items: &mut Vec<Item>, parts: &mut Vec<(String, 
         end = four(r.get("boundsLTRB")).map_or(0.0, |b| b[3]);
         *o += &format!("{k}: layer {} box {}\n", r.get("layer").dump(), V::Arr(nums(&b)).dump());
     }
-    if p.s("logo") != "none" {
+    if p.s("logo") != "refused" {
         let r = put(c, &obj! { "path" => file(&obj! { "path" => p.s("logo") }), "role" => "logo" }, parts)?;
         let now = c.call("doc.inspect", obj! {})?;
         if let Some(b) = now.get("layers").list().iter().find(|l| l.get("id").dump() == r.get("layer").dump()).and_then(|l| four(l.get("bounds"))) {

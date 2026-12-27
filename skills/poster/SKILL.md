@@ -76,14 +76,15 @@ Bài mới luôn bắt đầu bằng **một lệnh `layout`**. Nó tự lo cỡ
 ```
 execute {new:{width:1080,height:1350}, name:"...", brief:{...}, steps:[{command:"layout", params:{
   main:{path:"tu-lieu/anh-that-tiem-kich-su-30mk2-dang-bay.jpg", focus:[0.5,0.57], rotate:-9},
-  support:{path:"tu-lieu/anh-that-canh-hoa-dao-tren-troi-xanh.jpg", flip:true},
+  support:{path:"tu-lieu/anh-that-canh-hoa-dao-goc-ben-phai.jpg"},
   logo:"tu-lieu/phu-hieu-tay-ao-phong-khong-khong-quan.png",
   headline:"GIỮ TRỜI XUÂN\nBÌNH YÊN", sub:"Phòng không - Không quân · Tết Đinh Mùi 2027",
   tint:"#1f78dc", color:"#0a2c57"}}]}
 ```
 
-- `focus` là chỗ của chủ thể trong ảnh gốc (0,0 là góc trên trái). Chủ thể còn nhỏ thì thêm `zoom` 1.2-1.8.
-- `support` chỉ khi có thứ nói lên mùa, dịp; nền ảnh phụ phải trơn. Không có thì bỏ, đừng cố thêm.
+- `focus` là chỗ của chủ thể trong ảnh gốc (0,0 là góc trên trái). Thường bỏ `zoom`; chỉ thêm 1.2-1.8 khi chủ thể nhỏ dưới nửa ảnh. Mũi, cánh máy bay, đầu người không được chạm mép.
+- `logo` luôn có khi biết đơn vị; bài chung của quân đội thì dùng quân hiệu. Chỉ ghi "refused" khi người dùng nói không muốn logo.
+- `support` chỉ khi có thứ nói lên mùa, dịp; nền ảnh phụ phải trơn, gốc cành phải ở phía mép phải của khung (ngược thì `flip:true`). Không có thì bỏ, đừng cố thêm.
 - `tint` chỉ khi trời xám hoặc ảnh nhợt. Không tint ảnh người.
 - `color` theo lực lượng: Phòng không - Không quân #0a2c57, Hải quân #0b2545, Lục quân #17331f, Biên phòng #12372a, Cảnh sát biển #0b3a63, Dân quân tự vệ #23402a, toàn quân, lễ lớn, hội nghị #7a0f14. Bài khác để trống, công cụ tự lấy từ ảnh.
 - `headline` 3-6 từ, hai dòng dài gần bằng nhau. `sub` một dòng: đơn vị · sự kiện.
