@@ -6,7 +6,7 @@ pub const FINISH: &str = "The gate every image must pass before you tell the use
 pub const KEEP: &str = "Store a picture in the user's own library on this computer when they ask to save, keep or remember a sample, logo or photo. path: file name in the Galoa folder or a full path the user gave.";
 const LOOK: &str = "Look at this large picture as a strict art editor, then call `finish` again with
 look:{read:\"every word you can actually read in the picture, top to bottom\", first:\"what the eye lands on first\", faults:[\"...\"]}
-Put in faults everything that is true: a word is wrong, cut, missing or badly accented; words lie on a face or sink into the background; the main picture is blurred, cut off or not what was asked; a person has no head or a broken body; an emblem, flag or uniform belongs to another force; smears, ghosts or pieces of old text remain; two things collide; something nobody asked for is there. Empty list only if none is true.\n";
+Put in faults everything that is true: the headline would not be readable at thumbnail size, or is not clearly the strongest words; words, logo or a shape cover a face or the important part of the main picture; things are not on common edges, or crowd the border; an accent touches or runs into the line above or below; a line breaks in the middle of a phrase; a word is wrong, cut, missing or badly accented; words lie on a face or sink into the background; the main picture is blurred, cut off or not what was asked; a person has no head or a broken body; an emblem, flag or uniform belongs to another force; smears, ghosts or pieces of old text remain; two things collide; something nobody asked for is there. Empty list only if none is true. Something a Note said the library lacks is not a fault. Library pictures and emblems were checked against the regulations: never report a uniform or person as foreign, nor an emblem as the wrong one, and never remove the logo for that. When you fix, keep the form and every kind of thing the user asked for (many forces stays a collage): swap a picture, never drop to a simpler poster.\n";
 
 /// Bảng soi, gắn luôn vào kết quả vẽ khi máy đo không thấy lỗi: bớt một lượt gọi.
 pub fn ask(words: &str) -> String { format!("Measured: no faults.\n{LOOK}Words that should be there: {words}\n") }
@@ -84,7 +84,7 @@ impl Tools {
         if pic.w.max(pic.h) < 1000 { bad.push(format!("the image is only {}x{}: too small to print or post", pic.w, pic.h)) }
         if flat(&pic, 0.0, pic.h as f64) { bad.push("the image is empty".into()) }
         // Ảnh ghép lại từ mẫu thì giữ bố cục của mẫu, không chấm theo luật bố cục của bài mới.
-        if !split { bad.extend(check(doc, &mut items, &pic)) }
+        if !split { bad.extend(check(doc, &mut items, &pic)); if self.brief.has("form") { bad.retain(roomy) } }
         bad.extend(self.faults.iter().cloned());
         let gone = missing(self.brief.s("words"), &texts.join(" "));
         if !gone.is_empty() && !split { bad.push(format!("words the user asked for are not in the image: {}", gone.join(" "))) }
