@@ -1,0 +1,4469 @@
+{
+"muc": [
+{
+"ten": "Cầu vai Lục quân - học viên hạ sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền đỏ, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên hạ sĩ quan, nhân viên chuyên môn",
+"tep": "cau-vai-luc-quan-hoc-vien-ha-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thượng úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng úy: nền vàng, viền đỏ tươi, 3 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-luc-quan-thuong-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Trung úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung úy: nền vàng, viền đỏ tươi, 2 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-luc-quan-trung-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thiếu úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu úy: nền vàng, viền đỏ tươi, 1 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-luc-quan-thieu-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Đại úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại úy: nền vàng, viền đỏ tươi, 4 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-luc-quan-dai-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thiếu tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu tá: nền vàng, viền đỏ tươi, 1 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-luc-quan-thieu-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Trung tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung tá: nền vàng, viền đỏ tươi, 2 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-luc-quan-trung-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Đại tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại tá: nền vàng, viền đỏ tươi, 4 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-luc-quan-dai-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thượng tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng tá: nền vàng, viền đỏ tươi, 3 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-luc-quan-thuong-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - học viên sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền đỏ, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên sĩ quan",
+"tep": "cau-vai-luc-quan-hoc-vien-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Binh nhì",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhì: nền be hồng, viền đỏ, vạch đỏ, một vạch chữ V, không có sao",
+"tep": "cau-vai-luc-quan-binh-nhi.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Binh nhất",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhất: nền be hồng, viền đỏ, vạch đỏ, hai vạch chữ V, không có sao",
+"tep": "cau-vai-luc-quan-binh-nhat.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Hạ sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Hạ sĩ: nền be hồng, viền đỏ, vạch đỏ, một vạch ngang, không có sao",
+"tep": "cau-vai-luc-quan-ha-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Trung sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Trung sĩ: nền be hồng, viền đỏ, vạch đỏ, hai vạch ngang, không có sao",
+"tep": "cau-vai-luc-quan-trung-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thượng sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Thượng sĩ: nền be hồng, viền đỏ, vạch đỏ, ba vạch ngang, không có sao",
+"tep": "cau-vai-luc-quan-thuong-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Trung úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung úy chuyên nghiệp: nền vàng, viền đỏ tươi, 2 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-luc-quan-trung-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thiếu úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu úy chuyên nghiệp: nền vàng, viền đỏ tươi, 1 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-luc-quan-thieu-uy-quan-nhan-chuyen-nghiep.png",
+"w": 542,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Đại úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Đại úy chuyên nghiệp: nền vàng, viền đỏ tươi, 4 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-luc-quan-dai-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thượng úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng úy chuyên nghiệp: nền vàng, viền đỏ tươi, 3 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-luc-quan-thuong-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thiếu tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu tá chuyên nghiệp: nền vàng, viền đỏ tươi, 1 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-luc-quan-thieu-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Trung tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung tá chuyên nghiệp: nền vàng, viền đỏ tươi, 2 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-luc-quan-trung-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Lục quân - Thượng tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Lục quân",
+"bộ binh",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng tá chuyên nghiệp: nền vàng, viền đỏ tươi, 3 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-luc-quan-thuong-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Phù hiệu kết hợp cấp hiệu ve áo Phòng không - Không quân - Thượng úy",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"cổ áo",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân"
+],
+"mo_ta": "Đôi ve áo hình bình hành nền xanh da trời, gắn biểu tượng quân chủng và sao, vạch cấp bậc",
+"tep": "phu-hieu-ket-hop-cap-hieu-ve-ao-phong-khong-khong-quan-thuong-uy.png",
+"w": 960,
+"h": 1004
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - học viên hạ sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền xanh da trời, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên hạ sĩ quan, nhân viên chuyên môn",
+"tep": "cau-vai-phong-khong-khong-quan-hoc-vien-ha-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thượng úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng úy: nền vàng, viền xanh da trời, 3 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-phong-khong-khong-quan-thuong-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Trung úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung úy: nền vàng, viền xanh da trời, 2 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-phong-khong-khong-quan-trung-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thiếu úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu úy: nền vàng, viền xanh da trời, 1 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-phong-khong-khong-quan-thieu-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Đại úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại úy: nền vàng, viền xanh da trời, 4 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-phong-khong-khong-quan-dai-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thiếu tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu tá: nền vàng, viền xanh da trời, 1 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-phong-khong-khong-quan-thieu-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Trung tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung tá: nền vàng, viền xanh da trời, 2 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-phong-khong-khong-quan-trung-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Đại tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại tá: nền vàng, viền xanh da trời, 4 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-phong-khong-khong-quan-dai-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thượng tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng tá: nền vàng, viền xanh da trời, 3 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-phong-khong-khong-quan-thuong-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - học viên sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền xanh da trời, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên sĩ quan",
+"tep": "cau-vai-phong-khong-khong-quan-hoc-vien-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Binh nhì",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhì: nền be hồng, viền xanh da trời, vạch đỏ, một vạch chữ V, không có sao",
+"tep": "cau-vai-phong-khong-khong-quan-binh-nhi.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Binh nhất",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhất: nền be hồng, viền xanh da trời, vạch đỏ, hai vạch chữ V, không có sao",
+"tep": "cau-vai-phong-khong-khong-quan-binh-nhat.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Hạ sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Hạ sĩ: nền be hồng, viền xanh da trời, vạch đỏ, một vạch ngang, không có sao",
+"tep": "cau-vai-phong-khong-khong-quan-ha-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Trung sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Trung sĩ: nền be hồng, viền xanh da trời, vạch đỏ, hai vạch ngang, không có sao",
+"tep": "cau-vai-phong-khong-khong-quan-trung-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thượng sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Thượng sĩ: nền be hồng, viền xanh da trời, vạch đỏ, ba vạch ngang, không có sao",
+"tep": "cau-vai-phong-khong-khong-quan-thuong-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Trung úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung úy chuyên nghiệp: nền vàng, viền xanh da trời, 2 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-phong-khong-khong-quan-trung-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thiếu úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu úy chuyên nghiệp: nền vàng, viền xanh da trời, 1 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-phong-khong-khong-quan-thieu-uy-quan-nhan-chuyen-nghiep.png",
+"w": 542,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Đại úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Đại úy chuyên nghiệp: nền vàng, viền xanh da trời, 4 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-phong-khong-khong-quan-dai-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thượng úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng úy chuyên nghiệp: nền vàng, viền xanh da trời, 3 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-phong-khong-khong-quan-thuong-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thiếu tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu tá chuyên nghiệp: nền vàng, viền xanh da trời, 1 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-phong-khong-khong-quan-thieu-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Trung tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung tá chuyên nghiệp: nền vàng, viền xanh da trời, 2 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-phong-khong-khong-quan-trung-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Phòng không - Không quân - Thượng tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Phòng không - Không quân",
+"PK-KQ",
+"không quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng tá chuyên nghiệp: nền vàng, viền xanh da trời, 3 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-phong-khong-khong-quan-thuong-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - học viên hạ sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền tím than, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên hạ sĩ quan, nhân viên chuyên môn",
+"tep": "cau-vai-hai-quan-hoc-vien-ha-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thượng úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng úy: nền vàng, viền tím than, 3 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-hai-quan-thuong-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Trung úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung úy: nền vàng, viền tím than, 2 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-hai-quan-trung-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thiếu úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu úy: nền vàng, viền tím than, 1 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-hai-quan-thieu-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Đại úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại úy: nền vàng, viền tím than, 4 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-hai-quan-dai-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thiếu tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu tá: nền vàng, viền tím than, 1 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-hai-quan-thieu-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Trung tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung tá: nền vàng, viền tím than, 2 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-hai-quan-trung-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Đại tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại tá: nền vàng, viền tím than, 4 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-hai-quan-dai-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thượng tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng tá: nền vàng, viền tím than, 3 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-hai-quan-thuong-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - học viên sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền tím than, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên sĩ quan",
+"tep": "cau-vai-hai-quan-hoc-vien-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cấp hiệu yếm hải quân - Binh nhì",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"yếm",
+"thuỷ thủ",
+"hạ sĩ quan",
+"binh sĩ"
+],
+"mo_ta": "Cấp hiệu trên áo yếm thuỷ thủ: nền tím than có mỏ neo vàng, vạch vàng theo cấp bậc",
+"tep": "cap-hieu-yem-hai-quan-binh-nhi.png",
+"w": 474,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Binh nhì",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhì: nền be hồng, viền tím than, vạch đỏ, một vạch chữ V, không có sao",
+"tep": "cau-vai-hai-quan-binh-nhi.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cấp hiệu yếm hải quân - Binh nhất",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"yếm",
+"thuỷ thủ",
+"hạ sĩ quan",
+"binh sĩ"
+],
+"mo_ta": "Cấp hiệu trên áo yếm thuỷ thủ: nền tím than có mỏ neo vàng, vạch vàng theo cấp bậc",
+"tep": "cap-hieu-yem-hai-quan-binh-nhat.png",
+"w": 474,
+"h": 1400
+},
+{
+"ten": "Cấp hiệu yếm hải quân - Hạ sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"yếm",
+"thuỷ thủ",
+"hạ sĩ quan",
+"binh sĩ"
+],
+"mo_ta": "Cấp hiệu trên áo yếm thuỷ thủ: nền tím than có mỏ neo vàng, vạch vàng theo cấp bậc",
+"tep": "cap-hieu-yem-hai-quan-ha-si.png",
+"w": 474,
+"h": 1400
+},
+{
+"ten": "Cấp hiệu yếm hải quân - Trung sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"yếm",
+"thuỷ thủ",
+"hạ sĩ quan",
+"binh sĩ"
+],
+"mo_ta": "Cấp hiệu trên áo yếm thuỷ thủ: nền tím than có mỏ neo vàng, vạch vàng theo cấp bậc",
+"tep": "cap-hieu-yem-hai-quan-trung-si.png",
+"w": 474,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Hạ sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Hạ sĩ: nền be hồng, viền tím than, vạch đỏ, một vạch ngang, không có sao",
+"tep": "cau-vai-hai-quan-ha-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Trung sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Trung sĩ: nền be hồng, viền tím than, vạch đỏ, hai vạch ngang, không có sao",
+"tep": "cau-vai-hai-quan-trung-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cấp hiệu yếm hải quân - Thượng sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"yếm",
+"thuỷ thủ",
+"hạ sĩ quan",
+"binh sĩ"
+],
+"mo_ta": "Cấp hiệu trên áo yếm thuỷ thủ: nền tím than có mỏ neo vàng, vạch vàng theo cấp bậc",
+"tep": "cap-hieu-yem-hai-quan-thuong-si.png",
+"w": 474,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thượng sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Thượng sĩ: nền be hồng, viền tím than, vạch đỏ, ba vạch ngang, không có sao",
+"tep": "cau-vai-hai-quan-thuong-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Trung úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung úy chuyên nghiệp: nền vàng, viền tím than, 2 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-hai-quan-trung-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thiếu úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu úy chuyên nghiệp: nền vàng, viền tím than, 1 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-hai-quan-thieu-uy-quan-nhan-chuyen-nghiep.png",
+"w": 542,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Đại úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Đại úy chuyên nghiệp: nền vàng, viền tím than, 4 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-hai-quan-dai-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thượng úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng úy chuyên nghiệp: nền vàng, viền tím than, 3 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-hai-quan-thuong-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thiếu tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu tá chuyên nghiệp: nền vàng, viền tím than, 1 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-hai-quan-thieu-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Trung tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung tá chuyên nghiệp: nền vàng, viền tím than, 2 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-hai-quan-trung-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Hải quân - Thượng tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Hải quân",
+"thuỷ quân",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng tá chuyên nghiệp: nền vàng, viền tím than, 3 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-hai-quan-thuong-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Phù hiệu kết hợp cấp hiệu ve áo Bộ đội Biên phòng - học viên hạ sĩ quan",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"cổ áo",
+"Bộ đội Biên phòng",
+"biên phòng"
+],
+"mo_ta": "Đôi ve áo hình bình hành nền xanh lá đậm, gắn biểu tượng quân chủng, có vạch dọc màu vàng",
+"tep": "phu-hieu-ket-hop-cap-hieu-ve-ao-bo-doi-bien-phong-hoc-vien-ha-si-quan.png",
+"w": 960,
+"h": 1004
+},
+{
+"ten": "Phù hiệu kết hợp cấp hiệu ve áo Bộ đội Biên phòng - học viên sĩ quan",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"cổ áo",
+"Bộ đội Biên phòng",
+"biên phòng"
+],
+"mo_ta": "Đôi ve áo hình bình hành nền xanh lá đậm, gắn biểu tượng quân chủng, có vạch dọc màu vàng",
+"tep": "phu-hieu-ket-hop-cap-hieu-ve-ao-bo-doi-bien-phong-hoc-vien-si-quan.png",
+"w": 960,
+"h": 1004
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - học viên hạ sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền xanh lá đậm, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên hạ sĩ quan, nhân viên chuyên môn",
+"tep": "cau-vai-bo-doi-bien-phong-hoc-vien-ha-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thượng úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng úy: nền xanh lá đậm, viền đỏ tươi, 3 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-bo-doi-bien-phong-thuong-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Trung úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung úy: nền xanh lá đậm, viền đỏ tươi, 2 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-bo-doi-bien-phong-trung-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thiếu úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu úy: nền xanh lá đậm, viền đỏ tươi, 1 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-bo-doi-bien-phong-thieu-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Đại úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại úy: nền xanh lá đậm, viền đỏ tươi, 4 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-bo-doi-bien-phong-dai-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thiếu tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu tá: nền xanh lá đậm, viền đỏ tươi, 1 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-bo-doi-bien-phong-thieu-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Trung tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung tá: nền xanh lá đậm, viền đỏ tươi, 2 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-bo-doi-bien-phong-trung-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Đại tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại tá: nền xanh lá đậm, viền đỏ tươi, 4 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-bo-doi-bien-phong-dai-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thượng tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng tá: nền xanh lá đậm, viền đỏ tươi, 3 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-bo-doi-bien-phong-thuong-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - học viên sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền xanh lá đậm, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên sĩ quan",
+"tep": "cau-vai-bo-doi-bien-phong-hoc-vien-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Binh nhì",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhì: nền xanh lá đậm, viền đỏ, vạch đỏ, một vạch chữ V, không có sao",
+"tep": "cau-vai-bo-doi-bien-phong-binh-nhi.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Binh nhất",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhất: nền xanh lá đậm, viền đỏ, vạch đỏ, hai vạch chữ V, không có sao",
+"tep": "cau-vai-bo-doi-bien-phong-binh-nhat.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Hạ sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Hạ sĩ: nền xanh lá đậm, viền đỏ, vạch đỏ, một vạch ngang, không có sao",
+"tep": "cau-vai-bo-doi-bien-phong-ha-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Trung sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Trung sĩ: nền xanh lá đậm, viền đỏ, vạch đỏ, hai vạch ngang, không có sao",
+"tep": "cau-vai-bo-doi-bien-phong-trung-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thượng sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Thượng sĩ: nền xanh lá đậm, viền đỏ, vạch đỏ, ba vạch ngang, không có sao",
+"tep": "cau-vai-bo-doi-bien-phong-thuong-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Trung úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung úy chuyên nghiệp: nền xanh lá đậm, viền đỏ tươi, 2 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-bo-doi-bien-phong-trung-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thiếu úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu úy chuyên nghiệp: nền xanh lá đậm, viền đỏ tươi, 1 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-bo-doi-bien-phong-thieu-uy-quan-nhan-chuyen-nghiep.png",
+"w": 542,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Đại úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Đại úy chuyên nghiệp: nền xanh lá đậm, viền đỏ tươi, 4 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-bo-doi-bien-phong-dai-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thượng úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng úy chuyên nghiệp: nền xanh lá đậm, viền đỏ tươi, 3 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-bo-doi-bien-phong-thuong-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thiếu tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu tá chuyên nghiệp: nền xanh lá đậm, viền đỏ tươi, 1 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-bo-doi-bien-phong-thieu-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Trung tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung tá chuyên nghiệp: nền xanh lá đậm, viền đỏ tươi, 2 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-bo-doi-bien-phong-trung-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Bộ đội Biên phòng - Thượng tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Bộ đội Biên phòng",
+"biên phòng",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng tá chuyên nghiệp: nền xanh lá đậm, viền đỏ tươi, 3 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-bo-doi-bien-phong-thuong-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - học viên hạ sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền xanh dương đậm, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên hạ sĩ quan, nhân viên chuyên môn",
+"tep": "cau-vai-canh-sat-bien-hoc-vien-ha-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thượng úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng úy: nền xanh dương đậm, viền vàng, 3 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-canh-sat-bien-thuong-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Trung úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung úy: nền xanh dương đậm, viền vàng, 2 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-canh-sat-bien-trung-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thiếu úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu úy: nền xanh dương đậm, viền vàng, 1 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-canh-sat-bien-thieu-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Đại úy sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại úy: nền xanh dương đậm, viền vàng, 4 sao vàng, 1 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-canh-sat-bien-dai-uy-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thiếu tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thiếu tá: nền xanh dương đậm, viền vàng, 1 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-canh-sat-bien-thieu-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Trung tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Trung tá: nền xanh dương đậm, viền vàng, 2 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-canh-sat-bien-trung-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Đại tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Đại tá: nền xanh dương đậm, viền vàng, 4 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-canh-sat-bien-dai-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thượng tá sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"sĩ quan"
+],
+"mo_ta": "Cấp bậc Thượng tá: nền xanh dương đậm, viền vàng, 3 sao vàng, 2 vạch ngang, cúc tròn ở đầu",
+"tep": "cau-vai-canh-sat-bien-thuong-ta-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - học viên sĩ quan",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"học viên",
+"nhà trường"
+],
+"mo_ta": "Nền xanh dương đậm, viền vàng, một cúc tròn, không sao không vạch. Dùng cho học viên sĩ quan",
+"tep": "cau-vai-canh-sat-bien-hoc-vien-si-quan.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Binh nhì",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhì: nền xanh dương đậm, viền vàng, vạch vàng, một vạch chữ V, không có sao",
+"tep": "cau-vai-canh-sat-bien-binh-nhi.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Binh nhất",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Binh nhất: nền xanh dương đậm, viền vàng, vạch vàng, hai vạch chữ V, không có sao",
+"tep": "cau-vai-canh-sat-bien-binh-nhat.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Hạ sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Hạ sĩ: nền xanh dương đậm, viền vàng, vạch vàng, một vạch ngang, không có sao",
+"tep": "cau-vai-canh-sat-bien-ha-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Trung sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Trung sĩ: nền xanh dương đậm, viền vàng, vạch vàng, hai vạch ngang, không có sao",
+"tep": "cau-vai-canh-sat-bien-trung-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thượng sĩ",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"hạ sĩ quan",
+"binh sĩ",
+"chiến sĩ"
+],
+"mo_ta": "Cấp bậc Thượng sĩ: nền xanh dương đậm, viền vàng, vạch vàng, ba vạch ngang, không có sao",
+"tep": "cau-vai-canh-sat-bien-thuong-si.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Trung úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung úy chuyên nghiệp: nền xanh dương đậm, viền vàng, 2 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-canh-sat-bien-trung-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thiếu úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu úy chuyên nghiệp: nền xanh dương đậm, viền vàng, 1 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-canh-sat-bien-thieu-uy-quan-nhan-chuyen-nghiep.png",
+"w": 542,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Đại úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Đại úy chuyên nghiệp: nền xanh dương đậm, viền vàng, 4 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-canh-sat-bien-dai-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thượng úy quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng úy chuyên nghiệp: nền xanh dương đậm, viền vàng, 3 sao vàng, 1 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-canh-sat-bien-thuong-uy-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thiếu tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thiếu tá chuyên nghiệp: nền xanh dương đậm, viền vàng, 1 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-canh-sat-bien-thieu-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Trung tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Trung tá chuyên nghiệp: nền xanh dương đậm, viền vàng, 2 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-canh-sat-bien-trung-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Cầu vai Cảnh sát biển - Thượng tá quân nhân chuyên nghiệp",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"Cảnh sát biển",
+"CSB",
+"quân nhân chuyên nghiệp",
+"QNCN"
+],
+"mo_ta": "Cấp bậc Thượng tá chuyên nghiệp: nền xanh dương đậm, viền vàng, 3 sao vàng, 2 vạch ngang, có một sọc hồng chạy dọc giữa (điểm khác với sĩ quan)",
+"tep": "cau-vai-canh-sat-bien-thuong-ta-quan-nhan-chuyen-nghiep.png",
+"w": 546,
+"h": 1400
+},
+{
+"ten": "Quân hiệu Quân đội nhân dân Việt Nam (nét phẳng)",
+"nhan": [
+"quân hiệu",
+"huy hiệu",
+"QĐND",
+"biểu trưng"
+],
+"mo_ta": "Tròn nền đỏ, sao vàng năm cánh, hai bông lúa, bánh răng dưới, viền vàng",
+"tep": "quan-hieu-quan-doi-nhan-dan-viet-nam-net-phang.png",
+"w": 960,
+"h": 961
+},
+{
+"ten": "Phù hiệu máy bay Không quân Hải quân",
+"nhan": [
+"phù hiệu",
+"Hải quân",
+"không quân hải quân"
+],
+"mo_ta": "Khiên nền xanh tím than, cánh vàng, mỏ neo, sao",
+"tep": "phu-hieu-may-bay-khong-quan-hai-quan.png",
+"w": 960,
+"h": 1144
+},
+{
+"ten": "Phù hiệu tay áo Kiểm soát quân sự",
+"nhan": [
+"phù hiệu",
+"kiểm soát quân sự",
+"vệ binh",
+"tay áo"
+],
+"mo_ta": "Khiên nền đỏ, súng và kiếm chéo màu trắng",
+"tep": "phu-hieu-tay-ao-kiem-soat-quan-su.png",
+"w": 960,
+"h": 1228
+},
+{
+"ten": "Băng tay Kiểm soát quân sự",
+"nhan": [
+"băng tay",
+"kiểm soát quân sự",
+"vệ binh"
+],
+"mo_ta": "Băng đỏ, chữ vàng KIỂM SOÁT QUÂN SỰ",
+"tep": "bang-tay-kiem-soat-quan-su.png",
+"w": 960,
+"h": 1391
+},
+{
+"ten": "Biểu trưng ngành Kỹ thuật Quân đội",
+"nhan": [
+"biểu trưng",
+"kỹ thuật",
+"logo"
+],
+"mo_ta": "Tròn nền đỏ, com-pa và búa vàng, ngày 10-9-1974",
+"tep": "bieu-trung-nganh-ky-thuat-quan-doi.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Biểu trưng ngành Xe - Máy Quân đội",
+"nhan": [
+"biểu trưng",
+"xe máy",
+"lái xe",
+"logo"
+],
+"mo_ta": "Tròn nền đỏ, vô lăng vàng, ngày 28.3.1951",
+"tep": "bieu-trung-nganh-xe-may-quan-doi.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Biểu trưng Tổng cục Kỹ thuật",
+"nhan": [
+"biểu trưng",
+"kỹ thuật",
+"Bộ Quốc phòng",
+"logo"
+],
+"mo_ta": "Tròn nền đỏ, com-pa và bánh răng vàng, ngày 10-9-1974",
+"tep": "bieu-trung-tong-cuc-ky-thuat.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Biểu tượng Bộ đội Biên phòng (kim loại vàng)",
+"nhan": [
+"biểu tượng",
+"Biên phòng",
+"ve áo"
+],
+"mo_ta": "Súng và kiếm chéo trên vòng hình móng ngựa, vàng kim",
+"tep": "bieu-tuong-bo-doi-bien-phong-kim-loai-vang.png",
+"w": 960,
+"h": 916
+},
+{
+"ten": "Biểu tượng Cảnh sát biển (kim loại vàng)",
+"nhan": [
+"biểu tượng",
+"Cảnh sát biển",
+"ve áo"
+],
+"mo_ta": "Khiên vàng có mỏ neo xanh, hai kiếm chéo, sao",
+"tep": "bieu-tuong-canh-sat-bien-kim-loai-vang.png",
+"w": 960,
+"h": 1216
+},
+{
+"ten": "Quân hiệu trên mũ kê-pi có cành tùng",
+"nhan": [
+"quân hiệu",
+"mũ",
+"kê-pi",
+"cành tùng",
+"lễ phục"
+],
+"mo_ta": "Quân hiệu tròn đỏ sao vàng, hai cành tùng vàng ôm hai bên",
+"tep": "quan-hieu-tren-mu-ke-pi-co-canh-tung.png",
+"w": 960,
+"h": 875
+},
+{
+"ten": "Quân hiệu Cảnh sát biển trên mũ kê-pi",
+"nhan": [
+"quân hiệu",
+"mũ",
+"kê-pi",
+"Cảnh sát biển",
+"cành tùng"
+],
+"mo_ta": "Quân hiệu có viền xanh, chữ CSB, cành tùng vàng",
+"tep": "quan-hieu-canh-sat-bien-tren-mu-ke-pi.png",
+"w": 960,
+"h": 875
+},
+{
+"ten": "Biểu trưng Bộ Tổng Tham mưu",
+"nhan": [
+"biểu trưng",
+"Bộ Tổng Tham mưu",
+"logo"
+],
+"mo_ta": "Nền đỏ nâu, sao, bông lúa vàng nhạt",
+"tep": "bieu-trung-bo-tong-tham-muu.png",
+"w": 960,
+"h": 1062
+},
+{
+"ten": "Quân hiệu Không quân (kiểu cũ)",
+"nhan": [
+"quân hiệu",
+"Không quân",
+"lịch sử",
+"kiểu cũ"
+],
+"mo_ta": "Tròn nền xanh da trời, sao vàng có cánh. Kiểu dùng trước đây",
+"tep": "quan-hieu-khong-quan-kieu-cu.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Quân hiệu Hải quân (kiểu cũ)",
+"nhan": [
+"quân hiệu",
+"Hải quân",
+"lịch sử",
+"kiểu cũ"
+],
+"mo_ta": "Tròn nền tím than, mỏ neo đỏ, sao vàng. Kiểu dùng trước đây",
+"tep": "quan-hieu-hai-quan-kieu-cu.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Biểu trưng Bộ Tư lệnh Cảnh vệ",
+"nhan": [
+"biểu trưng",
+"Cảnh vệ",
+"Công an"
+],
+"mo_ta": "Khiên đỏ viền xanh, cành tùng vàng. Thuộc Bộ Công an, không phải Quân đội",
+"tep": "bieu-trung-bo-tu-lenh-canh-ve.png",
+"w": 960,
+"h": 843
+},
+{
+"ten": "Quân hiệu Quân đội nhân dân Việt Nam",
+"nhan": [
+"quân hiệu",
+"huy hiệu",
+"QĐND",
+"biểu trưng",
+"logo"
+],
+"mo_ta": "Tròn nền đỏ, sao vàng năm cánh nổi khối, hai bông lúa vàng, nửa bánh răng dưới, viền vàng. Bản nét, dùng cho poster",
+"tep": "quan-hieu-quan-doi-nhan-dan-viet-nam.png",
+"w": 960,
+"h": 961
+},
+{
+"ten": "Sao mũ Dân quân tự vệ",
+"nhan": [
+"sao mũ",
+"huy hiệu",
+"Dân quân tự vệ",
+"DQTV"
+],
+"mo_ta": "Hình thoi nền đỏ, sao vàng, bông lúa, chữ DQTV",
+"tep": "sao-mu-dan-quan-tu-ve.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Biểu tượng Tiểu đoàn Danh dự",
+"nhan": [
+"biểu tượng",
+"đội danh dự",
+"tiêu binh",
+"lễ phục"
+],
+"mo_ta": "Tròn đỏ, súng và kiếm chéo, sao, bông lúa vàng",
+"tep": "bieu-tuong-tieu-doan-danh-du.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Biểu tượng Bộ binh (kim loại vàng)",
+"nhan": [
+"biểu tượng",
+"Bộ binh",
+"Lục quân",
+"ve áo"
+],
+"mo_ta": "Thanh kiếm và khẩu súng đặt chéo, vàng kim",
+"tep": "bieu-tuong-bo-binh-kim-loai-vang.png",
+"w": 960,
+"h": 1112
+},
+{
+"ten": "Phù hiệu tay áo Phòng không - Không quân",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Phòng không - Không quân",
+"PK-KQ"
+],
+"mo_ta": "Khiên nền xanh da trời viền đỏ, máy bay, tên lửa vàng, sao",
+"tep": "phu-hieu-tay-ao-phong-khong-khong-quan.png",
+"w": 960,
+"h": 1143
+},
+{
+"ten": "Phù hiệu tay áo Dân quân tự vệ",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Dân quân tự vệ",
+"DQTV"
+],
+"mo_ta": "Hình thoi nền đỏ, tia sáng, sao và bông lúa vàng",
+"tep": "phu-hieu-tay-ao-dan-quan-tu-ve.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Phù hiệu tay áo Bộ đội Biên phòng",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Biên phòng"
+],
+"mo_ta": "Khiên nền xanh lá viền đỏ, chiến sĩ cưỡi ngựa, bông lúa vàng, sao",
+"tep": "phu-hieu-tay-ao-bo-doi-bien-phong.png",
+"w": 249,
+"h": 298
+},
+{
+"ten": "Biểu tượng Hậu cần (kim loại vàng)",
+"nhan": [
+"biểu tượng",
+"Hậu cần",
+"ve áo"
+],
+"mo_ta": "Súng và kiếm chéo, thêm bông lúa phía dưới",
+"tep": "bieu-tuong-hau-can-kim-loai-vang.png",
+"w": 960,
+"h": 1112
+},
+{
+"ten": "Biểu trưng Cục Bản đồ - Địa hình quân sự",
+"nhan": [
+"biểu trưng",
+"địa hình quân sự",
+"bản đồ",
+"logo"
+],
+"mo_ta": "Tròn viền xanh, núi, quả địa cầu, ngày 25-9-1945",
+"tep": "bieu-trung-cuc-ban-do-dia-hinh-quan-su.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Phù hiệu tay áo Hải quân",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Hải quân"
+],
+"mo_ta": "Khiên nền đen tím than viền đỏ, mỏ neo có xích, bông lúa vàng, sao",
+"tep": "phu-hieu-tay-ao-hai-quan.png",
+"w": 1104,
+"h": 1318
+},
+{
+"ten": "Quân hiệu Quân đội nhân dân Việt Nam (có tia sáng)",
+"nhan": [
+"quân hiệu",
+"huy hiệu",
+"QĐND",
+"logo"
+],
+"mo_ta": "Quân hiệu nền đỏ có tia sáng toả sau sao vàng",
+"tep": "quan-hieu-quan-doi-nhan-dan-viet-nam-co-tia-sang.png",
+"w": 1280,
+"h": 1280
+},
+{
+"ten": "Biểu trưng Hải quân nhân dân Việt Nam",
+"nhan": [
+"biểu trưng",
+"Hải quân",
+"logo",
+"cờ hải quân"
+],
+"mo_ta": "Sao vàng, mỏ neo xanh, bông lúa, dải chữ HẢI QUÂN VIỆT NAM",
+"tep": "bieu-trung-hai-quan-nhan-dan-viet-nam.png",
+"w": 960,
+"h": 1044
+},
+{
+"ten": "Biểu tượng Hải quân đánh bộ (kim loại vàng)",
+"nhan": [
+"biểu tượng",
+"Hải quân đánh bộ",
+"Hải quân",
+"ve áo"
+],
+"mo_ta": "Mỏ neo với súng và kiếm chéo",
+"tep": "bieu-tuong-hai-quan-danh-bo-kim-loai-vang.png",
+"w": 960,
+"h": 1161
+},
+{
+"ten": "Biểu tượng Hải quân (kim loại vàng)",
+"nhan": [
+"biểu tượng",
+"Hải quân",
+"mỏ neo",
+"ve áo"
+],
+"mo_ta": "Mỏ neo quấn xích, vàng kim",
+"tep": "bieu-tuong-hai-quan-kim-loai-vang.png",
+"w": 960,
+"h": 1095
+},
+{
+"ten": "Ve áo Lục quân - Bộ binh",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"cổ áo",
+"Bộ binh",
+"Lục quân"
+],
+"mo_ta": "Đôi ve áo nền đỏ, súng và kiếm chéo vàng",
+"tep": "ve-ao-luc-quan-bo-binh.png",
+"w": 960,
+"h": 1004
+},
+{
+"ten": "Ve áo Lục quân - Hậu cần",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"cổ áo",
+"Hậu cần",
+"Lục quân"
+],
+"mo_ta": "Đôi ve áo nền đỏ, súng kiếm chéo và bông lúa vàng",
+"tep": "ve-ao-luc-quan-hau-can.png",
+"w": 960,
+"h": 1004
+},
+{
+"ten": "Phù hiệu ngực Bộ đội Biên phòng",
+"nhan": [
+"phù hiệu",
+"ngực áo",
+"Biên phòng",
+"quyết thắng"
+],
+"mo_ta": "Dải xanh lá có cánh vàng, chữ QUYẾT THẮNG",
+"tep": "phu-hieu-nguc-bo-doi-bien-phong.png",
+"w": 960,
+"h": 373
+},
+{
+"ten": "Phù hiệu ngực Lục quân",
+"nhan": [
+"phù hiệu",
+"ngực áo",
+"Lục quân",
+"quyết thắng"
+],
+"mo_ta": "Dải xanh có súng và cánh vàng, chữ QUYẾT THẮNG",
+"tep": "phu-hieu-nguc-luc-quan.png",
+"w": 960,
+"h": 357
+},
+{
+"ten": "Phù hiệu xe quân sự Lục quân 2025",
+"nhan": [
+"phù hiệu",
+"xe quân sự",
+"Lục quân",
+"2025"
+],
+"mo_ta": "Tròn viền đỏ, khiên Lục quân ở giữa",
+"tep": "phu-hieu-xe-quan-su-luc-quan-2025.png",
+"w": 960,
+"h": 958
+},
+{
+"ten": "Phù hiệu xe quân sự",
+"nhan": [
+"phù hiệu",
+"xe quân sự",
+"xe tăng"
+],
+"mo_ta": "Tròn đỏ viền vàng, sao vàng",
+"tep": "phu-hieu-xe-quan-su.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Phù hiệu ngực Phòng không - Không quân",
+"nhan": [
+"phù hiệu",
+"ngực áo",
+"Phòng không - Không quân",
+"PK-KQ"
+],
+"mo_ta": "Cánh vàng, khiên xanh, chữ QUYẾT THẮNG",
+"tep": "phu-hieu-nguc-phong-khong-khong-quan.png",
+"w": 960,
+"h": 373
+},
+{
+"ten": "Biểu trưng Học viện Lục quân",
+"nhan": [
+"biểu trưng",
+"Học viện Lục quân",
+"nhà trường",
+"logo"
+],
+"mo_ta": "Quyển sách, sao, bánh răng, dải chữ HỌC VIỆN LỤC QUÂN 7-7-1946",
+"tep": "bieu-trung-hoc-vien-luc-quan.png",
+"w": 960,
+"h": 917
+},
+{
+"ten": "Phù hiệu tay áo phi công",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"phi công",
+"Không quân"
+],
+"mo_ta": "Khiên xanh, sao có cánh, chữ KQND VN",
+"tep": "phu-hieu-tay-ao-phi-cong.png",
+"w": 960,
+"h": 1303
+},
+{
+"ten": "Biểu trưng Quân khu 2",
+"nhan": [
+"biểu trưng",
+"Quân khu 2",
+"logo"
+],
+"mo_ta": "Tròn đỏ vàng, ngày 19/10/1946",
+"tep": "bieu-trung-quan-khu-2.jpg",
+"w": 1080,
+"h": 1080
+},
+{
+"ten": "Biểu tượng Tên lửa",
+"nhan": [
+"binh chủng",
+"biểu tượng",
+"Tên lửa",
+"phòng không"
+],
+"mo_ta": "Tên lửa màu vàng viền đỏ",
+"tep": "bieu-tuong-ten-lua.png",
+"w": 100,
+"h": 70
+},
+{
+"ten": "Biểu tượng binh chủng Bộ binh",
+"nhan": [
+"binh chủng",
+"biểu tượng",
+"Bộ binh"
+],
+"mo_ta": "Kiếm và súng đặt chéo, vàng viền đỏ",
+"tep": "bieu-tuong-binh-chung-bo-binh.png",
+"w": 960,
+"h": 1074
+},
+{
+"ten": "Biểu tượng binh chủng Công binh",
+"nhan": [
+"binh chủng",
+"biểu tượng",
+"Công binh"
+],
+"mo_ta": "Cuốc và xẻng chéo trên nửa bánh răng",
+"tep": "bieu-tuong-binh-chung-cong-binh.png",
+"w": 187,
+"h": 188
+},
+{
+"ten": "Biểu tượng binh chủng Đặc công",
+"nhan": [
+"binh chủng",
+"biểu tượng",
+"Đặc công"
+],
+"mo_ta": "Dao găm trên khối bộc phá, mũi tên vòng cung",
+"tep": "bieu-tuong-binh-chung-dac-cong.png",
+"w": 209,
+"h": 340
+},
+{
+"ten": "Biểu tượng Hải quân (nét phẳng)",
+"nhan": [
+"quân chủng",
+"biểu tượng",
+"Hải quân",
+"mỏ neo"
+],
+"mo_ta": "Mỏ neo quấn xích, vàng viền đỏ",
+"tep": "bieu-tuong-hai-quan-net-phang.png",
+"w": 240,
+"h": 256
+},
+{
+"ten": "Biểu tượng Hải quân đánh bộ (nét phẳng)",
+"nhan": [
+"biểu tượng",
+"Hải quân đánh bộ",
+"Hải quân"
+],
+"mo_ta": "Mỏ neo với súng và kiếm chéo",
+"tep": "bieu-tuong-hai-quan-danh-bo-net-phang.png",
+"w": 240,
+"h": 249
+},
+{
+"ten": "Biểu tượng binh chủng Hoá học",
+"nhan": [
+"binh chủng",
+"biểu tượng",
+"Hoá học",
+"hóa học"
+],
+"mo_ta": "Hình lục giác với tia phóng xạ",
+"tep": "bieu-tuong-binh-chung-hoa-hoc.png",
+"w": 133,
+"h": 160
+},
+{
+"ten": "Biểu tượng Kiểm soát quân sự",
+"nhan": [
+"biểu tượng",
+"kiểm soát quân sự"
+],
+"mo_ta": "Khiên vàng, hai kiếm chéo, sao",
+"tep": "bieu-tuong-kiem-soat-quan-su.png",
+"w": 167,
+"h": 268
+},
+{
+"ten": "Biểu tượng Lái xe",
+"nhan": [
+"biểu tượng",
+"lái xe",
+"vận tải",
+"ô tô"
+],
+"mo_ta": "Vô lăng trên nhíp xe",
+"tep": "bieu-tuong-lai-xe.png",
+"w": 241,
+"h": 199
+},
+{
+"ten": "Biểu tượng binh chủng Pháo binh",
+"nhan": [
+"binh chủng",
+"biểu tượng",
+"Pháo binh"
+],
+"mo_ta": "Hai nòng pháo thần công đặt chéo",
+"tep": "bieu-tuong-binh-chung-phao-binh.png",
+"w": 224,
+"h": 224
+},
+{
+"ten": "Biểu tượng ngành Quân khí - Kỹ thuật",
+"nhan": [
+"biểu tượng",
+"quân khí",
+"kỹ thuật"
+],
+"mo_ta": "Com-pa và búa",
+"tep": "bieu-tuong-nganh-quan-khi-ky-thuat.png",
+"w": 147,
+"h": 180
+},
+{
+"ten": "Biểu tượng Quân nhạc",
+"nhan": [
+"biểu tượng",
+"Quân nhạc",
+"âm nhạc"
+],
+"mo_ta": "Kèn và sáo",
+"tep": "bieu-tuong-quan-nhac.png",
+"w": 247,
+"h": 257
+},
+{
+"ten": "Biểu tượng Thể công",
+"nhan": [
+"biểu tượng",
+"Thể công",
+"thể thao"
+],
+"mo_ta": "Cung và tên",
+"tep": "bieu-tuong-the-cong.png",
+"w": 161,
+"h": 133
+},
+{
+"ten": "Biểu tượng Văn công",
+"nhan": [
+"biểu tượng",
+"Văn công",
+"nghệ thuật",
+"văn nghệ"
+],
+"mo_ta": "Đàn và hoa văn",
+"tep": "bieu-tuong-van-cong.png",
+"w": 185,
+"h": 203
+},
+{
+"ten": "Ve áo kết hợp cấp hiệu Bộ binh - Đại tá",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"dã chiến",
+"Bộ binh",
+"Đại tá",
+"quân hàm"
+],
+"mo_ta": "Nền đỏ, súng kiếm chéo, 4 sao, 2 vạch dọc",
+"tep": "ve-ao-ket-hop-cap-hieu-bo-binh-dai-ta.png",
+"w": 304,
+"h": 313
+},
+{
+"ten": "Ve áo kết hợp cấp hiệu Lục quân - Đại tướng",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"dã chiến",
+"Đại tướng",
+"cấp tướng",
+"quân hàm"
+],
+"mo_ta": "Nền đỏ viền vàng, 4 sao bạc",
+"tep": "ve-ao-ket-hop-cap-hieu-luc-quan-dai-tuong.png",
+"w": 304,
+"h": 313
+},
+{
+"ten": "Phù hiệu Giáo dục quốc phòng và an ninh",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"giáo dục quốc phòng",
+"GDQPAN",
+"sinh viên"
+],
+"mo_ta": "Khiên nền xanh đậm, sách mở, bông lúa",
+"tep": "phu-hieu-giao-duc-quoc-phong-va-an-ninh.png",
+"w": 960,
+"h": 1292
+},
+{
+"ten": "Cờ Quân chủng Phòng không - Không quân",
+"nhan": [
+"cờ",
+"quân kỳ",
+"Phòng không - Không quân",
+"quyết thắng"
+],
+"mo_ta": "Nền đỏ, sao vàng, góc trên trái QUYẾT THẮNG, dưới ghi tên quân chủng",
+"tep": "co-quan-chung-phong-khong-khong-quan.png",
+"w": 960,
+"h": 641
+},
+{
+"ten": "Quân kỳ Quân đội nhân dân Việt Nam",
+"nhan": [
+"cờ",
+"quân kỳ",
+"QĐND",
+"quyết thắng"
+],
+"mo_ta": "Nền đỏ, sao vàng ở giữa, chữ vàng QUYẾT THẮNG ở góc trên trái",
+"tep": "quan-ky-quan-doi-nhan-dan-viet-nam.png",
+"w": 960,
+"h": 641
+},
+{
+"ten": "Cờ Quyết chiến Quyết thắng",
+"nhan": [
+"cờ",
+"quân kỳ",
+"Điện Biên Phủ",
+"7/5",
+"quyết chiến quyết thắng",
+"lịch sử"
+],
+"mo_ta": "Nền đỏ, sao vàng, chữ QUYẾT CHIẾN QUYẾT THẮNG phía trên sao",
+"tep": "co-quyet-chien-quyet-thang.png",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Ảnh thật khối diễu binh trên phố Hà Nội",
+"nhan": [
+"ảnh thật",
+"người thật",
+"diễu binh",
+"duyệt binh",
+"đại lễ"
+],
+"mo_ta": "Khối quân nhân diễu binh trên đường phố, có người dân đứng xem",
+"tep": "anh-that-khoi-dieu-binh-tren-pho-ha-noi.jpg",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Ảnh thật hàng chiến sĩ Hải quân",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Hải quân",
+"thuỷ thủ",
+"yếm",
+"đội danh dự",
+"chân dung"
+],
+"mo_ta": "Chiến sĩ hải quân đội mũ trắng có dải, áo trắng yếm xanh, xếp hàng nhìn nghiêng, nền tối. Rất hợp làm ảnh chính",
+"tep": "anh-that-hang-chien-si-hai-quan.jpg",
+"w": 960,
+"h": 663
+},
+{
+"ten": "Cờ hiệu tàu Cảnh sát biển",
+"nhan": [
+"cờ",
+"cờ hiệu",
+"Cảnh sát biển",
+"tàu"
+],
+"mo_ta": "Cờ tam giác xanh có quốc huy và mũi tên vàng",
+"tep": "co-hieu-tau-canh-sat-bien.png",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Cờ đuôi nheo Cảnh sát biển",
+"nhan": [
+"cờ",
+"cờ hiệu",
+"Cảnh sát biển",
+"tàu"
+],
+"mo_ta": "Cờ tam giác xanh đậm có quốc huy và mũi tên",
+"tep": "co-duoi-nheo-canh-sat-bien.png",
+"w": 960,
+"h": 480
+},
+{
+"ten": "Hoạ tiết rằn ri K20 Cảnh sát biển",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"K20",
+"Cảnh sát biển",
+"dã chiến"
+],
+"mo_ta": "Rằn ri tông xanh dương",
+"tep": "hoa-tiet-ran-ri-k20-canh-sat-bien.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Phù hiệu tay áo Cảnh sát biển K07",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Cảnh sát biển",
+"K07"
+],
+"mo_ta": "Khiên xanh dương, mỏ neo trắng, chữ CSB",
+"tep": "phu-hieu-tay-ao-canh-sat-bien-k07.png",
+"w": 960,
+"h": 1200
+},
+{
+"ten": "Phù hiệu tay áo Cảnh sát biển K24",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Cảnh sát biển",
+"K24"
+],
+"mo_ta": "Khiên xanh dương, phần trên đỏ, mỏ neo vàng. Kiểu mới",
+"tep": "phu-hieu-tay-ao-canh-sat-bien-k24.png",
+"w": 960,
+"h": 1372
+},
+{
+"ten": "Phù hiệu tay áo Cảnh sát biển",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Cảnh sát biển"
+],
+"mo_ta": "Khiên xanh dương, chữ CẢNH SÁT BIỂN VIỆT NAM và VIETNAM COAST GUARD",
+"tep": "phu-hieu-tay-ao-canh-sat-bien.png",
+"w": 960,
+"h": 1372
+},
+{
+"ten": "Phù hiệu ngực Cảnh sát biển",
+"nhan": [
+"phù hiệu",
+"ngực áo",
+"Cảnh sát biển"
+],
+"mo_ta": "Cánh sóng xanh trắng viền vàng, khiên mỏ neo",
+"tep": "phu-hieu-nguc-canh-sat-bien.png",
+"w": 960,
+"h": 393
+},
+{
+"ten": "Ve áo Cảnh sát biển",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"cổ áo",
+"Cảnh sát biển"
+],
+"mo_ta": "Đôi ve áo nền xanh dương đậm, khiên mỏ neo vàng",
+"tep": "ve-ao-canh-sat-bien.png",
+"w": 960,
+"h": 1004
+},
+{
+"ten": "Quân hiệu Cảnh sát biển",
+"nhan": [
+"quân hiệu",
+"huy hiệu",
+"Cảnh sát biển",
+"CSB"
+],
+"mo_ta": "Tròn đỏ sao vàng, bông lúa, chữ CSB ở dưới",
+"tep": "quan-hieu-canh-sat-bien.png",
+"w": 960,
+"h": 961
+},
+{
+"ten": "Cờ Cảnh sát biển Việt Nam",
+"nhan": [
+"cờ",
+"quân kỳ",
+"Cảnh sát biển",
+"quyết thắng"
+],
+"mo_ta": "Nền đỏ sao vàng, chữ QUYẾT THẮNG, CẢNH SÁT BIỂN VIỆT NAM",
+"tep": "co-canh-sat-bien-viet-nam.png",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Ve áo cấp tướng Cảnh sát biển",
+"nhan": [
+"phù hiệu",
+"ve áo",
+"cấp tướng",
+"Cảnh sát biển"
+],
+"mo_ta": "Đôi ve áo nền xanh dương đậm viền vàng dày",
+"tep": "ve-ao-cap-tuong-canh-sat-bien.png",
+"w": 960,
+"h": 1004
+},
+{
+"ten": "Cờ Bộ đội Biên phòng",
+"nhan": [
+"cờ",
+"quân kỳ",
+"Biên phòng",
+"quyết thắng"
+],
+"mo_ta": "Nền đỏ sao vàng, chữ QUYẾT THẮNG, BIÊN PHÒNG VIỆT NAM",
+"tep": "co-bo-doi-bien-phong.png",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Biểu trưng Bộ đội Biên phòng",
+"nhan": [
+"biểu trưng",
+"Biên phòng",
+"logo"
+],
+"mo_ta": "Nền xanh lá, súng và kiếm chéo trong vòng, vàng",
+"tep": "bieu-trung-bo-doi-bien-phong.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Cờ hiệu tuần tra Biên phòng",
+"nhan": [
+"cờ",
+"cờ hiệu",
+"Biên phòng",
+"tuần tra"
+],
+"mo_ta": "Cờ tam giác xanh lá có quốc huy, chữ TUẦN TRA BIÊN PHÒNG",
+"tep": "co-hieu-tuan-tra-bien-phong.png",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Hoạ tiết rằn ri K20 Lục quân (vải)",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"K20",
+"Lục quân",
+"dã chiến",
+"vải"
+],
+"mo_ta": "Rằn ri xanh lá, nâu đỏ, đen",
+"tep": "hoa-tiet-ran-ri-k20-luc-quan-vai.png",
+"w": 960,
+"h": 1264
+},
+{
+"ten": "Ảnh chụp vải rằn ri K20 Lục quân",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"K20",
+"Lục quân",
+"dã chiến",
+"vải",
+"ảnh thật"
+],
+"mo_ta": "Vải thật, xanh lá nhạt, xanh đậm, nâu đỏ",
+"tep": "anh-chup-vai-ran-ri-k20-luc-quan.jpg",
+"w": 960,
+"h": 1059
+},
+{
+"ten": "Hoạ tiết rằn ri thử nghiệm giảm phát xạ",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"thử nghiệm"
+],
+"mo_ta": "Rằn ri tông tối. Chỉ là mẫu thử, không dùng cho quân phục phổ biến",
+"tep": "hoa-tiet-ran-ri-thu-nghiem-giam-phat-xa.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Ảnh thật áo dã chiến K07 Lục quân",
+"nhan": [
+"ảnh thật",
+"quân phục",
+"áo",
+"dã chiến",
+"K07",
+"Lục quân",
+"rằn ri"
+],
+"mo_ta": "Áo rằn ri kiểu K07",
+"tep": "anh-that-ao-da-chien-k07-luc-quan.jpg",
+"w": 960,
+"h": 1357
+},
+{
+"ten": "Ảnh thật áo dã chiến K20 Lục quân",
+"nhan": [
+"ảnh thật",
+"quân phục",
+"áo",
+"dã chiến",
+"K20",
+"Lục quân",
+"rằn ri"
+],
+"mo_ta": "Áo rằn ri kiểu K20, ve áo đỏ, phù hiệu tay áo",
+"tep": "anh-that-ao-da-chien-k20-luc-quan.jpg",
+"w": 960,
+"h": 1213
+},
+{
+"ten": "Hoạ tiết rằn ri K07 Lục quân (bản sau)",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"K07",
+"Lục quân"
+],
+"mo_ta": "Xanh lá, nâu, đen, sáng hơn bản đầu",
+"tep": "hoa-tiet-ran-ri-k07-luc-quan-ban-sau.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Hoạ tiết rằn ri K07 Lục quân",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"K07",
+"Lục quân"
+],
+"mo_ta": "Xanh lá, nâu, đen",
+"tep": "hoa-tiet-ran-ri-k07-luc-quan.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Hoạ tiết rằn ri K19 Lục quân",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"K19",
+"Lục quân"
+],
+"mo_ta": "Xanh, nâu, đen, mảng nhỏ",
+"tep": "hoa-tiet-ran-ri-k19-luc-quan.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Hoạ tiết rằn ri K20 Lục quân",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"K20",
+"Lục quân",
+"hiện nay"
+],
+"mo_ta": "Kiểu dã chiến hiện nay: xanh lá, nâu đỏ, đen. Lát nền được",
+"tep": "hoa-tiet-ran-ri-k20-luc-quan.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Hoạ tiết rằn ri K94",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"K94",
+"lịch sử"
+],
+"mo_ta": "Vằn ngang và lá tre, kiểu cũ",
+"tep": "hoa-tiet-ran-ri-k94.png",
+"w": 960,
+"h": 959
+},
+{
+"ten": "Hoạ tiết rằn ri Đặc công kiểu đốm",
+"nhan": [
+"hoạ tiết",
+"họa tiết",
+"rằn ri",
+"nguỵ trang",
+"Đặc công",
+"lịch sử"
+],
+"mo_ta": "Đốm nâu xanh trên nền kem, kiểu cũ",
+"tep": "hoa-tiet-ran-ri-dac-cong-kieu-dom.png",
+"w": 960,
+"h": 960
+},
+{
+"ten": "Phù hiệu tay áo Quân đội những năm 2000",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"QĐND",
+"lịch sử",
+"kiểu cũ"
+],
+"mo_ta": "Khiên đỏ, súng kiếm chéo, sao",
+"tep": "phu-hieu-tay-ao-quan-doi-nhung-nam-2000.png",
+"w": 960,
+"h": 1187
+},
+{
+"ten": "Phù hiệu tay áo Quân đội 2007",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"QĐND",
+"2007",
+"kiểu cũ"
+],
+"mo_ta": "Khiên xanh đậm viền đỏ, súng kiếm chéo",
+"tep": "phu-hieu-tay-ao-quan-doi-2007.png",
+"w": 960,
+"h": 1200
+},
+{
+"ten": "Phù hiệu tay áo Quân đội 2017 nền đỏ",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"QĐND",
+"2017"
+],
+"mo_ta": "Khiên đỏ viền vàng",
+"tep": "phu-hieu-tay-ao-quan-doi-2017-nen-do.png",
+"w": 960,
+"h": 1149
+},
+{
+"ten": "Phù hiệu tay áo Lục quân những năm 2020",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Lục quân",
+"QĐND"
+],
+"mo_ta": "Khiên xanh đậm viền đỏ, súng kiếm chéo trắng, sao, bông lúa vàng",
+"tep": "phu-hieu-tay-ao-luc-quan-nhung-nam-2020.png",
+"w": 960,
+"h": 1372
+},
+{
+"ten": "Phù hiệu tay áo Quân đội K24",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"QĐND",
+"Lục quân",
+"K24",
+"hiện nay"
+],
+"mo_ta": "Kiểu mới: khiên xanh đậm, phần trên đỏ, súng kiếm chéo vàng",
+"tep": "phu-hieu-tay-ao-quan-doi-k24.png",
+"w": 960,
+"h": 1372
+},
+{
+"ten": "Phù hiệu tay áo Lục quân đầu những năm 2000",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Lục quân",
+"lịch sử",
+"kiểu cũ"
+],
+"mo_ta": "Khiên đỏ, chữ Q.Đ.N.D.V.N",
+"tep": "phu-hieu-tay-ao-luc-quan-dau-nhung-nam-2000.png",
+"w": 960,
+"h": 1187
+},
+{
+"ten": "Phù hiệu tay áo Lục quân K17",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Lục quân",
+"K17"
+],
+"mo_ta": "Khiên xanh đậm viền đỏ, súng kiếm trắng",
+"tep": "phu-hieu-tay-ao-luc-quan-k17.png",
+"w": 960,
+"h": 1200
+},
+{
+"ten": "Phù hiệu tay áo Quân đội nền đỏ những năm 2020",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"QĐND",
+"lễ phục"
+],
+"mo_ta": "Khiên đỏ viền vàng",
+"tep": "phu-hieu-tay-ao-quan-doi-nen-do-nhung-nam-2020.png",
+"w": 960,
+"h": 1372
+},
+{
+"ten": "Phù hiệu tay áo Đặc công (kiểu cũ)",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Đặc công",
+"kiểu cũ"
+],
+"mo_ta": "Khiên xanh đậm, dao găm và bộc phá trắng",
+"tep": "phu-hieu-tay-ao-dac-cong-kieu-cu.png",
+"w": 960,
+"h": 1292
+},
+{
+"ten": "Phù hiệu tay áo Đặc công K11",
+"nhan": [
+"phù hiệu",
+"tay áo",
+"Đặc công",
+"K11"
+],
+"mo_ta": "Khiên xanh đậm, súng kiếm chéo trắng",
+"tep": "phu-hieu-tay-ao-dac-cong-k11.png",
+"w": 960,
+"h": 1207
+},
+{
+"ten": "Ảnh thật bộ đội duyệt đội ngũ ở Trường Sa",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Trường Sa",
+"biển đảo",
+"duyệt binh",
+"Hải quân",
+"chủ quyền"
+],
+"mo_ta": "Bộ đội rằn ri đi đều trước cột cờ Tổ quốc",
+"tep": "anh-that-bo-doi-duyet-doi-ngu-o-truong-sa.jpg",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Ảnh thật dân quân tự vệ Củ Chi",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"DQTV",
+"sinh hoạt"
+],
+"mo_ta": "Dân quân áo xanh dưới dù, nhìn từ phía sau",
+"tep": "anh-that-dan-quan-tu-ve-cu-chi.jpg",
+"w": 960,
+"h": 1047
+},
+{
+"ten": "Cờ Dân quân tự vệ",
+"nhan": [
+"cờ",
+"Dân quân tự vệ",
+"DQTV"
+],
+"mo_ta": "Nền đỏ, huy hiệu hình thoi ở giữa",
+"tep": "co-dan-quan-tu-ve.png",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Ảnh thật dân quân nam nữ huấn luyện pháo phòng không",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"nữ",
+"huấn luyện",
+"pháo phòng không"
+],
+"mo_ta": "Nam nữ dân quân áo xanh bên khẩu pháo cùng giáo viên",
+"tep": "anh-that-dan-quan-nam-nu-huan-luyen-phao-phong-khong.png",
+"w": 960,
+"h": 470
+},
+{
+"ten": "Cờ đuôi nheo Dân quân tự vệ",
+"nhan": [
+"cờ",
+"cờ hiệu",
+"Dân quân tự vệ",
+"DQTV"
+],
+"mo_ta": "Cờ tam giác đỏ",
+"tep": "co-duoi-nheo-dan-quan-tu-ve.png",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Ảnh thật dân quân học về pháo",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện",
+"Pháo binh"
+],
+"mo_ta": "Đội hình dân quân nghe giảng cạnh khẩu pháo",
+"tep": "anh-that-dan-quan-hoc-ve-phao.png",
+"w": 960,
+"h": 399
+},
+{
+"ten": "Ảnh thật dân quân tập chiến đấu trong nhà",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện"
+],
+"mo_ta": "Dân quân áo xanh cầm súng ở hành lang",
+"tep": "anh-that-dan-quan-tap-chien-dau-trong-nha.jpg",
+"w": 960,
+"h": 596
+},
+{
+"ten": "Ảnh thật dân quân tập bắn trong rừng",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện",
+"bắn súng"
+],
+"mo_ta": "Dân quân đội mũ, ngắm bắn giữa cây xanh",
+"tep": "anh-that-dan-quan-tap-ban-trong-rung.png",
+"w": 960,
+"h": 442
+},
+{
+"ten": "Ảnh thật dân quân tập vận động bên công sự",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện"
+],
+"mo_ta": "Dân quân khom người bên hào",
+"tep": "anh-that-dan-quan-tap-van-dong-ben-cong-su.png",
+"w": 960,
+"h": 406
+},
+{
+"ten": "Ảnh thật dân quân hành quân qua công sự",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện",
+"hành quân"
+],
+"mo_ta": "Hàng dân quân đi trên sườn đồi thông",
+"tep": "anh-that-dan-quan-hanh-quan-qua-cong-su.jpg",
+"w": 960,
+"h": 645
+},
+{
+"ten": "Ảnh thật dân quân bên pháo phòng không",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện",
+"pháo phòng không"
+],
+"mo_ta": "Khẩu đội và người hướng dẫn",
+"tep": "anh-that-dan-quan-ben-phao-phong-khong.png",
+"w": 960,
+"h": 441
+},
+{
+"ten": "Ảnh thật dân quân tập bắn súng ngắn",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện",
+"bắn súng"
+],
+"mo_ta": "Ngắm súng ngắn, có người hướng dẫn",
+"tep": "anh-that-dan-quan-tap-ban-sung-ngan.png",
+"w": 960,
+"h": 464
+},
+{
+"ten": "Ảnh thật dân quân tập thay đạn",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện"
+],
+"mo_ta": "Dân quân cầm súng trên bãi cỏ",
+"tep": "anh-that-dan-quan-tap-thay-dan.png",
+"w": 960,
+"h": 432
+},
+{
+"ten": "Ảnh thật dân quân tập xử lý đám đông",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện"
+],
+"mo_ta": "Đội hình cầm khiên",
+"tep": "anh-that-dan-quan-tap-xu-ly-dam-dong.png",
+"w": 960,
+"h": 401
+},
+{
+"ten": "Ảnh thật dân quân tập trong hào",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện"
+],
+"mo_ta": "Dân quân di chuyển dưới hào",
+"tep": "anh-that-dan-quan-tap-trong-hao.png",
+"w": 960,
+"h": 419
+},
+{
+"ten": "Ảnh thật dân quân luyện tập pháo phòng không",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện",
+"pháo phòng không"
+],
+"mo_ta": "Khẩu đội dân quân thao tác pháo",
+"tep": "anh-that-dan-quan-luyen-tap-phao-phong-khong.png",
+"w": 960,
+"h": 460
+},
+{
+"ten": "Ảnh thật dân quân quỳ bắn",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện",
+"bắn súng"
+],
+"mo_ta": "Hàng dân quân quỳ ngắm bắn",
+"tep": "anh-that-dan-quan-quy-ban.jpg",
+"w": 960,
+"h": 658
+},
+{
+"ten": "Ảnh thật khẩu đội dân quân và đội hình",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"pháo phòng không"
+],
+"mo_ta": "Pháo và đội hình trên sân",
+"tep": "anh-that-khau-doi-dan-quan-va-doi-hinh.png",
+"w": 960,
+"h": 503
+},
+{
+"ten": "Ảnh thật dân quân với súng máy và ĐKZ",
+"nhan": [
+"ảnh thật",
+"người thật",
+"Dân quân tự vệ",
+"huấn luyện"
+],
+"mo_ta": "Dân quân bố trí trên bãi tập",
+"tep": "anh-that-dan-quan-voi-sung-may-va-dkz.png",
+"w": 960,
+"h": 443
+},
+{
+"ten": "Ảnh thật tàu dân quân biển Đà Nẵng",
+"nhan": [
+"ảnh thật",
+"tàu",
+"biển đảo",
+"Dân quân biển",
+"chủ quyền"
+],
+"mo_ta": "Tàu xanh trên vịnh, núi phía sau",
+"tep": "anh-that-tau-dan-quan-bien-da-nang.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Tranh cổ động Bác Hồ với các tầng lớp nhân dân",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Bác Hồ",
+"công nhân",
+"bộ đội",
+"đại đoàn kết",
+"sen"
+],
+"mo_ta": "Chân dung Bác nét đen trên nền hồng, phía dưới nông dân, công nhân, công an, trí thức; hoa sen. Bố cục hình tháp. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-bac-ho-voi-cac-tang-lop-nhan-dan.jpg",
+"w": 960,
+"h": 1280
+},
+{
+"ten": "Pa nô kỷ niệm 75 năm Quốc khánh",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Quốc khánh",
+"2/9",
+"Cách mạng tháng Tám",
+"kỷ niệm"
+],
+"mo_ta": "Pa nô ngang nền đỏ, số 75 to có quốc huy, người ở bên trái. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-ky-niem-75-nam-quoc-khanh.jpg",
+"w": 960,
+"h": 720
+},
+{
+"ten": "Tranh cổ động sống chiến đấu theo gương Bác Hồ",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"học tập",
+"làm theo Bác",
+"Bác Hồ",
+"bộ đội",
+"dân tộc"
+],
+"mo_ta": "Khổ đứng, nền cờ đỏ, chân dung Bác phía trên, các lực lượng bên dưới, chữ ở chân. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-song-chien-dau-theo-guong-bac-ho.jpg",
+"w": 960,
+"h": 720
+},
+{
+"ten": "Tranh cổ động kỷ niệm Cách mạng tháng Mười",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Cách mạng tháng Mười",
+"7/11",
+"kỷ niệm"
+],
+"mo_ta": "Đỏ và trắng, hình cắt giấy, số 100 ở góc, khẩu hiệu ở chân. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-ky-niem-cach-mang-thang-muoi.jpg",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Tranh cổ động ngày sinh Chủ tịch Hồ Chí Minh 19/5",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"19/5",
+"sinh nhật Bác",
+"Bác Hồ",
+"kỷ niệm",
+"sen"
+],
+"mo_ta": "Nền đỏ, chân dung Bác hai màu, sen vẽ nét, ngày 19.5 ở góc phải. Bố cục rất gọn. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-ngay-sinh-chu-tich-ho-chi-minh-19-5.jpg",
+"w": 933,
+"h": 1400
+},
+{
+"ten": "Tranh cổ động Quốc khánh 2/9 - Không có gì quý hơn độc lập tự do",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"2/9",
+"Quốc khánh",
+"Bác Hồ",
+"độc lập",
+"kỷ niệm"
+],
+"mo_ta": "Nền đỏ, chân dung Bác vàng bên micro, chữ VIỆT NAM 2-9 trên đầu. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-quoc-khanh-2-9-khong-co-gi-quy-hon-doc-lap-tu-do.jpg",
+"w": 960,
+"h": 640
+},
+{
+"ten": "Tranh cổ động 19/5 treo trên phố",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"19/5",
+"sinh nhật Bác",
+"Bác Hồ",
+"treo phố"
+],
+"mo_ta": "Mẫu 19/5 khi treo thật ở hàng rào. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-19-5-treo-tren-pho.jpg",
+"w": 960,
+"h": 638
+},
+{
+"ten": "Tranh cổ động kỷ niệm 70 năm Quốc hội",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Quốc hội",
+"bầu cử",
+"6/1",
+"kỷ niệm",
+"dân tộc"
+],
+"mo_ta": "Quốc huy trên cùng, nhóm người vẽ nét trắng trên nền xanh. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-ky-niem-70-nam-quoc-hoi.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Pa nô Chúc mừng năm mới nền vàng",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Tết",
+"năm mới",
+"xuân"
+],
+"mo_ta": "Dải cờ đỏ uốn trên nền vàng, chữ to màu hồng. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-chuc-mung-nam-moi-nen-vang.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Pa nô Chào năm mới nền xanh",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Tết",
+"năm mới",
+"xuân"
+],
+"mo_ta": "Đối xứng, biểu trưng ở giữa, chữ vàng. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-chao-nam-moi-nen-xanh.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Pa nô học tập và làm theo tấm gương Hồ Chí Minh",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"học tập",
+"làm theo Bác",
+"Bác Hồ"
+],
+"mo_ta": "Khổ ngang, chân dung giữa vầng sáng, hai bên là gương điển hình. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-hoc-tap-va-lam-theo-tam-guong-ho-chi-minh.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Pa nô lớn kỷ niệm 70 năm Quốc khánh",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"2/9",
+"Quốc khánh",
+"kỷ niệm",
+"pa nô"
+],
+"mo_ta": "Số 70 rất to, nền xanh và đỏ, đọc được từ xa. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-lon-ky-niem-70-nam-quoc-khanh.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Tranh cổ động chào mừng Đại hội Đảng XII",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội Đảng",
+"Đảng",
+"đại hội",
+"chào mừng"
+],
+"mo_ta": "Dải cờ đỏ xếp nếp, búa liềm vàng, hoa ở chân. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-chao-mung-dai-hoi-dang-xii.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Tranh cổ động Đại hội XII hoa văn",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội Đảng",
+"Đảng",
+"đại hội",
+"chào mừng"
+],
+"mo_ta": "Búa liềm giữa bông hoa đỏ, số XII rất to. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-dai-hoi-xii-hoa-van.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Tranh cổ động bầu cử Quốc hội hoa sen",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"bầu cử",
+"Quốc hội",
+"6/1",
+"sen",
+"phiếu bầu"
+],
+"mo_ta": "Nền xanh đậm, sen đỏ ôm quốc huy và lá phiếu. Một ý, rất rõ. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-bau-cu-quoc-hoi-hoa-sen.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Tranh cổ động ngày Tổng tuyển cử đầu tiên",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"bầu cử",
+"Quốc hội",
+"6/1",
+"Bác Hồ",
+"kỷ niệm"
+],
+"mo_ta": "Bác bỏ phiếu, cờ và chim bồ câu, nền xanh. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-ngay-tong-tuyen-cu-dau-tien.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Tranh cổ động Đại hội XII công nghiệp hoá",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội Đảng",
+"công nghiệp",
+"đại hội"
+],
+"mo_ta": "Mảng đỏ trắng cắt chéo, cột điện và công trình. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-dai-hoi-xii-cong-nghiep-hoa.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Pa nô Đại hội XII hoa sen",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội Đảng",
+"sen",
+"đại hội",
+"hội nghị"
+],
+"mo_ta": "Khổ ngang đối xứng, búa liềm trong hoa sen, nền xanh đậm. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-dai-hoi-xii-hoa-sen.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Pa nô Đại hội XII hoa hướng dương",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội Đảng",
+"đại hội",
+"chào mừng"
+],
+"mo_ta": "Khổ ngang, nền trời xanh, hàng hướng dương ở chân. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-dai-hoi-xii-hoa-huong-duong.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Pa nô Đại hội XII thành phố",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội Đảng",
+"đại hội",
+"đô thị"
+],
+"mo_ta": "Tia sáng đỏ mở từ búa liềm xuống thành phố. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-dai-hoi-xii-thanh-pho.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Pa nô Đại hội XII trống đồng",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội Đảng",
+"trống đồng",
+"đại hội",
+"hội nghị"
+],
+"mo_ta": "Khổ ngang, hoa văn trống đồng mờ, búa liềm. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-dai-hoi-xii-trong-dong.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Pa nô Hà Nội thành phố vì hoà bình",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Đảng",
+"hoà bình",
+"Hà Nội"
+],
+"mo_ta": "Khổ ngang, cờ Đảng và cờ nước nối nhau. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-ha-noi-thanh-pho-vi-hoa-binh.jpg",
+"w": 960,
+"h": 720
+},
+{
+"ten": "Phướn dọc chào mừng đại hội đảng bộ",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"phướn",
+"đại hội",
+"đảng bộ",
+"treo phố"
+],
+"mo_ta": "Phướn dọc nền đỏ chữ vàng, búa liềm trên cùng. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "phuon-doc-chao-mung-dai-hoi-dang-bo.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Tờ giới thiệu Học kỳ Quân đội",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"học kỳ quân đội",
+"thanh niên",
+"tuyển sinh",
+"bộ đội"
+],
+"mo_ta": "Nền trắng, huy hiệu tròn ở giữa. Phần liên hệ đã cắt bỏ. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "to-gioi-thieu-hoc-ky-quan-doi.jpg",
+"w": 960,
+"h": 938
+},
+{
+"ten": "Phướn dọc chào mừng đại hội cấp quận",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"phướn",
+"đại hội",
+"đảng bộ",
+"treo phố"
+],
+"mo_ta": "Phướn đỏ chữ vàng, hướng dương ở chân. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "phuon-doc-chao-mung-dai-hoi-cap-quan.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Pa nô Đại hội đảng bộ cấp quận",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội",
+"đảng bộ",
+"nhiệm kỳ",
+"hội nghị"
+],
+"mo_ta": "Khổ đứng, búa liềm to, số XXV, dải đỏ trên nền xanh. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-dai-hoi-dang-bo-cap-quan.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Pa nô chào mừng Đại hội Đảng có chân dung Bác",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"đại hội Đảng",
+"Bác Hồ",
+"kỷ niệm",
+"chào mừng"
+],
+"mo_ta": "Khổ ngang, cờ Đảng cờ nước bên trái, chân dung Bác bên phải, chữ dưới. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-chao-mung-dai-hoi-dang-co-chan-dung-bac.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Pa nô kỷ niệm 22/12 ngày thành lập Quân đội",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"22/12",
+"thành lập Quân đội",
+"bộ đội",
+"QĐND",
+"kỷ niệm"
+],
+"mo_ta": "Khổ ngang nền đỏ xanh, chiến sĩ chào bên trái, quân hiệu giữa vầng sáng, búa liềm bên phải. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-ky-niem-22-12-ngay-thanh-lap-quan-doi.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Pa nô xuân",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Tết",
+"xuân",
+"năm mới",
+"hoa đào"
+],
+"mo_ta": "Nền xanh, hoa đào và tiền vàng. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-xuan.jpg",
+"w": 960,
+"h": 540
+},
+{
+"ten": "Tranh cổ động hiến dâng cho Tổ quốc",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"Tổ quốc",
+"bộ đội",
+"thanh niên",
+"kỷ niệm"
+],
+"mo_ta": "Nền đỏ, một dáng người đen trắng ngẩng lên, tay hoá ngọn lửa. Một hình duy nhất. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-hien-dang-cho-to-quoc.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Tranh cổ động giữ biên cương",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"biên giới",
+"Biên phòng",
+"bộ đội",
+"dân tộc",
+"giữ nước"
+],
+"mo_ta": "Nền đỏ, sao vàng, người vùng cao cầm súng, chữ nhỏ ở góc. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-giu-bien-cuong.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Tranh cổ động 70 năm Quân đội - Đoàn kết, thống nhất, quyết chiến, quyết thắng",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"22/12",
+"thành lập Quân đội",
+"QĐND",
+"quyết thắng",
+"kỷ niệm"
+],
+"mo_ta": "Nền đỏ, sao, vòng bông lúa ôm quân hiệu, súng chéo và số 70, chữ trắng dưới. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "tranh-co-dong-70-nam-quan-doi-doan-ket-thong-nhat-quyet-chien-quyet-th.jpg",
+"w": 787,
+"h": 1400
+},
+{
+"ten": "Pa nô 70 năm Quân đội trên phố",
+"nhan": [
+"tranh cổ động",
+"poster",
+"tuyên truyền",
+"mẫu bố cục",
+"22/12",
+"thành lập Quân đội",
+"QĐND",
+"pa nô",
+"kỷ niệm"
+],
+"mo_ta": "Pa nô ngang vàng cam, số 70 cùng quân hiệu. Chỉ xem để học bố cục, không dán vào ảnh.",
+"tep": "pa-no-70-nam-quan-doi-tren-pho.jpg",
+"w": 960,
+"h": 541
+},
+{
+"ten": "Quân phục Lục quân",
+"nhan": [
+"quân phục",
+"trang phục",
+"màu áo",
+"Lục quân",
+"bộ binh"
+],
+"mo_ta": "Xanh lá đậm, cành tùng và quân hiệu trên mũ kê-pi, vành mũ đỏ, ve áo đỏ, cầu vai vàng viền đỏ. Dã chiến: rằn ri xanh lá K20, giày cao cổ đen"
+},
+{
+"ten": "Quân phục Phòng không - Không quân",
+"nhan": [
+"quân phục",
+"trang phục",
+"màu áo",
+"PK-KQ",
+"không quân"
+],
+"mo_ta": "Xanh lam đậm, vành mũ và ve áo xanh da trời, mùa hè áo xanh nhạt, cầu vai vàng viền xanh da trời. Dã chiến: rằn ri tông xanh"
+},
+{
+"ten": "Quân phục Hải quân",
+"nhan": [
+"quân phục",
+"trang phục",
+"màu áo",
+"thuỷ thủ",
+"yếm"
+],
+"mo_ta": "Lễ phục trắng, mũ trắng; mùa đông đen tím than, vạch vàng ở tay áo; chiến sĩ áo trắng cổ yếm xanh sọc trắng, mũ trắng có dải. Dã chiến: rằn ri tông xanh biển"
+},
+{
+"ten": "Quân phục Bộ đội Biên phòng",
+"nhan": [
+"quân phục",
+"trang phục",
+"màu áo",
+"biên giới"
+],
+"mo_ta": "Xanh lá, vành mũ và ve áo xanh lá, cầu vai xanh lá viền đỏ. Dã chiến: rằn ri xanh lá nhạt"
+},
+{
+"ten": "Quân phục Cảnh sát biển",
+"nhan": [
+"quân phục",
+"trang phục",
+"màu áo",
+"CSB"
+],
+"mo_ta": "Xanh dương đậm, vành mũ và ve áo xanh dương, cầu vai xanh dương viền vàng. Dã chiến: rằn ri xanh dương"
+},
+{
+"ten": "Lễ phục sĩ quan",
+"nhan": [
+"quân phục",
+"trang phục",
+"màu áo",
+"dây chiến thắng",
+"đại lễ"
+],
+"mo_ta": "Dây chiến thắng vàng ở vai phải, viền vàng ở cổ tay, 4 cúc vàng, cà vạt, mũ kê-pi cành tùng"
+},
+{
+"ten": "Trang phục đội danh dự, tiêu binh",
+"nhan": [
+"quân phục",
+"trang phục",
+"màu áo",
+"tiêu binh",
+"danh dự",
+"đón khách"
+],
+"mo_ta": "Trắng, xanh lá hoặc xanh lam theo quân chủng, thắt lưng trắng khoá vàng, ủng đen cao; chiến sĩ cầu vai đỏ, sĩ quan cầu vai vàng"
+},
+{
+"ten": "Trang phục quân nhạc và tiêu binh Lăng Bác",
+"nhan": [
+"quân phục",
+"trang phục",
+"màu áo",
+"quân nhạc",
+"Lăng Bác"
+],
+"mo_ta": "Trắng, vành mũ đỏ"
+},
+{
+"ten": "Cầu vai cấp tướng",
+"nhan": [
+"cầu vai",
+"cấp hiệu",
+"quân hàm",
+"cấp bậc",
+"cấp tướng",
+"sĩ quan",
+"Thiếu tướng",
+"Trung tướng",
+"Thượng tướng",
+"Đại tướng"
+],
+"mo_ta": "Không có vạch ngang, chỉ có sao: Thiếu tướng 1, Trung tướng 2, Thượng tướng 3, Đại tướng 4. Hải quân gọi là Chuẩn đô đốc, Phó đô đốc, Đô đốc. Kho chưa có hình, đừng đoán chi tiết"
+},
+{
+"ten": "Ngày 22/12 - Thành lập Quân đội nhân dân Việt Nam, Ngày hội Quốc phòng toàn dân",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"22/12",
+"QĐND"
+],
+"mo_ta": "Ngày 22/12/1944. Số năm kỷ niệm = năm tổ chức trừ 1944. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 22/10 - Quân chủng Phòng không - Không quân",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"22/10",
+"PK-KQ"
+],
+"mo_ta": "Ngày 22/10/1963. Số năm kỷ niệm = năm tổ chức trừ 1963. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 7/5 - Quân chủng Hải quân",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"7/5",
+"biển đảo"
+],
+"mo_ta": "Ngày 7/5/1955. Số năm kỷ niệm = năm tổ chức trừ 1955. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 3/3 - Bộ đội Biên phòng, Ngày Biên phòng toàn dân",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"3/3",
+"biên giới"
+],
+"mo_ta": "Ngày 3/3/1959. Số năm kỷ niệm = năm tổ chức trừ 1959. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 28/8 - Cảnh sát biển Việt Nam",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"28/8",
+"CSB"
+],
+"mo_ta": "Ngày 28/8/1998. Số năm kỷ niệm = năm tổ chức trừ 1998. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 28/3 - Dân quân tự vệ",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"28/3",
+"DQTV"
+],
+"mo_ta": "Ngày 28/3/1935. Số năm kỷ niệm = năm tổ chức trừ 1935. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 29/6 - Binh chủng Pháo binh",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"29/6",
+"pháo"
+],
+"mo_ta": "Ngày 29/6/1946. Số năm kỷ niệm = năm tổ chức trừ 1946. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 5/10 - Binh chủng Tăng thiết giáp",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"5/10",
+"xe tăng"
+],
+"mo_ta": "Ngày 5/10/1959. Số năm kỷ niệm = năm tổ chức trừ 1959. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 25/3 - Binh chủng Công binh",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"25/3",
+"công binh"
+],
+"mo_ta": "Ngày 25/3/1946. Số năm kỷ niệm = năm tổ chức trừ 1946. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 9/9 - Binh chủng Thông tin liên lạc",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"9/9",
+"thông tin"
+],
+"mo_ta": "Ngày 9/9/1945. Số năm kỷ niệm = năm tổ chức trừ 1945. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 19/3 - Binh chủng Đặc công",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"19/3",
+"đặc công"
+],
+"mo_ta": "Ngày 19/3/1967. Số năm kỷ niệm = năm tổ chức trừ 1967. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 19/4 - Binh chủng Hoá học",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"19/4",
+"hóa học"
+],
+"mo_ta": "Ngày 19/4/1958. Số năm kỷ niệm = năm tổ chức trừ 1958. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 7/5 - Chiến thắng Điện Biên Phủ",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"7/5",
+"Điện Biên"
+],
+"mo_ta": "Ngày 7/5/1954. Số năm kỷ niệm = năm tổ chức trừ 1954. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 30/4 - Giải phóng miền Nam, thống nhất đất nước",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"30/4",
+"30/4"
+],
+"mo_ta": "Ngày 30/4/1975. Số năm kỷ niệm = năm tổ chức trừ 1975. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 27/7 - Ngày Thương binh - Liệt sĩ",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"27/7",
+"tri ân"
+],
+"mo_ta": "Ngày 27/7/1947. Số năm kỷ niệm = năm tổ chức trừ 1947. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 2/9 - Quốc khánh",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"2/9",
+"2/9"
+],
+"mo_ta": "Ngày 2/9/1945. Số năm kỷ niệm = năm tổ chức trừ 1945. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 19/5 - Ngày sinh Chủ tịch Hồ Chí Minh",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"19/5",
+"19/5"
+],
+"mo_ta": "Ngày 19/5/1890. Số năm kỷ niệm = năm tổ chức trừ 1890. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Ngày 3/2 - Thành lập Đảng Cộng sản Việt Nam",
+"nhan": [
+"ngày kỷ niệm",
+"ngày truyền thống",
+"thời điểm",
+"sự kiện",
+"3/2",
+"3/2"
+],
+"mo_ta": "Ngày 3/2/1930. Số năm kỷ niệm = năm tổ chức trừ 1930. Hỏi người dùng nếu chưa rõ năm"
+},
+{
+"ten": "Phông hội nghị, cuộc họp",
+"nhan": [
+"hội nghị",
+"họp",
+"phông",
+"sân khấu",
+"hội thảo",
+"tổng kết",
+"sơ kết"
+],
+"mo_ta": "Khổ ngang nền đỏ hoặc xanh đậm. Từ trên xuống: cơ quan chủ quản và đơn vị (nhỏ), HỘI NGHỊ (vừa), tên hội nghị (to nhất, 1-3 dòng, chữ vàng hoặc trắng), địa danh và ngày tháng (nhỏ). Bên trái là quân hiệu hoặc biểu trưng đơn vị. Không ảnh rối sau chữ"
+},
+{
+"ten": "Phông đại hội đảng bộ, chi bộ",
+"nhan": [
+"đại hội",
+"đảng bộ",
+"chi bộ",
+"phông",
+"nhiệm kỳ",
+"Đảng"
+],
+"mo_ta": "Nền đỏ, cờ Đảng búa liềm và cờ nước, tên đảng bộ, ĐẠI HỘI ... LẦN THỨ ..., NHIỆM KỲ ..., địa danh và ngày tháng"
+},
+{
+"ten": "Phông gặp mặt, kỷ niệm ngày truyền thống",
+"nhan": [
+"kỷ niệm",
+"gặp mặt",
+"lễ",
+"ngày truyền thống",
+"phông"
+],
+"mo_ta": "Số năm rất to làm hình chính, dòng KỶ NIỆM ... NĂM NGÀY ..., khoảng năm trong ngoặc, quân hiệu, nền đỏ"
+}
+]
+}

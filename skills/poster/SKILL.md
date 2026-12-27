@@ -1,67 +1,65 @@
 ---
 name: poster
-description: Thiết kế poster, banner, thiệp, ảnh quảng cáo tiếng Việt. Đọc trước mỗi lần làm ảnh mới.
+description: Thiết kế poster, banner, thiệp, ảnh quảng cáo, tranh cổ động, phông hội nghị tiếng Việt. Đọc trước mỗi lần làm ảnh mới.
 ---
 
 # Skill thiết kế poster
 
-## 1. Quyết trước khi vẽ
-- Ghi ra trong đầu: ai xem, họ cần nhớ MỘT điều gì, không khí nào (ấm, sang, vui, trang trọng, trẻ).
-- Chỉ dùng thông tin người dùng đưa. Không bịa giá, số điện thoại, địa chỉ, khẩu hiệu có số liệu. Thiếu thì bỏ qua, không để chỗ trống.
-- Viết đúng chính tả và đủ dấu tiếng Việt. Tiêu đề 2-5 từ. Mỗi dòng chi tiết một ý.
-- Chọn một trong các bố cục ở mục 2, tính xong mọi ô chữ nhật rồi mới gửi. Ô không được chồng nhau, trừ hình nền phía sau.
+## 1. Quyết ba điều trước khi vẽ
+1. **Một thông điệp.** Người xem đi ngang, nhìn 2 giây, phải nhớ đúng một điều. Điều đó là phần to nhất.
+2. **Một ý hình.** Chọn MỘT cách kể: chữ khổng lồ là nhân vật chính; một vật thật to bị cắt ở mép; mảng màu chia đôi; tia sáng hướng về tâm; khoảng trống lớn quanh một vật nhỏ. Làm tới cùng, mọi thứ khác lùi lại.
+3. **Một không khí**, lấy từ chính nội dung (ai xem, treo ở đâu), không lấy theo thói quen "công nghệ thì nền tím, trà sữa thì hồng".
 
-## 2. Bố cục mẫu (khổ 1080x1350, khổ khác thì đổi theo tỉ lệ)
-Lề 70 px. Mỗi ô là [x, y, rộng, cao].
+Chỉ dùng thông tin người dùng đưa. Không bịa giá, ngày, số điện thoại, địa chỉ, tên người. Thiếu thì bỏ, không để chỗ trống. Đủ dấu tiếng Việt.
 
-**A. Giữa trang** (khai trương, ăn uống, khuyến mãi)
-- Dòng nhỏ trên cùng [240,75,600,44]; tiêu đề [80,140,920,190]
-- Vòng tròn nền ellipse [250,370,580,580]; hình chính [320,430,440,440]; 4 hình nhỏ 90-130 px quanh vòng tròn, cách chữ ít nhất 30 px
-- Dải màu đậm hết bề ngang rect [0,985,1080,365]; con số ưu đãi [80,1015,920,135]; ngày giờ [80,1180,920,50]; địa chỉ [80,1255,920,42]. Thêm dòng thì nâng dải lên y=930
+## 2. Bố cục (khổ 1080x1350; khổ khác đổi theo tỉ lệ)
+Lưới 6 cột, lề 72, mọi mép chữ rơi đúng vào lề hoặc vào một cột. Ô là [x, y, rộng, cao], không chồng nhau trừ khi cố ý và vẫn đọc được. Khoảng cách trong nhóm 16-24, giữa hai nhóm 60-110: gần nhau là cùng ý, xa nhau là khác ý.
 
-**B. Lệch trái** (công nghệ, tuyển dụng, khóa học, sự kiện)
-- Nửa phải là mảng màu rect [600,0,480,1350]; hình chính [610,380,430,430] đặt trong mảng đó
-- Chữ canh trái trong cột [70, ... ,490]: nhãn cao 40, tiêu đề 2-3 dòng cao 330, mô tả cao 110, khung nút bo tròn cao 100 có chữ bên trong, chi tiết ở đáy
+**A. Chữ làm chủ** (thông báo, giảm giá, tuyển dụng, đêm nhạc): tiêu đề canh trái [72,96,936,560] xếp 2-3 dòng; một hình hoặc mảng màu tràn mép dưới phải từ y=700; chi tiết canh trái [72,1090,560,160].
+**B. Hình tràn khung** (món ăn, sản phẩm, ảnh thật): hình cao 800-1000, cố ý vượt ra ngoài một mép; tiêu đề nằm trọn ở vùng trống phía đối diện; chi tiết một hàng ở đáy [72,1220,936,58].
+**C. Chia khối** (sự kiện, khóa học, so sánh): hai mảng màu 60/40, hình nằm vắt qua ranh giới, chữ chỉ ở một bên.
+**D. Trang trọng, đối xứng** (lễ, hội nghị, thiệp, cưới, Tết): trục giữa, lề rộng 110, tiêu đề [130,420,820,300], hình trên [390,130,300,240], gạch mảnh, chi tiết ở đáy. Ít thứ, thoáng.
+**E. Cổ động** (tuyên truyền, kỷ niệm): xem mục 7.
 
-**C. Khung viền** (Tết, cưới, lễ, thiệp, trang trọng)
-- Nền đậm; viền mảnh roundedRect [45,45,990,1260], fill null, stroke 4 px màu vàng; hình ở 4 góc hoặc hai bên
-- Hình chính [390,150,300,300]; dòng dẫn [290,500,500,50]; tiêu đề [130,580,820,230]; gạch mảnh; lời chúc [170,880,740,110]; tên người gửi [290,1130,500,60]
+Mắt đi: tiêu đề → hình → ngày giờ hoặc ưu đãi → chi tiết. Đừng căn giữa mọi thứ; chỉ D mới căn giữa hết.
 
-**D. Chữ khổng lồ** (giảm giá, thông báo ngắn)
-- Con số hoặc 1-2 từ chiếm [70,330,940,480]; dòng trên cao 80; hình chính 260 px đè nhẹ góc nền, không đè chữ; dải thông tin dưới đáy
+## 3. Chữ
+- Đúng ba bậc. Tiêu đề cao gấp 3-6 lần chi tiết. Hai bậc gần bằng nhau là lỗi: tăng hẳn hoặc cho bằng nhau.
+- Một phông là đủ, đổi độ đậm để phân vai; tối đa hai phông và phải khác hẳn nhau. Segoe UI 900: mạnh, hiện đại. Bahnschrift: gọn, kỹ thuật, quân sự. Palatino Linotype: sang, trang trọng. Inter: sạch. Phông ngoài danh sách an toàn vỡ dấu.
+- Tiêu đề 2-6 từ, ngắt theo cụm nghĩa ("LÊN ĐƯỜNG / NHẬP NGŨ"), không để một từ lẻ rơi xuống trừ khi cố ý nhấn.
+- Chi tiết mỗi dòng cao ít nhất 34 (khổ dài 1350), dòng cùng bậc cùng độ cao. Giữa hai dòng chừa ít nhất 20 vì dấu tiếng Việt nhô cao.
+- IN HOA chỉ cho tiêu đề ngắn. Chữ sáng trên nền tối thì đậm thêm một nấc.
 
-Đừng lúc nào cũng dùng A. Đổi bố cục theo nội dung.
+## 4. Màu
+- Một màu chiếm 60-70%, một màu phụ, một màu nhấn dưới 10% chỉ cho điều quan trọng nhất. Để màu mạnh làm chủ cả mảng lớn, đừng rắc chấm nhỏ khắp nơi.
+- Tương phản: chữ nhỏ ít nhất 4.5:1, chữ to 3:1. Chữ phụ trên nền màu lấy từ màu nền pha sáng hoặc tối, không dùng xám.
+- Gợi ý, hãy chỉnh theo nội dung: đất nung #E4572E + kem #FFF1D6 + nâu #3B1A10; lục đậm #12372A + ngà #F3EBD8 + cam #F58F29; xanh biển #0A3D62 + trắng ngà #F7F3E9 + vàng #F6B93B; đen ấm #161412 + vàng đồng #D9B26F + kem #F5EFE6; vàng #FFD400 + đen #1A1A1A + đỏ #E5322D; đỏ cờ #C8102E + vàng #FFD400 + kem #FFF3D6.
 
-## 3. Màu
-Một màu nền, một màu đậm cho chữ và mảng, một màu nhấn. Màu nhấn chỉ dùng cho điều quan trọng nhất.
-- Cà phê, bánh, nắng: nền #FFF1D6 → #F9C97C, đậm #4A2115, nhấn #E4572E
-- Tết, lễ: nền #B3121D → #7A0A14, vàng #FFD66B, kem #FFF3D6
-- Công nghệ: nền #0B1437 → #1E2A78, nhấn #35E0C2, chữ #FFFFFF
-- Thiên nhiên, sức khỏe: nền #EAF6E3 → #BFE3B4, đậm #17452F, nhấn #F2994A
-- Giảm giá, trẻ: nền #FFD400 hoặc #FF4D6D, đậm #1A1A2E, chữ #FFFFFF
-- Sang trọng: nền #141414 → #2B2622, vàng đồng #D9B26F, chữ #F5EFE6
-- Trẻ em, học đường: nền #DDF3FF → #A7DBFF, đậm #1B3A6B, nhấn #FFB703
+## 5. Hình và chất liệu
+- **Ảnh thật trước hết.** Thứ tự: ảnh người dùng đưa > ảnh chụp trong kho (`library`) > bài chỉ có chữ và mảng màu. Người phải là ảnh chụp người thật: không vẽ người, không hoạt hình, không biến ảnh thật thành tranh, trừ khi người dùng yêu cầu.
+- Dùng ảnh thật: `place` rồi phóng cho phủ kín khung hoặc phủ kín một khối, `layer.moveTo` xuống dưới chữ; phủ một mảng màu trong suốt 35-60% (shape.create + layer.setProps opacity) ở phía có chữ để chữ rõ. Không kéo méo ảnh, không cắt ngang mặt hay ngang cổ, không đè chữ lên mặt. Ảnh nhỏ hơn 700 px thì chỉ đặt trong khối nhỏ.
+- `icon` (emoji 3D) chỉ cho bài vui về đồ ăn, trẻ em, khuyến mãi khi không có ảnh: MỘT hình to. Không dùng cho người, bài trang trọng, quân đội, doanh nghiệp. Không rải emoji nhỏ.
+- Hình khối chỉ làm mảng lớn: nửa vòng tròn, tia, dải chéo, sóng. Không ghép hình khối thành đồ vật hay người.
+- Cả bài một kiểu: cùng góc bo, cùng độ dày nét, một nguồn sáng. Bóng đổ lệch xuống và mềm; không viền sáng toả quanh.
+- Muốn có chất in: thêm một lớp nền rồi `filter.gallery.grain` nhẹ trên lớp nền, tuyệt đối không trên chữ.
 
-Chữ sáng trên nền đậm, chữ đậm trên nền sáng. Cấm chữ kem trên nền kem, vàng trên trắng, đỏ trên xanh lá.
+## 6. Những thói quen phải bỏ
+Chữ tô chuyển màu; dòng nhỏ kiểu nhãn đặt trên tiêu đề cho có; khung bo tròn có bóng bọc từng dòng; nút bấm giả trên ảnh in; hàng ba ô biểu tượng giống hệt nhau; vòng tròn mờ rải nền; viền sáng neon; hình góc nào cũng có một cái; mọi thứ căn giữa và to bằng nhau.
 
-## 4. Chữ
-- Tối đa 2 phông. Hiện đại: Segoe UI 900 cho tiêu đề, Segoe UI 600 cho chi tiết. Gọn, kỹ thuật: Bahnschrift. Sang, trang trọng: Palatino Linotype. Chỉ dùng phông trong danh sách an toàn, phông khác vỡ dấu tiếng Việt.
-- Ba bậc rõ ràng: tiêu đề lớn gấp 3 lần chi tiết trở lên; ưu đãi hoặc ngày đứng thứ nhì.
-- Chi tiết cao ít nhất 40 px mỗi dòng. Các dòng cùng bậc dùng ô cao bằng nhau.
-- Giữa hai ô chữ chừa ít nhất 20 px, vì dấu tiếng Việt nhô lên cao.
-- Tiêu đề dài hơn 14 chữ cái thì xuống 2 dòng.
+## 7. Tranh cổ động và hội nghị quân đội
+Trước khi vẽ, gọi `library` để lấy đúng phù hiệu, cấp hiệu, quân phục, cờ và ghi chú sự kiện. Quy tắc:
+- Không tự vẽ lại phù hiệu, quân hiệu, cờ, cấp hiệu bằng hình khối hay emoji. Dùng `place` với tệp lấy từ kho. Kho không có thì bỏ qua và báo người dùng, đừng đoán.
+- Đúng quân chủng: màu nền cấp hiệu và viền mũ khác nhau giữa Lục quân, Phòng không - Không quân, Hải quân, Biên phòng, Cảnh sát biển. Không trộn trang phục của hai lực lượng trên một người.
+- Ảnh bộ đội lấy từ kho hoặc người dùng đưa; đúng lực lượng của bài. Cần kiểu tranh vẽ thì chỉ làm khi người dùng bảo.
+- **Tranh cổ động:** ảnh thật kết hợp mảng phẳng, 3-4 màu (đỏ cờ, vàng, một màu trầm của lực lượng, kem). Đường chéo đi lên hoặc tia toả từ một điểm. Hình to chiếm 60%, cắt ở mép. Khẩu hiệu 3-8 từ, IN HOA, đậm, nằm trên mảng phẳng ở 1/4 dưới.
+- **Phông hội nghị, đại hội** (khổ ngang, ví dụ 1920x1080): nền đỏ hoặc xanh trầm phẳng; đối xứng; từ trên xuống: tên cơ quan chủ quản và đơn vị (nhỏ) → tên hội nghị (to nhất) → chủ đề → địa danh, ngày tháng năm (nhỏ). Quốc kỳ hoặc biểu trưng ở trên hoặc bên trái. Không emoji, không hiệu ứng.
+- Quốc kỳ tỉ lệ 2:3, sao vàng năm cánh ở giữa, một cánh thẳng lên; không bóp méo, không đè chữ lên sao.
+- Tên lực lượng, đơn vị, ngày kỷ niệm, khẩu hiệu: chỉ dùng điều người dùng đưa hoặc có trong kho.
 
-## 5. Hình
-- Hình chính dùng `icon`, một hình duy nhất, đúng chủ đề, thêm bóng đổ nhẹ (opacity 30, distance 14, size 30).
-- Hình phụ 3-6 cái, nhỏ hơn hình chính 3-5 lần, cùng chủ đề, đặt lệch và xoay nhẹ bằng edit.transform rotate -20..20. Không rải kín, không đè chữ, không để ở giữa khoảng trống một mình.
-- Sau hình chính có một mảng tròn, hào quang hoặc tia để hình không lơ lửng.
-- Không vẽ đồ vật bằng hình khối. Hình khối chỉ để làm nền, dải, khung, nút.
-- Người dùng đưa ảnh thật thì ảnh đó là hình chính.
-
-## 6. Soát trước khi báo xong
-Nhìn ảnh xem trước như người khó tính:
-1. Nhìn 1 giây có hiểu ngay là gì không?
-2. Có chữ nào đè nhau, chìm nền, sát mép, quá nhỏ không?
-3. Có khoảng trống lớn vô nghĩa, có hình lạc lõng không?
-4. Khoảng cách trên dưới giữa các nhóm có đều không?
+## 8. Soát trước khi báo xong
+1. Nheo mắt: còn thấy rõ cái nhất, cái nhì và các nhóm không? Nếu mọi thứ mờ bằng nhau thì làm to hẳn cái nhất.
+2. Thu ảnh còn bằng con tem: có đọc được tiêu đề không?
+3. Có chữ đè nhau, chìm nền, sát mép ngoài ý muốn, sai dấu, sai phù hiệu không?
+4. Bỏ được thứ gì mà ý không mất? Bỏ luôn thứ đó.
+5. Khoảng trống là cố ý hay sót? Các mép có thẳng hàng không?
 Có lỗi thì sửa đúng lớp đó một lần, đừng làm lại từ đầu. Trả lời người dùng một câu ngắn.
