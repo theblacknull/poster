@@ -138,7 +138,8 @@
 "mẫu bố cục",
 "Tết",
 "năm mới",
-"xuân"
+"xuân",
+"phổ biến"
 ],
 "mo_ta": "Dải cờ đỏ uốn trên nền vàng, chữ to màu hồng. Chỉ xem để học bố cục, không dán vào ảnh.",
 "tep": "pa-no-chuc-mung-nam-moi-nen-vang.jpg",
@@ -208,7 +209,8 @@
 "Quốc hội",
 "6/1",
 "sen",
-"phiếu bầu"
+"phiếu bầu",
+"phổ biến"
 ],
 "mo_ta": "Nền xanh đậm, sen đỏ ôm quốc huy và lá phiếu. Một ý, rất rõ. Chỉ xem để học bố cục, không dán vào ảnh.",
 "tep": "tranh-co-dong-bau-cu-quoc-hoi-hoa-sen.jpg",
@@ -522,7 +524,8 @@
 "22/12",
 "thiếu nhi",
 "bộ đội",
-"chủ quyền"
+"chủ quyền",
+"phổ biến"
 ],
 "mo_ta": "Nửa trên xanh đậm có gương mặt chiến sĩ hải quân đỏ trắng, nửa dưới ba em nhỏ và hoa. Chỉ xem để học bố cục, không dán vào ảnh.",
 "tep": "tranh-co-dong-chu-bo-doi-hai-quan-canh-giu-bien-troi.jpg",
@@ -694,7 +697,8 @@
 "2/9",
 "Quốc khánh",
 "kỷ niệm",
-"quốc huy"
+"quốc huy",
+"phổ biến"
 ],
 "mo_ta": "Đối xứng, quốc huy trong dải vàng như bông sen, số 70 ở giữa, công trình nét trắng, nền xanh đậm. Chỉ xem để học bố cục, không dán vào ảnh.",
 "tep": "tranh-co-dong-70-nam-quoc-khanh-nen-xanh.jpg",
@@ -733,7 +737,8 @@
 "Quốc khánh",
 "Bác Hồ",
 "đại đoàn kết",
-"dân tộc"
+"dân tộc",
+"phổ biến"
 ],
 "mo_ta": "Bác, cờ, các gương mặt dân tộc ghép thành số và mảng, nền trắng. Chỉ xem để học bố cục, không dán vào ảnh.",
 "tep": "tranh-co-dong-2-9-viet-nam-ho-chi-minh.jpg",
@@ -1274,7 +1279,8 @@
 "Bộ đội Biên phòng",
 "bộ đội",
 "dân tộc",
-"giữ nước"
+"giữ nước",
+"phổ biến"
 ],
 "mo_ta": "Nền đỏ, sao vàng, người vùng cao cầm súng, chữ nhỏ ở góc. Chỉ xem để học bố cục, không dán vào ảnh.",
 "tep": "tranh-co-dong-giu-bien-cuong.jpg",
@@ -4077,6 +4083,712 @@
 "w": 1400,
 "h": 934,
 "nguon": "https://vtv.vn/cac-nu-chien-si-xinh-dep-ban-linh-tai-buoi-tong-hop-luyen-dieu-binh-2-9-100250717175800251.htm",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Công binh rà phá bom mìn",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Công binh",
+"rà phá bom mìn",
+"áo giáp",
+"dã chiến",
+"mũ sắt"
+],
+"mo_ta": "Hàng chiến sĩ mặc dã chiến K20, áo giáp xanh, mũ sắt bọc vải. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-cong-binh-ra-pha-bom-min.jpg",
+"w": 870,
+"h": 577,
+"nguon": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/bo-doi-cong-binh-o-thanh-pho-mang-ten-bac-722906",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Công binh bố trí vật cản",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Công binh",
+"vật cản",
+"dã chiến"
+],
+"mo_ta": "Hai chiến sĩ dã chiến căng dây thép gai. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-cong-binh-bo-tri-vat-can.jpg",
+"w": 870,
+"h": 577,
+"nguon": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/bo-doi-cong-binh-o-thanh-pho-mang-ten-bac-722906",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Công binh xử lý bom còn sót lại",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Công binh",
+"rà phá bom mìn",
+"thời bình"
+],
+"mo_ta": "Tổ công binh dưới hố bom ở công trường. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-cong-binh-xu-ly-bom-con-sot-lai.jpg",
+"w": 870,
+"h": 577,
+"nguon": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/bo-doi-cong-binh-o-thanh-pho-mang-ten-bac-722906",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Công binh bắc cầu phao qua sông",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Công binh",
+"cầu phao",
+"xe máy công binh"
+],
+"mo_ta": "Cầu phao vượt sông nhìn từ trên cao. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-cong-binh-bac-cau-phao-qua-song.jpg",
+"w": 689,
+"h": 497,
+"nguon": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/bo-doi-cong-binh-voi-nhiem-vu-chien-dau-trong-thoi-binh-1053403",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật tổ Đặc công Biệt động đột nhập nhà",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Đặc công",
+"Biệt động",
+"chống khủng bố",
+"dã chiến"
+],
+"mo_ta": "Ba chiến sĩ áo rằn beo, khẩu trang xanh, súng ngắn chĩa trước. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-to-dac-cong-biet-dong-dot-nhap-nha.jpg",
+"w": 962,
+"h": 1400,
+"nguon": "https://media.qdnd.vn/phong-su-anh/bo-doi-thep-kho-luyen-54207",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Đặc công vượt bãi chông ban đêm",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Đặc công",
+"ngụy trang",
+"ban đêm"
+],
+"mo_ta": "Chiến sĩ áo rằn beo, trát bùn, trườn qua hàng chông. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-dac-cong-vuot-bai-chong-ban-dem.jpg",
+"w": 1400,
+"h": 935,
+"nguon": "https://media.qdnd.vn/phong-su-anh/bo-doi-thep-kho-luyen-54207",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Đặc công phá mìn, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Đặc công",
+"ngụy trang",
+"cận cảnh"
+],
+"mo_ta": "Mũ và áo rằn beo, mặt bôi đen, tay cầm que dò mìn. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-dac-cong-pha-min-can-canh.jpg",
+"w": 1400,
+"h": 934,
+"nguon": "https://media.qdnd.vn/phong-su-anh/bo-doi-thep-kho-luyen-54207",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật phi công đi trên đường băng",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"phi công",
+"áo bay",
+"sân bay"
+],
+"mo_ta": "Tốp phi công mặc đồ bay xanh đen đi trên sân đỗ. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-phi-cong-di-tren-duong-bang.jpg",
+"w": 870,
+"h": 652,
+"nguon": "https://www.qdnd.vn/da-phuong-tien/phong-su-anh/mot-ngay-o-san-bay-kep-749867",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật hai phi công sau chuyến bay",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"phi công",
+"áo bay",
+"mũ bay",
+"quần kháng áp"
+],
+"mo_ta": "Hai phi công cười, vẫy tay, mặc đồ bay và quần kháng áp, xách mũ bay. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-hai-phi-cong-sau-chuyen-bay.jpg",
+"w": 870,
+"h": 579,
+"nguon": "https://www.qdnd.vn/da-phuong-tien/phong-su-anh/mot-ngay-o-san-bay-kep-749867",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật phi công và tiêm kích Su-30MK2 lúc hoàng hôn",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"phi công",
+"Su-30MK2",
+"máy bay",
+"hoàng hôn"
+],
+"mo_ta": "Hàng phi công trước hai chiếc Su-30MK2, mặt trời lặn phía sau. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-phi-cong-va-tiem-kich-su-30mk2-luc-hoang-hon.jpg",
+"w": 870,
+"h": 461,
+"nguon": "https://www.qdnd.vn/da-phuong-tien/phong-su-anh/mot-ngay-o-san-bay-kep-749867",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật phi công cài mũ bay, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"phi công",
+"mũ bay",
+"cận cảnh"
+],
+"mo_ta": "Hai phi công áo xanh da trời, mũ bay trắng, giúp nhau cài dây. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-phi-cong-cai-mu-bay-can-canh.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://www.qdnd.vn/da-phuong-tien/cuoc-thi-anh-chan-dung-nguoi-chien-si/anh-bo/trung-doan-935-la-chan-thep-bao-ve-bau-troi-phia-nam-to-quoc-780347",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật hai phi công trong buồng lái Su-30MK2",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"phi công",
+"Su-30MK2",
+"máy bay",
+"buồng lái"
+],
+"mo_ta": "Hai phi công vẫy tay từ buồng lái mở nắp, số hiệu đỏ trên thân. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-hai-phi-cong-trong-buong-lai-su-30mk2.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://www.qdnd.vn/da-phuong-tien/cuoc-thi-anh-chan-dung-nguoi-chien-si/anh-bo/trung-doan-935-la-chan-thep-bao-ve-bau-troi-phia-nam-to-quoc-780347",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật nhân viên kỹ thuật hàng không",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"kỹ thuật",
+"thợ máy",
+"máy bay"
+],
+"mo_ta": "Thợ máy áo xanh đen phối xanh nhạt trong buồng lái. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-nhan-vien-ky-thuat-hang-khong.jpg",
+"w": 870,
+"h": 489,
+"nguon": "https://www.qdnd.vn/da-phuong-tien/phong-su-anh/mot-ngay-o-san-bay-kep-749867",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật tổ radar Không quân trong xe",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"Radar",
+"trắc thủ"
+],
+"mo_ta": "Hai người áo xanh da trời trước tủ máy radar. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-to-radar-khong-quan-trong-xe.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://www.qdnd.vn/da-phuong-tien/cuoc-thi-anh-chan-dung-nguoi-chien-si/anh-bo/trung-doan-935-la-chan-thep-bao-ve-bau-troi-phia-nam-to-quoc-780347",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật kíp trực Trạm Radar",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"Radar",
+"trắc thủ"
+],
+"mo_ta": "Kíp trực áo xanh da trời trong cabin radar. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-kip-truc-tram-radar.jpg",
+"w": 870,
+"h": 656,
+"nguon": "https://www.qdnd.vn/nuoi-duong-van-hoa-bo-doi-cu-ho/mat-than-bao-ve-vung-troi-1026413",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật trận địa radar và bộ đội",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"Radar",
+"xe radar"
+],
+"mo_ta": "Ăng ten radar trên xe rằn ri, chiến sĩ dã chiến xanh đang thao tác. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-tran-dia-radar-va-bo-doi.jpg",
+"w": 870,
+"h": 576,
+"nguon": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/65-nam-thuc-cung-canh-song-766783",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật kíp trắc thủ tên lửa phòng không",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"Tên lửa phòng không",
+"trắc thủ"
+],
+"mo_ta": "Kíp chiến đấu áo xanh da trời trước bảng điều khiển. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-kip-trac-thu-ten-lua-phong-khong.jpg",
+"w": 870,
+"h": 607,
+"nguon": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/nang-cao-chat-luong-huan-luyen-kip-chien-dau-o-mot-bay-bay-1025429",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật bộ đội tên lửa phòng không S-75 nạp đạn",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"Tên lửa phòng không",
+"S-75",
+"dã chiến"
+],
+"mo_ta": "Chiến sĩ dã chiến xanh lam đưa tên lửa S-75 lên bệ. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-bo-doi-ten-lua-phong-khong-s-75-nap-dan.jpg",
+"w": 1400,
+"h": 934,
+"nguon": "https://media.qdnd.vn/phong-su-anh/thao-luyen-cua-bo-doi-phong-khong-60537",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật tên lửa phòng không S-75 rời bệ phóng",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"Tên lửa phòng không",
+"S-75",
+"bắn đạn thật"
+],
+"mo_ta": "Tên lửa kéo lửa trên trời xanh. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-ten-lua-phong-khong-s-75-roi-be-phong.jpg",
+"w": 1400,
+"h": 970,
+"nguon": "https://media.qdnd.vn/phong-su-anh/thao-luyen-cua-bo-doi-phong-khong-60537",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật khẩu đội pháo phòng không 37mm",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"Pháo phòng không",
+"khẩu đội",
+"dã chiến"
+],
+"mo_ta": "Cả khẩu đội dã chiến xanh lam, mũ sắt, bên pháo 37mm hai nòng. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-khau-doi-phao-phong-khong-37mm.jpg",
+"w": 1400,
+"h": 921,
+"nguon": "https://media.qdnd.vn/phong-su-anh/thao-luyen-cua-bo-doi-phong-khong-60537",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Phòng không vác hòm đạn, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Phòng không - Không quân",
+"Pháo phòng không",
+"dã chiến",
+"cận cảnh"
+],
+"mo_ta": "Chiến sĩ dã chiến xanh lam, mũ sắt, vác hòm đạn. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-phong-khong-vac-hom-dan-can-canh.jpg",
+"w": 1400,
+"h": 960,
+"nguon": "https://media.qdnd.vn/phong-su-anh/thao-luyen-cua-bo-doi-phong-khong-60537",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật thủy thủ tàu ngầm trên đài chỉ huy",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hải quân",
+"Tàu ngầm",
+"thủy thủ",
+"dã chiến"
+],
+"mo_ta": "Hai thủy thủ dã chiến xanh biển, một người nhìn ống nhòm, cờ Tổ quốc phía sau. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-thuy-thu-tau-ngam-tren-dai-chi-huy.jpg",
+"w": 870,
+"h": 489,
+"nguon": "https://ct.qdnd.vn/chuyen-de/buoc-quan-hanh-trong-long-dai-duong-532887",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật tàu ngầm Kilo 636 cập bến",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hải quân",
+"Tàu ngầm",
+"tàu"
+],
+"mo_ta": "Tàu ngầm nổi, thủy thủ đứng trên boong, cờ Tổ quốc trên tháp. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-tau-ngam-kilo-636-cap-ben.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://ct.qdnd.vn/chuyen-de/buoc-quan-hanh-trong-long-dai-duong-532887",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Hải quân đánh bộ, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hải quân",
+"Hải quân đánh bộ",
+"dã chiến",
+"cận cảnh"
+],
+"mo_ta": "Áo rằn xanh biển phối vàng, phù hiệu tay áo hải quân đánh bộ, cầm súng. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-hai-quan-danh-bo-can-canh.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://ct.qdnd.vn/chan-dung-nguoi-linh/suc-manh-cua-lu-doan-147-529082",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Hải quân đánh bộ ngắm bắn",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hải quân",
+"Hải quân đánh bộ",
+"dã chiến",
+"mũ tai bèo"
+],
+"mo_ta": "Chiến sĩ mũ tai bèo xanh, áo rằn xanh biển, súng có kính ngắm. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-hai-quan-danh-bo-ngam-ban.jpg",
+"w": 870,
+"h": 576,
+"nguon": "https://ct.qdnd.vn/chan-dung-nguoi-linh/suc-manh-cua-lu-doan-147-529082",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Hải quân đánh bộ đổ bộ lên bãi",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hải quân",
+"Hải quân đánh bộ",
+"đổ bộ",
+"xuồng"
+],
+"mo_ta": "Chiến sĩ nhảy từ xuồng lên bãi, súng B41. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-hai-quan-danh-bo-do-bo-len-bai.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://ct.qdnd.vn/chan-dung-nguoi-linh/suc-manh-cua-lu-doan-147-529082",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật tên lửa bờ Hải quân",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hải quân",
+"Tên lửa bờ",
+"xe bệ phóng"
+],
+"mo_ta": "Xe bệ tên lửa bờ dựng ống phóng. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-ten-lua-bo-hai-quan.jpg",
+"w": 1181,
+"h": 787,
+"nguon": "https://baohaiquanvietnam.vn/tin-tuc/luc-luong-phao-binh-ten-lua-bo-chu-dong-sang-tao-doan-ket-hiep-dong-lap-cong-tap-the",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật trực thăng săn ngầm Hải quân",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hải quân",
+"Không quân Hải quân",
+"trực thăng",
+"máy bay"
+],
+"mo_ta": "Trực thăng hai tầng cánh hạ xuống sàn tàu. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-truc-thang-san-ngam-hai-quan.jpg",
+"w": 1400,
+"h": 933,
+"nguon": "https://baohaiquanvietnam.vn/tin-tuc/luc-luong-phao-binh-ten-lua-bo-chu-dong-sang-tao-doan-ket-hiep-dong-lap-cong-tap-the",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật nữ chiến sĩ Thông tin trực máy, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Thông tin liên lạc",
+"nữ quân nhân",
+"cận cảnh"
+],
+"mo_ta": "Nữ quân nhân áo xanh cộc tay, tai nghe, ghi chép. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-nu-chien-si-thong-tin-truc-may-can-canh.jpg",
+"w": 1400,
+"h": 933,
+"nguon": "https://media.qdnd.vn/phong-su-anh/lu-doan-thong-tin-205-giu-vung-mach-noi-thong-tin-64732",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật kỹ thuật viên Thông tin kiểm tra thiết bị",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Thông tin liên lạc",
+"kỹ thuật"
+],
+"mo_ta": "Ba người áo xanh cộc tay bên tủ thiết bị mạng. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-ky-thuat-vien-thong-tin-kiem-tra-thiet-bi.jpg",
+"w": 1400,
+"h": 934,
+"nguon": "https://media.qdnd.vn/phong-su-anh/lu-doan-thong-tin-205-giu-vung-mach-noi-thong-tin-64732",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Hóa học trinh độc, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hóa học",
+"phòng hóa",
+"mặt nạ phòng độc",
+"cận cảnh"
+],
+"mo_ta": "Bộ phòng hóa xanh nhạt, mặt nạ đen, tay cầm ống trinh độc. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-hoa-hoc-trinh-doc-can-canh.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://www.qdnd.vn/nuoi-duong-van-hoa-bo-doi-cu-ho/tren-thao-truong-cua-bo-doi-hoa-hoc-1064739",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Hóa học tiêu tẩy",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Hóa học",
+"phòng hóa",
+"tiêu tẩy"
+],
+"mo_ta": "Chiến sĩ mặc bộ phòng hóa cọ rửa tấm thép. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-hoa-hoc-tieu-tay.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://www.qdnd.vn/nuoi-duong-van-hoa-bo-doi-cu-ho/tren-thao-truong-cua-bo-doi-hoa-hoc-1064739",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật khẩu đội pháo 122mm Đ30",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Pháo binh",
+"khẩu đội",
+"dã chiến",
+"mũ cứng"
+],
+"mo_ta": "Khẩu đội mũ cứng, dã chiến K20, nạp đạn pháo 122mm. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-khau-doi-phao-122mm-d30.jpg",
+"w": 870,
+"h": 600,
+"nguon": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/tren-tran-dia-luyen-nghe-phao-thu-1051516",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật pháo thủ Pháo binh, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Pháo binh",
+"dã chiến",
+"mũ cứng",
+"cận cảnh"
+],
+"mo_ta": "Pháo thủ mũ cứng, phù hiệu tay áo pháo binh, bên kính ngắm. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-phao-thu-phao-binh-can-canh.jpg",
+"w": 870,
+"h": 587,
+"nguon": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/tren-tran-dia-luyen-nghe-phao-thu-1051516",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Bộ binh ngắm bắn B41, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Bộ binh",
+"Lục quân",
+"dã chiến",
+"mũ cứng",
+"cận cảnh"
+],
+"mo_ta": "Mũ cứng có sao, dã chiến K20, mắt áp kính ngắm. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-bo-binh-ngam-ban-b41-can-canh.jpg",
+"w": 1400,
+"h": 926,
+"nguon": "https://media.qdnd.vn/phong-su-anh/chien-si-trung-doan-141-su-doan-312-binh-tinh-tu-tin-ban-dan-that-63798",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Bộ binh trong đội ngũ, chính diện",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Bộ binh",
+"Lục quân",
+"dã chiến",
+"mũ cứng",
+"chính diện"
+],
+"mo_ta": "Chiến sĩ mũ cứng nhìn thẳng, ve áo đỏ. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-bo-binh-trong-doi-ngu-chinh-dien.jpg",
+"w": 1400,
+"h": 934,
+"nguon": "https://media.qdnd.vn/phong-su-anh/chien-si-trung-doan-141-su-doan-312-binh-tinh-tu-tin-ban-dan-that-63798",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Biên phòng tuần tra trên núi",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Biên phòng",
+"tuần tra",
+"dã chiến",
+"biên giới"
+],
+"mo_ta": "Đội tuần tra đi trên bậc thang sống núi, dã chiến xanh lá. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-bien-phong-tuan-tra-tren-nui.jpg",
+"w": 1400,
+"h": 889,
+"nguon": "https://media.qdnd.vn/phong-su-anh/diem-tua-vung-chac-noi-bien-cuong-63386",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật chiến sĩ Biên phòng bên cột mốc, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Biên phòng",
+"tuần tra",
+"cột mốc",
+"dã chiến",
+"cận cảnh"
+],
+"mo_ta": "Chiến sĩ mũ sắt, dã chiến xanh lá, ôm súng bên cột mốc. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-chien-si-bien-phong-ben-cot-moc-can-canh.jpg",
+"w": 1000,
+"h": 563,
+"nguon": "https://media.qdnd.vn/phong-su-anh/ngay-xuan-tuan-tra-bien-gioi-56389",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Biên phòng kiểm tra cột mốc 92",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Biên phòng",
+"cột mốc",
+"biên giới"
+],
+"mo_ta": "Hai chiến sĩ bên cột mốc 92. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-bien-phong-kiem-tra-cot-moc-92.jpg",
+"w": 1000,
+"h": 563,
+"nguon": "https://media.qdnd.vn/phong-su-anh/ngay-xuan-tuan-tra-bien-gioi-56389",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Cảnh sát biển trong buồng lái tàu, cận cảnh",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Cảnh sát biển",
+"dã chiến",
+"tàu",
+"nữ quân nhân",
+"cận cảnh"
+],
+"mo_ta": "Nam và nữ mặc rằn xanh biển, mũ mềm, đang điện đàm. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-canh-sat-bien-trong-buong-lai-tau-can-canh.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://www.qdnd.vn/quoc-te/doi-ngoai-quoc-phong/canh-sat-bien-viet-nam-nang-cao-trinh-do-chi-huy-hiep-dong-qua-moi-chuyen-tuan-tra-lien-hop-826230",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật Cảnh sát biển quan sát trên boong",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Cảnh sát biển",
+"áo phao",
+"tàu",
+"dã chiến"
+],
+"mo_ta": "Áo phao cam có chữ Cảnh sát biển Việt Nam, mặt quay ra biển. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-canh-sat-bien-quan-sat-tren-boong.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://www.qdnd.vn/quoc-te/doi-ngoai-quoc-phong/canh-sat-bien-viet-nam-nang-cao-trinh-do-chi-huy-hiep-dong-qua-moi-chuyen-tuan-tra-lien-hop-826230",
+"nhom": "trang phục"
+},
+{
+"ten": "Ảnh thật xuồng cứu nạn Cảnh sát biển",
+"nhan": [
+"trang phục",
+"ảnh thật",
+"Cảnh sát biển",
+"xuồng",
+"cứu nạn",
+"áo phao"
+],
+"mo_ta": "Xuồng cam hạ từ tàu, chiến sĩ mũ xanh áo phao. Chỉ xem để đối chiếu, không dán vào ảnh.",
+"tep": "anh-that-xuong-cuu-nan-canh-sat-bien.jpg",
+"w": 870,
+"h": 580,
+"nguon": "https://www.qdnd.vn/quoc-te/doi-ngoai-quoc-phong/canh-sat-bien-viet-nam-nang-cao-trinh-do-chi-huy-hiep-dong-qua-moi-chuyen-tuan-tra-lien-hop-826230",
 "nhom": "trang phục"
 },
 {
